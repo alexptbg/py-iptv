@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Channel List</title>
+<link rel="stylesheet" href="https://cdn.datatables.net/2.3.0/css/dataTables.dataTables.min.css">
+<style>
+:root{--bg:#0f1115;--panel:#161a22;--border:#2a3040;--text:#e6e9f0;--muted:#8b93a7;--accent:#4f8cff}
+*{box-sizing:border-box}
+body{margin:0;padding:28px 24px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:1100px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+h1{font-size:1.4rem;margin:0}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.78rem;background:#232a3a;color:var(--muted)}
+#status{background:#3a1f24;border:1px solid #7a3b47;padding:14px 16px;border-radius:10px;margin-bottom:18px;font-size:.92rem;line-height:1.7}
+#status code{background:#000;padding:1px 6px;border-radius:4px}
+.panel{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px;overflow-x:auto}
+.table th,.table td{padding:8px 12px;border-bottom:1px solid var(--border);text-align:left;vertical-align:middle}
+.table thead th{position:sticky;top:0;background:var(--panel);color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
+.table tbody tr:hover{background:#1c2230}
+.stream-link{color:var(--accent);text-decoration:none;word-break:break-all;font-size:.85rem}
+.stream-link:hover{text-decoration:underline}
+.g-badge{padding:2px 10px;border-radius:999px;font-size:.75rem;white-space:nowrap}
+.g-tv{background:#1d2b45;color:#7da2ff}
+.g-events{background:#17352a;color:#5fd39a}
+.g-other{background:#232a3a;color:var(--muted)}
+.copy-btn{margin-left:8px;background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:6px;cursor:pointer;padding:1px 8px;font-size:.8rem}
+.copy-btn:hover{color:var(--text);border-color:var(--accent)}
+footer{margin-top:14px;font-size:.8rem;color:var(--muted)}
+/* ---- DataTables 2.x dark-theme overrides ---- */
+.dt-search input,.dt-length select{background:#0f1115;color:var(--text);border:1px solid var(--border);border-radius:6px;padding:4px 8px}
+.dt-search input:focus,.dt-length select:focus{outline:none;border-color:var(--accent)}
+.dt-search label{color:var(--muted)}
+.dt-info{color:var(--muted)!important;padding:10px 0 0}
+.dt-paging .dt-paging-button{color:var(--muted)!important;background:transparent;border:1px solid var(--border);border-radius:6px;padding:4px 10px;margin-left:4px}
+.dt-paging .dt-paging-button:hover{color:var(--text)!important;border-color:var(--accent)}
+.dt-paging .dt-paging-button.current,.dt-paging .dt-paging-button.current:hover{background:#1d2b45!important;color:#7da2ff!important;border-color:#2c3e63}
+.dt-paging .dt-paging-button.disabled{opacity:.35}
+.table.dataTable{color:var(--text)}
+.table.dataTable tbody tr:hover{background:#1c2230!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>📺 Channel List</h1>
+    <span class="badge" id="count">loading…</span>
+  </header>
+  <div id="status" hidden></div>
+  <div class="panel">
+    <table id="channels" class="table display compact" style="width:100%">
+      <thead><tr><th>Channel</th><th>Group</th><th>URL</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <footer id="footer"></footer>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/2.3.0/js/dataTables.min.js"></script>
+<script>
+$(function () {
+  var name='';
+  const esc = s => $('<div>').text(s == null ? '' : String(s)).html();
+  const groupBadge = g => {
+    const v = String(g || '');
+    const cls = /live event/i.test(v) ? 'g-events' : (/^tv$/i.test(v) ? 'g-tv' : 'g-other');
+    return '<span class="g-badge ' + cls + '">' + esc(v) + '</span>';
+  };
+  const urlCell = u => u
+    ? '<a class="stream-link" href="tv2.php?name=.&url='+esc(u)+'" rel="noopener">' + esc(u) + '</a>'
+      + '<button class="copy-btn" title="Copy URL" data-url="' + esc(u) + '">⧉</button>'
+    : '';
+
+  fetch('https://home.ka-ex.net/M3U8/links.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(channels => {
+      if (!$.isArray(channels)) throw new Error('Unexpected JSON format');
+      $('#count').text(channels.length + ' channels');
+      $('#footer').text('Loaded from links.json · ' + new Date().toLocaleString());
+      $('#channels').DataTable({
+        data: channels,
+        columns: [
+          { data: 'name', defaultContent: '(unnamed)' },
+          { data: 'group', render: groupBadge, width: '170px', defaultContent: '' },
+          { data: 'url', render: urlCell }
+        ],
+        order: [[0, 'a']],
+        pageLength: 500,
+        lengthMenu: [10, 25, 50, 100, 200, 500],
+        searchDelay: 250,
+        initComplete: function () {
+          const search = $('div.dt-search input');
+          if (search.length) search.attr('placeholder', 'Search channels…');
+        }
+      });
+    })
+    .catch(err => {
+      $('#status').prop('hidden', false).html(
+        'Could not load the channel list from <b>home.ka-ex.net/M3U8/links.json</b> (' + esc(err.message) + ').<br>' +
+        'Possible causes: network/server unreachable, or the server is not sending <b>Access-Control-Allow-Origin</b> (CORS) headers.<br>' +
+        'Check that <code>https://home.ka-ex.net/M3U8/links.json</code> opens directly in your browser.');
+      $('#channels').closest('.panel').hide();
+    });
+
+  // Copy-URL buttons (event delegation, no row navigation)
+  $(document).on('click', '.copy-btn', function () {
+    const $b = $(this);
+    const url = $b.data('url');
+    const done = () => { $b.text('✓'); setTimeout(() => $b.text('⧉'), 1200); };
+    const fallback = () => {
+      const $ta = $('<textarea>').val(url).appendTo('body').select();
+      document.execCommand('copy');
+      $ta.remove();
+      done();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else {
+      fallback();
+    }
+  });
+});
+</script>
+</body>
+</html>
