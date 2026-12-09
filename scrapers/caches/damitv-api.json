@@ -1,741 +1,5 @@
 [
   {
-    "id": "espn-401920688",
-    "title": "UConn Huskies vs Mississippi Valley State Delta Devils",
-    "name": "UConn Huskies vs Mississippi Valley State Delta Devils",
-    "category": "basketball",
-    "league": "NCAA Men's Basketball",
-    "tag": "NCAA Men's Basketball",
-    "teams": {
-      "home": {
-        "name": "UConn Huskies",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Mississippi Valley State Delta Devils",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
-        "color": ""
-      }
-    },
-    "date": 1796774400000,
-    "status": "live",
-    "poster": "/img/cards/mens-college-basketball/401920688.jpg?v=3nf",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "truTV",
-    "leagueLogo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-    "tvChannels": [
-      {
-        "id": "71e77efd3b",
-        "name": "truTV USA",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "espn-401920688",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "cbb/2026-12-08/neb-psu_540p",
-        "name": "SD | BTN",
-        "iframe": "enc:cDA0NV91c3AtYmVuLzgwLTIxLTYyMDIvYmJjL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/mens-college-basketball/401920688.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-      "r": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
-      "mark": "/img/cards/hero/mark-mens-college-basketball.png?v=1"
-    }
-  },
-  {
-    "id": "tsdb-2646590",
-    "title": "World Snooker TAOM Shoot Out Round 1, Day 1",
-    "name": "World Snooker TAOM Shoot Out Round 1, Day 1",
-    "category": "snooker",
-    "league": "World Snooker",
-    "tag": "World Snooker",
-    "teams": {
-      "home": {
-        "name": "World Snooker TAOM Shoot Out Round 1, Day 1",
-        "badge": "",
-        "color": ""
-      },
-      "away": {
-        "name": "",
-        "badge": "",
-        "color": ""
-      }
-    },
-    "date": 1796774400000,
-    "status": "live",
-    "poster": "https://r2.thesportsdb.com/images/media/event/thumb/bh2t4e1796677340.jpg/preview",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/0gmkgj1555600537.png",
-    "tvChannels": [
-      {
-        "id": "d4a4fa01bf",
-        "name": "TNT Sports 4 UK",
-        "lang": "en"
-      },
-      {
-        "id": "5b7b1c905f",
-        "name": "EuroSport 1 Poland",
-        "lang": "pl"
-      },
-      {
-        "id": "88bb3045e1",
-        "name": "EuroSport 1 Spain",
-        "lang": "es"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2646590",
-        "name": "TV"
-      }
-    ],
-    "substreams": []
-  },
-  {
-    "id": "espn-401906871",
-    "title": "Texas Longhorns vs Jackson State Tigers",
-    "name": "Texas Longhorns vs Jackson State Tigers",
-    "category": "basketball",
-    "league": "NCAA Men's Basketball",
-    "tag": "NCAA Men's Basketball",
-    "teams": {
-      "home": {
-        "name": "Texas Longhorns",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Jackson State Tigers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
-        "color": ""
-      }
-    },
-    "date": 1796778000000,
-    "status": "live",
-    "poster": "/img/cards/mens-college-basketball/401906871.jpg?v=3nf",
-    "isEspn": true,
-    "ppvId": "cbb/2026-12-08/jkst-tex",
-    "broadcaster": "SECN+",
-    "leagueLogo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-    "tvChannels": [
-      {
-        "id": "71e77efd3b",
-        "name": "truTV USA",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "SECN+ HD"
-      },
-      {
-        "source": "c",
-        "id": "espn-401906871",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "cbb/2026-12-08/jkst-tex_540p",
-        "name": "SD | SECN+",
-        "iframe": "enc:cDA0NV94ZXQtdHNrai84MC0yMS02MjAyL2JiYy9kZWJtZS9haXNhLmdvbGItZG9vZmlhdC8vOnNwdHRo",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "SECN+",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/mens-college-basketball/401906871.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-      "r": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
-      "mark": "/img/cards/hero/mark-mens-college-basketball.png?v=1"
-    }
-  },
-  {
-    "id": "espn-401892886",
-    "title": "St. Louis Blues vs Colorado Avalanche",
-    "name": "St. Louis Blues vs Colorado Avalanche",
-    "category": "hockey",
-    "league": "National Hockey League",
-    "tag": "National Hockey League",
-    "teams": {
-      "home": {
-        "name": "St. Louis Blues",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Colorado Avalanche",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
-        "color": ""
-      }
-    },
-    "date": 1796778000000,
-    "status": "live",
-    "poster": "/img/cards/nhl/401892886.jpg?v=spl2nf",
-    "isEspn": true,
-    "ppvId": "nhl/2026-12-08/col-stl",
-    "broadcaster": "Disney+",
-    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-    "tvChannels": [],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Disney+ HD"
-      },
-      {
-        "source": "c",
-        "id": "espn-401892886",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "nhl/2026-12-08/col-stl_540p",
-        "name": "SD | Disney+",
-        "iframe": "enc:cDA0NV9sdHMtbG9jLzgwLTIxLTYyMDIvbGhuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "Disney+",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/nhl.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
-      "r": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
-      "mark": "/img/cards/hero/mark-nhl.png?v=1"
-    }
-  },
-  {
-    "id": "espn-401892888",
-    "title": "Calgary Flames vs Nashville Predators",
-    "name": "Calgary Flames vs Nashville Predators",
-    "category": "hockey",
-    "league": "National Hockey League",
-    "tag": "National Hockey League",
-    "teams": {
-      "home": {
-        "name": "Calgary Flames",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Nashville Predators",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
-        "color": ""
-      }
-    },
-    "date": 1796778000000,
-    "status": "live",
-    "poster": "/img/cards/nhl/401892888.jpg?v=spl2nf",
-    "isEspn": true,
-    "ppvId": "nhl/2026-12-08/nsh-cgy",
-    "broadcaster": "ESPN+",
-    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-    "tvChannels": [
-      {
-        "id": "9047d6ff46",
-        "name": "Sportsnet West",
-        "lang": "en"
-      },
-      {
-        "id": "0def19c867",
-        "name": "NHL Gamecenter",
-        "lang": ""
-      }
-    ],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "ESPN+ HD"
-      },
-      {
-        "source": "c",
-        "id": "espn-401892888",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "nhl/2026-12-08/nsh-cgy_540p",
-        "name": "SD | ESPN+",
-        "iframe": "enc:cDA0NV95Z2MtaHNuLzgwLTIxLTYyMDIvbGhuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "ESPN+",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/nhl.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
-      "r": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
-      "mark": "/img/cards/hero/mark-nhl.png?v=1"
-    }
-  },
-  {
-    "id": "espn-401892889",
-    "title": "Minnesota Wild vs Edmonton Oilers",
-    "name": "Minnesota Wild vs Edmonton Oilers",
-    "category": "hockey",
-    "league": "National Hockey League",
-    "tag": "National Hockey League",
-    "teams": {
-      "home": {
-        "name": "Minnesota Wild",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Edmonton Oilers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-        "color": ""
-      }
-    },
-    "date": 1796778000000,
-    "status": "live",
-    "poster": "/img/cards/nhl/401892889.jpg?v=spl2nf",
-    "isEspn": true,
-    "ppvId": "nhl/2026-12-08/edm-min",
-    "broadcaster": "TNT",
-    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-    "tvChannels": [
-      {
-        "id": "267f9c71ba",
-        "name": "Viaplay Sports 2 UK",
-        "lang": "en"
-      },
-      {
-        "id": "b0362efc67",
-        "name": "Sportsnet One",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "TNT HD"
-      },
-      {
-        "source": "c",
-        "id": "espn-401892889",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "nhl/2026-12-08/edm-min_540p",
-        "name": "SD | TNT",
-        "iframe": "enc:cDA0NV9uaW0tbWRlLzgwLTIxLTYyMDIvbGhuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "TNT",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/nhl.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-      "r": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-      "mark": "/img/cards/hero/mark-nhl.png?v=1"
-    }
-  },
-  {
-    "id": "tsdb-2596945",
-    "title": "Salt Lake City Stars vs Santa Cruz Warriors",
-    "name": "Salt Lake City Stars vs Santa Cruz Warriors",
-    "category": "basketball",
-    "league": "NBA G League",
-    "tag": "NBA G League",
-    "teams": {
-      "home": {
-        "name": "Salt Lake City Stars",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/y0jbcn1757851068.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Santa Cruz Warriors",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8lwky91574003946.png",
-        "color": ""
-      }
-    },
-    "date": 1796778000000,
-    "status": "live",
-    "poster": "/img/cards/m/871369ca5a990c7f.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/u96k271549480775.png",
-    "tvChannels": [
-      {
-        "id": "f00beb2c93",
-        "name": "NBCS Bay Area",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2596945",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/871369ca5a990c7f.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/y0jbcn1757851068.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/8lwky91574003946.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/u96k271549480775.png"
-    }
-  },
-  {
-    "id": "mm-fight-ppv-33570",
-    "title": "WWE NXT",
-    "name": "WWE NXT",
-    "category": "fight",
-    "league": "WWE",
-    "tag": "WWE",
-    "kind": "event",
-    "date": 1796778000000,
-    "endsAt": 1796788800000,
-    "status": "live",
-    "poster": "/img/x/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg",
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "ppvId": "wwe/2026-12-08",
-    "isEspn": true,
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "wwe/2026-12-08_540p",
-        "name": "SD | CW on ESPN",
-        "iframe": "enc:cDA0NV84MC0yMS02MjAyL2V3dy9kZWJtZS9haXNhLmdvbGItZG9vZmlhdC8vOnNwdHRo",
-        "locale": "en"
-      }
-    ],
-    "isManual": true,
-    "imgB": true,
-    "ppvChannel": "CW on ESPN",
-    "ppvLocale": "en"
-  },
-  {
-    "id": "espn-401921884",
-    "title": "Penn State Nittany Lions vs Nebraska Cornhuskers",
-    "name": "Penn State Nittany Lions vs Nebraska Cornhuskers",
-    "category": "basketball",
-    "league": "NCAA Men's Basketball",
-    "tag": "NCAA Men's Basketball",
-    "teams": {
-      "home": {
-        "name": "Penn State Nittany Lions",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Nebraska Cornhuskers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-        "color": ""
-      }
-    },
-    "date": 1796778540000,
-    "status": "live",
-    "poster": "/img/cards/mens-college-basketball/401921884.jpg?v=3nf",
-    "isEspn": true,
-    "ppvId": "cbb/2026-12-08/neb-psu",
-    "broadcaster": "BTN",
-    "leagueLogo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-    "tvChannels": [],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "BTN HD"
-      },
-      {
-        "source": "c",
-        "id": "espn-401921884",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "cbb/2026-12-08/neb-psu_540p",
-        "name": "SD | BTN",
-        "iframe": "enc:cDA0NV91c3AtYmVuLzgwLTIxLTYyMDIvYmJjL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "BTN",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/mens-college-basketball/401921884.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-      "r": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-      "mark": "/img/cards/hero/mark-mens-college-basketball.png?v=1"
-    }
-  },
-  {
-    "id": "mm-own-143694953a",
-    "title": "Millonarios vs Deportivo Cali",
-    "category": "football",
-    "league": "Liga BetPlay Colombia",
-    "poster": "/img/cards/m/6b7fa3cf2ebecde7.jpg?v=3nf.t4s",
-    "status": "live",
-    "date": 1796778900000,
-    "endsAt": 1796790600000,
-    "kind": "match",
-    "auto": "own",
-    "teams": {
-      "home": {
-        "name": "Millonarios",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5484.png"
-      },
-      "away": {
-        "name": "Deportivo Cali",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2672.png"
-      }
-    },
-    "tvChannels": [
-      {
-        "id": "e5d6157638",
-        "name": "Fox Deportes",
-        "lang": "es"
-      }
-    ],
-    "sources": [
-      {
-        "source": "manual",
-        "id": "m-mm-own-143694953a"
-      }
-    ],
-    "substreams": [],
-    "isManual": true,
-    "imgB": true,
-    "pAlt": "",
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/6b7fa3cf2ebecde7.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/5484.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/2672.png",
-      "mark": "https://i.imgur.com/FetkA0F.png"
-    }
-  },
-  {
-    "id": "espn-401906786",
-    "title": "Duke Blue Devils vs Georgia Bulldogs",
-    "name": "Duke Blue Devils vs Georgia Bulldogs",
-    "category": "basketball",
-    "league": "NCAA Men's Basketball",
-    "tag": "NCAA Men's Basketball",
-    "teams": {
-      "home": {
-        "name": "Duke Blue Devils",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Georgia Bulldogs",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-        "color": ""
-      }
-    },
-    "date": 1796781600000,
-    "status": "live",
-    "poster": "/img/cards/mens-college-basketball/401906786.jpg?v=3nf",
-    "isEspn": true,
-    "ppvId": "cbb/2026-12-08/uga-duke",
-    "broadcaster": "ESPN",
-    "leagueLogo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-    "tvChannels": [
-      {
-        "id": "26e4646f90",
-        "name": "TSN1",
-        "lang": "en"
-      },
-      {
-        "id": "e9c0ee8ab4",
-        "name": "TSN4",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "ESPN HD"
-      },
-      {
-        "source": "c",
-        "id": "espn-401906786",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "cbb/2026-12-08/uga-duke_540p",
-        "name": "SD | ESPN",
-        "iframe": "enc:cDA0NV9la3VkLWFndS84MC0yMS02MjAyL2JiYy9kZWJtZS9haXNhLmdvbGItZG9vZmlhdC8vOnNwdHRo",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "ESPN",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/mens-college-basketball/401906786.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-      "r": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-      "mark": "/img/cards/hero/mark-mens-college-basketball.png?v=1"
-    }
-  },
-  {
-    "id": "tsdb-2621588",
-    "title": "Arkansas vs Oakland",
-    "name": "Arkansas vs Oakland",
-    "category": "basketball",
-    "league": "NCAA Division I Basketball Mens",
-    "tag": "NCAA Division I Basketball Mens",
-    "teams": {
-      "home": {
-        "name": "Arkansas",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/g5gpnb1580998097.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Oakland",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/g4bgbs1584969524.png",
-        "color": ""
-      }
-    },
-    "date": 1796781600000,
-    "status": "live",
-    "poster": "/img/cards/m/b48804d1535c4655.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/ibf3d21731087087.png",
-    "tvChannels": [
-      {
-        "id": "3c5686770c",
-        "name": "SEC Network USA",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2621588",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/b48804d1535c4655.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/g5gpnb1580998097.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/g4bgbs1584969524.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/ibf3d21731087087.png"
-    }
-  },
-  {
-    "id": "tsdb-2628844",
-    "title": "DePaul vs Maine",
-    "name": "DePaul vs Maine",
-    "category": "basketball",
-    "league": "NCAA Division I Basketball Mens",
-    "tag": "NCAA Division I Basketball Mens",
-    "teams": {
-      "home": {
-        "name": "DePaul",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dcibjx1794249875.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Maine",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/d4bv5l1583785618.png",
-        "color": ""
-      }
-    },
-    "date": 1796781600000,
-    "status": "live",
-    "poster": "/img/cards/m/93b1d8e1bc38bf74.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/ibf3d21731087087.png",
-    "tvChannels": [
-      {
-        "id": "71e77efd3b",
-        "name": "truTV USA",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2628844",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/93b1d8e1bc38bf74.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/dcibjx1794249875.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/d4bv5l1583785618.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/ibf3d21731087087.png"
-    }
-  },
-  {
     "id": "espn-1528711",
     "title": "Australia vs New Zealand",
     "name": "Australia vs New Zealand",
@@ -783,862 +47,6 @@
     "substreams": []
   },
   {
-    "id": "espn-401937080",
-    "title": "Memphis Grizzlies vs San Antonio Spurs",
-    "name": "Memphis Grizzlies vs San Antonio Spurs",
-    "category": "basketball",
-    "league": "National Basketball Association",
-    "tag": "National Basketball Association",
-    "teams": {
-      "home": {
-        "name": "Memphis Grizzlies",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "color": ""
-      },
-      "away": {
-        "name": "San Antonio Spurs",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "color": ""
-      }
-    },
-    "date": 1796783400000,
-    "status": "live",
-    "poster": "/img/cards/nba/401937080.jpg?v=ghst2nf",
-    "isEspn": true,
-    "ppvId": "nba/2026-12-08/sa-mem",
-    "broadcaster": "Prime Video",
-    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-    "tvChannels": [
-      {
-        "id": "4e9279ddc4",
-        "name": "NBA League Pass",
-        "lang": ""
-      },
-      {
-        "id": "0278c7d01a",
-        "name": "5Sport Israel",
-        "lang": "he"
-      }
-    ],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Prime Video HD"
-      },
-      {
-        "source": "c",
-        "id": "espn-401937080",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "nba/2026-12-08/sa-mem_540p",
-        "name": "SD | Prime Video",
-        "iframe": "enc:cDA0NV9tZW0tYXMvODAtMjEtNjIwMi9hYm4vZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "Prime Video",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/nba/401937080.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-      "r": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "mark": "/img/cards/hero/mark-nba.png?v=1"
-    }
-  },
-  {
-    "id": "espn-401917563",
-    "title": "San Diego Toreros vs USC Trojans",
-    "name": "San Diego Toreros vs USC Trojans",
-    "category": "basketball",
-    "league": "NCAA Men's Basketball",
-    "tag": "NCAA Men's Basketball",
-    "teams": {
-      "home": {
-        "name": "San Diego Toreros",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
-        "color": ""
-      },
-      "away": {
-        "name": "USC Trojans",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-        "color": ""
-      }
-    },
-    "date": 1796783400000,
-    "status": "live",
-    "poster": "/img/cards/mens-college-basketball/401917563.jpg?v=3nf",
-    "isEspn": true,
-    "ppvId": "cbb/2026-12-08/usc-usd",
-    "broadcaster": "ESPN2",
-    "leagueLogo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-    "tvChannels": [],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "ESPN2 HD"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "cbb/2026-12-08/usc-usd_540p",
-        "name": "SD | ESPN2",
-        "iframe": "enc:cDA0NV9kc3UtY3N1LzgwLTIxLTYyMDIvYmJjL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "ESPN2",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/mens-college-basketball/401917563.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
-      "r": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-      "mark": "/img/cards/hero/mark-mens-college-basketball.png?v=1"
-    }
-  },
-  {
-    "id": "espn-401892890",
-    "title": "San Jose Sharks vs Seattle Kraken",
-    "name": "San Jose Sharks vs Seattle Kraken",
-    "category": "hockey",
-    "league": "National Hockey League",
-    "tag": "National Hockey League",
-    "teams": {
-      "home": {
-        "name": "San Jose Sharks",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Seattle Kraken",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
-        "color": ""
-      }
-    },
-    "date": 1796785200000,
-    "status": "live",
-    "poster": "/img/cards/nhl/401892890.jpg?v=spl2nf",
-    "isEspn": true,
-    "ppvId": "nhl/2026-12-08/sea-sj",
-    "broadcaster": "ESPN+",
-    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-    "tvChannels": [
-      {
-        "id": "5ba39a95b5",
-        "name": "Viaplay Sports 1 UK",
-        "lang": "en"
-      },
-      {
-        "id": "b0362efc67",
-        "name": "Sportsnet One",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "NBC Sports BA HD"
-      },
-      {
-        "source": "c",
-        "id": "espn-401892890",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "nhl/2026-12-08/sea-sj_540p",
-        "name": "SD | NBC Sports BA",
-        "iframe": "enc:cDA0NV9qcy1hZXMvODAtMjEtNjIwMi9saG4vZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "NBC Sports BA",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/nhl.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-      "r": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
-      "mark": "/img/cards/hero/mark-nhl.png?v=1"
-    }
-  },
-  {
-    "id": "tsdb-2621590",
-    "title": "Washington vs Southern Utah",
-    "name": "Washington vs Southern Utah",
-    "category": "basketball",
-    "league": "NCAA Division I Basketball Mens",
-    "tag": "NCAA Division I Basketball Mens",
-    "teams": {
-      "home": {
-        "name": "Washington",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/3gb4wh1580683776.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Southern Utah",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ijmeo31585927099.png",
-        "color": ""
-      }
-    },
-    "date": 1796785200000,
-    "status": "live",
-    "poster": "/img/cards/m/398a2263f3ff90da.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/ibf3d21731087087.png",
-    "tvChannels": [
-      {
-        "id": "4c830cb083",
-        "name": "BTN USA",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2621590",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/398a2263f3ff90da.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/3gb4wh1580683776.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/ijmeo31585927099.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/ibf3d21731087087.png"
-    }
-  },
-  {
-    "id": "247-nfl-network",
-    "title": "NFL Network",
-    "name": "NFL Network",
-    "category": "24/7-streams",
-    "league": "American Football",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-nfl-network.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "nfl-network",
-    "ppvChannel": "NFL Network",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "NFL Network HD"
-      },
-      {
-        "source": "c",
-        "id": "247-nfl-network",
-        "name": "TV"
-      }
-    ],
-    "tvChannels": [
-      {
-        "id": "1ac9bf5091",
-        "name": "NFL RedZone",
-        "lang": "en"
-      }
-    ]
-  },
-  {
-    "id": "247-247-fox-footy",
-    "title": "Fox Footy",
-    "name": "Fox Footy",
-    "category": "24/7-streams",
-    "league": "Australian Football",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-247-fox-footy.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "247-fox-footy",
-    "ppvChannel": "Fox Footy",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ]
-  },
-  {
-    "id": "247-247-willow",
-    "title": "Willow",
-    "name": "Willow",
-    "category": "24/7-streams",
-    "league": "Cricket",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-247-willow.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "247-willow",
-    "ppvChannel": "Willow",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ]
-  },
-  {
-    "id": "247-247-fox-cricket",
-    "title": "Fox Cricket",
-    "name": "Fox Cricket",
-    "category": "24/7-streams",
-    "league": "Cricket",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-247-fox-cricket.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "247-fox-cricket",
-    "ppvChannel": "Fox Cricket",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ]
-  },
-  {
-    "id": "247-nhl-network-29780",
-    "title": "NHL Network",
-    "name": "NHL Network",
-    "category": "24/7-streams",
-    "league": "Ice Hockey",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-nhl-network-29780.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "nhl-network-29780",
-    "ppvChannel": "NHL Network",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ]
-  },
-  {
-    "id": "247-247-fox-league",
-    "title": "Fox League",
-    "name": "Fox League",
-    "category": "24/7-streams",
-    "league": "Rugby League",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-247-fox-league.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "247-fox-league",
-    "ppvChannel": "Fox League",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ]
-  },
-  {
-    "id": "247-247-south-park",
-    "title": "South Park",
-    "name": "South Park",
-    "category": "24/7-streams",
-    "league": "Cartoons",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-247-south-park.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "247-south-park",
-    "ppvChannel": "South Park",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ]
-  },
-  {
-    "id": "247-247-family-guy",
-    "title": "Family Guy",
-    "name": "Family Guy",
-    "category": "24/7-streams",
-    "league": "Cartoons",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-247-family-guy.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "247-family-guy",
-    "ppvChannel": "Family Guy",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ]
-  },
-  {
-    "id": "247-247-the-simpsons",
-    "title": "The Simpsons",
-    "name": "The Simpsons",
-    "category": "24/7-streams",
-    "league": "Cartoons",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-247-the-simpsons.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "247-the-simpsons",
-    "ppvChannel": "The Simpsons",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ]
-  },
-  {
-    "id": "247-rally-tv",
-    "title": "Rally TV",
-    "name": "Rally TV",
-    "category": "24/7-streams",
-    "league": "Motorsport",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-rally-tv.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "rally-tv",
-    "ppvChannel": "Rally TV",
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "Server 1"
-      }
-    ]
-  },
-  {
-    "id": "247-dl-40",
-    "title": "Tennis Channel",
-    "name": "Tennis Channel",
-    "category": "24/7-streams",
-    "league": "Tennis",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-dl-40.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "",
-    "tvChannels": [
-      {
-        "id": "229d7c7755",
-        "name": "Tennis Channel",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "247-dl-40",
-        "name": "TV"
-      }
-    ]
-  },
-  {
-    "id": "247-dl-70",
-    "title": "Sky Sports Golf",
-    "name": "Sky Sports Golf",
-    "category": "24/7-streams",
-    "league": "Golf",
-    "tag": "24/7",
-    "date": 1796787904108,
-    "status": "live",
-    "always_live": true,
-    "poster": "/img/cards/247/247-dl-70.jpg?v=6",
-    "isEspn": true,
-    "teams": {
-      "home": {
-        "name": "",
-        "badge": ""
-      },
-      "away": {
-        "name": "",
-        "badge": ""
-      }
-    },
-    "substreams": [],
-    "ppvId": "",
-    "tvChannels": [
-      {
-        "id": "9f5dca47df",
-        "name": "Sky Sports Golf",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "247-dl-70",
-        "name": "TV"
-      }
-    ]
-  },
-  {
-    "id": "espn-401875303",
-    "title": "Cairns Taipans vs Adelaide 36ers",
-    "name": "Cairns Taipans vs Adelaide 36ers",
-    "category": "basketball",
-    "league": "National Basketball League",
-    "tag": "National Basketball League",
-    "teams": {
-      "home": {
-        "name": "Cairns Taipans",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Adelaide 36ers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
-        "color": ""
-      }
-    },
-    "date": 1796805000000,
-    "status": "upcoming",
-    "poster": "/img/cards/nbl/401875303.jpg?v=3nf",
-    "isEspn": true,
-    "ppvId": "nbl/2026-12-09/cns-adl",
-    "broadcaster": "",
-    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nbl.png",
-    "tvChannels": [],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "ESPN HD"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "nbl/2026-12-09/cns-adl_540p",
-        "name": "SD | ESPN",
-        "iframe": "enc:cDA0NV9sZGEtc25jLzkwLTIxLTYyMDIvbGJuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "ESPN",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/nbl/401875303.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
-      "r": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
-      "mark": "/img/cards/hero/mark-nbl.png?v=1"
-    }
-  },
-  {
-    "id": "tsdb-2627014",
-    "title": "NJPW World Tag League Day 13",
-    "name": "NJPW World Tag League Day 13",
-    "category": "fight",
-    "league": "NJPW",
-    "tag": "NJPW",
-    "teams": {
-      "home": {
-        "name": "NJPW World Tag League Day 13",
-        "badge": "",
-        "color": ""
-      },
-      "away": {
-        "name": "",
-        "badge": "",
-        "color": ""
-      }
-    },
-    "date": 1796808600000,
-    "status": "upcoming",
-    "poster": null,
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/yupupv1454525139.png",
-    "tvChannels": [
-      {
-        "id": "ccf40ae2e7",
-        "name": "Sportv3 Brazil",
-        "lang": "pt"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2627014",
-        "name": "TV"
-      }
-    ],
-    "substreams": []
-  },
-  {
-    "id": "tsdb-2625475",
-    "title": "Siarka Tarnobrzeg vs Stal Rzeszów",
-    "name": "Siarka Tarnobrzeg vs Stal Rzeszów",
-    "category": "football",
-    "league": "Polish Cup",
-    "tag": "Polish Cup",
-    "teams": {
-      "home": {
-        "name": "Siarka Tarnobrzeg",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/n03z2x1767937094.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Stal Rzeszów",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mdyyiv1655569395.png",
-        "color": ""
-      }
-    },
-    "date": 1796814000000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/9e7f2e7739b3778c.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/t5x8f41772206659.png",
-    "tvChannels": [
-      {
-        "id": "49f1316771",
-        "name": "TVP Sport Poland",
-        "lang": "pl"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2625475",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/9e7f2e7739b3778c.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/n03z2x1767937094.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/mdyyiv1655569395.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/t5x8f41772206659.png"
-    }
-  },
-  {
-    "id": "tsdb-2586161",
-    "title": "BC Enisey vs PBC Lokomotiv Kuban",
-    "name": "BC Enisey vs PBC Lokomotiv Kuban",
-    "category": "basketball",
-    "league": "Russian VTB United League",
-    "tag": "Russian VTB United League",
-    "teams": {
-      "home": {
-        "name": "BC Enisey",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/fji1v91759415259.png",
-        "color": ""
-      },
-      "away": {
-        "name": "PBC Lokomotiv Kuban",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/hakleu1680700695.png",
-        "color": ""
-      }
-    },
-    "date": 1796819400000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/d481f45cf9c2a7ce.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/5jibk81521140717.png",
-    "tvChannels": [
-      {
-        "id": "7e4dc93360",
-        "name": "Match Igra Russia",
-        "lang": ""
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2586161",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/d481f45cf9c2a7ce.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/fji1v91759415259.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/hakleu1680700695.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/5jibk81521140717.png"
-    }
-  },
-  {
     "id": "tsdb-2580332",
     "title": "Gol Gohar Sirjan vs Al-Muharraq",
     "name": "Gol Gohar Sirjan vs Al-Muharraq",
@@ -1658,7 +66,7 @@
       }
     },
     "date": 1796823900000,
-    "status": "upcoming",
+    "status": "live",
     "poster": "/img/cards/m/3fdd0b597ac7d8b9.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
@@ -1718,7 +126,7 @@
       }
     },
     "date": 1796823900000,
-    "status": "upcoming",
+    "status": "live",
     "poster": "/img/cards/m/9e29448593023f15.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
@@ -1757,6 +165,426 @@
       "r": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
       "mark": "https://r2.thesportsdb.com/images/media/league/badge/sfg2dl1719686962.png"
     }
+  },
+  {
+    "id": "247-nfl-network",
+    "title": "NFL Network",
+    "name": "NFL Network",
+    "category": "24/7-streams",
+    "league": "American Football",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-nfl-network.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "nfl-network",
+    "ppvChannel": "NFL Network",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "NFL Network HD"
+      },
+      {
+        "source": "c",
+        "id": "247-nfl-network",
+        "name": "TV"
+      }
+    ],
+    "tvChannels": [
+      {
+        "id": "1ac9bf5091",
+        "name": "NFL RedZone",
+        "lang": "en"
+      }
+    ]
+  },
+  {
+    "id": "247-247-fox-footy",
+    "title": "Fox Footy",
+    "name": "Fox Footy",
+    "category": "24/7-streams",
+    "league": "Australian Football",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-247-fox-footy.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "247-fox-footy",
+    "ppvChannel": "Fox Footy",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Server 1"
+      }
+    ]
+  },
+  {
+    "id": "247-247-willow",
+    "title": "Willow",
+    "name": "Willow",
+    "category": "24/7-streams",
+    "league": "Cricket",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-247-willow.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "247-willow",
+    "ppvChannel": "Willow",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Server 1"
+      }
+    ]
+  },
+  {
+    "id": "247-247-fox-cricket",
+    "title": "Fox Cricket",
+    "name": "Fox Cricket",
+    "category": "24/7-streams",
+    "league": "Cricket",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-247-fox-cricket.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "247-fox-cricket",
+    "ppvChannel": "Fox Cricket",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Server 1"
+      }
+    ]
+  },
+  {
+    "id": "247-nhl-network-29780",
+    "title": "NHL Network",
+    "name": "NHL Network",
+    "category": "24/7-streams",
+    "league": "Ice Hockey",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-nhl-network-29780.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "nhl-network-29780",
+    "ppvChannel": "NHL Network",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Server 1"
+      }
+    ]
+  },
+  {
+    "id": "247-247-fox-league",
+    "title": "Fox League",
+    "name": "Fox League",
+    "category": "24/7-streams",
+    "league": "Rugby League",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-247-fox-league.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "247-fox-league",
+    "ppvChannel": "Fox League",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Server 1"
+      }
+    ]
+  },
+  {
+    "id": "247-247-south-park",
+    "title": "South Park",
+    "name": "South Park",
+    "category": "24/7-streams",
+    "league": "Cartoons",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-247-south-park.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "247-south-park",
+    "ppvChannel": "South Park",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Server 1"
+      }
+    ]
+  },
+  {
+    "id": "247-247-family-guy",
+    "title": "Family Guy",
+    "name": "Family Guy",
+    "category": "24/7-streams",
+    "league": "Cartoons",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-247-family-guy.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "247-family-guy",
+    "ppvChannel": "Family Guy",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Server 1"
+      }
+    ]
+  },
+  {
+    "id": "247-247-the-simpsons",
+    "title": "The Simpsons",
+    "name": "The Simpsons",
+    "category": "24/7-streams",
+    "league": "Cartoons",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-247-the-simpsons.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "247-the-simpsons",
+    "ppvChannel": "The Simpsons",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Server 1"
+      }
+    ]
+  },
+  {
+    "id": "247-rally-tv",
+    "title": "Rally TV",
+    "name": "Rally TV",
+    "category": "24/7-streams",
+    "league": "Motorsport",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-rally-tv.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "rally-tv",
+    "ppvChannel": "Rally TV",
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Server 1"
+      }
+    ]
+  },
+  {
+    "id": "247-dl-40",
+    "title": "Tennis Channel",
+    "name": "Tennis Channel",
+    "category": "24/7-streams",
+    "league": "Tennis",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-dl-40.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "",
+    "tvChannels": [
+      {
+        "id": "229d7c7755",
+        "name": "Tennis Channel",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "247-dl-40",
+        "name": "TV"
+      }
+    ]
+  },
+  {
+    "id": "247-dl-70",
+    "title": "Sky Sports Golf",
+    "name": "Sky Sports Golf",
+    "category": "24/7-streams",
+    "league": "Golf",
+    "tag": "24/7",
+    "date": 1796823903503,
+    "status": "live",
+    "always_live": true,
+    "poster": "/img/cards/247/247-dl-70.jpg?v=6",
+    "isEspn": true,
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "substreams": [],
+    "ppvId": "",
+    "tvChannels": [
+      {
+        "id": "9f5dca47df",
+        "name": "Sky Sports Golf",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "247-dl-70",
+        "name": "TV"
+      }
+    ]
   },
   {
     "id": "tsdb-2625477",
@@ -3281,56 +2109,6 @@
     }
   },
   {
-    "id": "tsdb-2584475",
-    "title": "Landerneau Bretagne Basket vs Bourges Women",
-    "name": "Landerneau Bretagne Basket vs Bourges Women",
-    "category": "basketball",
-    "league": "Ligue Féminine de Basketball",
-    "tag": "Ligue Féminine de Basketball",
-    "teams": {
-      "home": {
-        "name": "Landerneau Bretagne Basket",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1zaigv1742042459.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Bourges Women",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rcdint1721674041.png",
-        "color": ""
-      }
-    },
-    "date": 1796842800000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/e2d5136d4e9f8343.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/o5r1we1746284587.png",
-    "tvChannels": [
-      {
-        "id": "5761a965ac",
-        "name": "Sport en France",
-        "lang": "fr"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2584475",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/e2d5136d4e9f8343.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/1zaigv1742042459.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/rcdint1721674041.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/o5r1we1746284587.png"
-    }
-  },
-  {
     "id": "tsdb-2588506",
     "title": "Reyer Venezia Mestre vs U-BT Cluj-Napoca",
     "name": "Reyer Venezia Mestre vs U-BT Cluj-Napoca",
@@ -3556,6 +2334,56 @@
     "isEspn": true,
     "ppvChannel": "ESPN+",
     "ppvLocale": "en"
+  },
+  {
+    "id": "tsdb-2584475",
+    "title": "Landerneau Bretagne Basket vs Bourges Women",
+    "name": "Landerneau Bretagne Basket vs Bourges Women",
+    "category": "basketball",
+    "league": "Ligue Féminine de Basketball",
+    "tag": "Ligue Féminine de Basketball",
+    "teams": {
+      "home": {
+        "name": "Landerneau Bretagne Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1zaigv1742042459.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Bourges Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rcdint1721674041.png",
+        "color": ""
+      }
+    },
+    "date": 1796844600000,
+    "status": "upcoming",
+    "poster": "/img/cards/m/e2d5136d4e9f8343.jpg?v=3nf.t4l",
+    "isEspn": true,
+    "ppvId": "",
+    "broadcaster": "",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/o5r1we1746284587.png",
+    "tvChannels": [
+      {
+        "id": "5761a965ac",
+        "name": "Sport en France",
+        "lang": "fr"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "tsdb-2584475",
+        "name": "TV"
+      }
+    ],
+    "substreams": [],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/e2d5136d4e9f8343.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/1zaigv1742042459.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/rcdint1721674041.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/o5r1we1746284587.png"
+    }
   },
   {
     "id": "tsdb-2588512",
@@ -4723,6 +3551,6 @@
       "r": "https://r2.thesportsdb.com/images/media/team/badge/xc5swi1580251073.png",
       "mark": "https://r2.thesportsdb.com/images/media/league/badge/ibf3d21731087087.png"
     },
-    "timestamp": 1796787900.0
+    "timestamp": 1796823900.0
   }
 ]
