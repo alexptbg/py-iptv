@@ -265,7 +265,6 @@ async def main() -> None:
     if result.returncode != 0:
         raise RuntimeError(f"make-links.py failed: {result.stderr.strip()}")
 
-
 if __name__ == "__main__":
     asyncio.run(main())
 
