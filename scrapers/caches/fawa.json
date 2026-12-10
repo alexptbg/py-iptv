@@ -1,130 +1,322 @@
 {
-  "[World Cup U17] Spain U17 vs Senegal U17 (FAWA)": {
-    "source": "http://193.47.62.55/hls/KKKI.m3u8",
+  "[UEFA League] UEFA Europa-Conference Simulcast (FAWA)": {
+    "source": "http://193.47.62.41/hls/ddddaaaA.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
+    "timestamp": 1796928300.0,
     "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Spain%20U17%20vs%20Senegal%20U17.html"
+    "link": "http://www.fawanews.sc/UEFA%20Europa%20League%20Simulcast.html"
+  },
+  "[UEFA Europa League] Omonia vs Celtic 1 (FAWA)": {
+    "source": "http://193.47.62.50/hls/LFFAAAF.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Omonia%20vs%20Celtic.html"
+  },
+  "[UEFA Europa League] Omonia vs Celtic 2 (FAWA)": {
+    "source": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4630626_gqzm.m3u8?auth_key=1796928306-0-0-363ff0791be018ab9fb793a2385947e3&token=68bb10977492df68&device=4&platform=rrty",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Omonia%20vs%20Celtic%20---%20CH%202.html"
+  },
+  "[UEFA Europa League] Jagiellonia vs Crystal Palace 1 (FAWA)": {
+    "source": "http://193.47.62.59/hls/LFFAAF.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Jagiellonia%20vs%20Crystal%20Palace.html"
+  },
+  "[UEFA Europa League] Jagiellonia vs Crystal Palace 2 (FAWA)": {
+    "source": "https://hdl4.hzzdkj.cn/live/95148614.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Jagiellonia%20vs%20Crystal%20Palace%20---%20CH%202.html"
+  },
+  "[UEFA Europa League] Celje vs Olympiacos (FAWA)": {
+    "source": "http://193.47.62.59/hls/LFFAF.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Celje%20vs%20Olympiacos.html"
+  },
+  "[UEFA Europa League] H Beer Sheva vs Juventus 1 (FAWA)": {
+    "source": "http://193.47.62.59/hls/LFFF.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/H%20Beer%20Sheva%20vs%20Juventus.html"
+  },
+  "[UEFA Europa League] H Beer Sheva vs Juventus 2 (FAWA)": {
+    "source": "https://hdl4.hzzdkj.cn/live/88829205.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/H%20Beer%20Sheva%20vs%20Juventus%20---%20CH%202.html"
+  },
+  "[UEFA Europa League] Rennes vs Dinamo Zagreb (FAWA)": {
+    "source": "http://193.47.62.44/hls/GIIIAAAQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Rennes%20vs%20Dinamo%20Zagreb.html"
+  },
+  "[UEFA Europa League] RSC Anderlecht vs Hoffenheim (FAWA)": {
+    "source": "http://193.47.62.44/hls/GIIIAAAQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/RSC%20Anderlecht%20vs%20Hoffenheim.html"
+  },
+  "[UEFA Europa League] Marseille vs Celta Vigo (FAWA)": {
+    "source": "http://193.47.62.44/hls/GIIIAAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Marseille%20vs%20Celta%20Vigo.html"
+  },
+  "[UEFA Europa League] AZ Alkmaar vs Sturm Graz (FAWA)": {
+    "source": "http://193.47.62.41/hls/GIIIAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/AZ%20Alkmaar%20vs%20Sturm%20Graz.html"
+  },
+  "[UEFA Europa League] Ararat-Armenia vs NEC Nijmegen (FAWA)": {
+    "source": "http://193.47.62.41/hls/GIIIA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Ararat-Armenia%20vs%20NEC%20Nijmegen.html"
+  },
+  "[UEFA Conference League] Freiburg vs Panathinaikos (FAWA)": {
+    "source": "http://193.47.62.41/hls/GIII.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Freiburg%20vs%20Panathinaikos.html"
+  },
+  "[UEFA Conference League] Trabzonspor vs Jablonec (FAWA)": {
+    "source": "http://193.47.62.55/hls/NFFFFAAAQQAQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Trabzonspor%20vs%20Jablonec.html"
+  },
+  "[UEFA Conference League] Riga FC vs Atalanta (FAWA)": {
+    "source": "http://193.47.62.55/hls/NFFFFAAAQQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Riga%20FC%20vs%20Atalanta.html"
+  },
+  "[UEFA Conference League] Lincoln Red Imps vs Midtjylland (FAWA)": {
+    "source": "http://193.47.62.55/hls/NFFFFAAAQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Lincoln%20Red%20Imps%20vs%20Midtjylland.html"
+  },
+  "[UEFA Conference League] KuPS vs CSKA Sofia (FAWA)": {
+    "source": "http://193.47.62.55/hls/NFFFFAAAQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/KuPS%20vs%20CSKA%20Sofia.html"
+  },
+  "[UEFA Conference League] Iberia 1999 vs Crvena Zvezda (FAWA)": {
+    "source": "http://193.47.62.55/hls/NFFFFAAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Iberia%201999%20vs%20Crvena%20Zvezda.html"
+  },
+  "[UEFA Conference League] Getafe vs Inter Escaldes (FAWA)": {
+    "source": "http://193.47.62.55/hls/NFFFFAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Getafe%20vs%20Inter%20Escaldes.html"
+  },
+  "[UEFA Conference League] FC Copenhagen vs Lugano (FAWA)": {
+    "source": "http://193.47.62.55/hls/NFFFFA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/FC%20Copenhagen%20vs%20Lugano.html"
+  },
+  "[UEFA Conference League] Brann vs Sporting Braga (FAWA)": {
+    "source": "http://193.47.62.55/hls/NFFFF.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/20296.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Brann%20vs%20Sporting%20Braga.html"
+  },
+  "[Boxing] Boxing : Tshikeva vs Huni (FAWA)": {
+    "source": "http://193.47.62.55/hls/dddd.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "PPV.EVENTS.Dummy.us",
+    "link": "http://www.fawanews.sc/Boxing_Tshikeva%20vs%20Huni.html"
+  },
+  "[Handball EHF Euro Women] Montenegro W vs Norway W (FAWA)": {
+    "source": "http://193.47.62.55/hls/D1111QQQQQ.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Montenegro%20W%20vs%20Norway%20W.html"
+  },
+  "[Basketball Euroleague] Hapoel Tel Aviv vs Lyon-Villeurbanne (FAWA)": {
+    "source": "http://193.47.62.55/hls/D1111QQQQ.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Hapoel%20Tel%20Aviv%20vs%20Lyon-Villeurbanne.html"
+  },
+  "[Swiss Ice Hockey Games] Sweden vs Switzerland (FAWA)": {
+    "source": "http://193.47.62.55/hls/D1111QQQ.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Sweden%20vs%20Switzerland.html"
+  },
+  "[Egypt Premier League] Ghazl El Mahallah vs Al Ahly (FAWA)": {
+    "source": "http://193.47.62.55/hls/D1111Q.m3u8",
+    "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Ghazl%20El%20Mahallah%20vs%20Al%20Ahly.html"
+  },
+  "[Egypt Premier League] Abu Qir Semad vs Smouha (FAWA)": {
+    "source": "http://193.47.62.55/hls/D1111.m3u8",
+    "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Abu%20Qir%20Semad%20vs%20Smouha.html"
+  },
+  "[Basketball Euroleague] Zalgiris Kaunas vs Baskonia (FAWA)": {
+    "source": "http://193.47.62.55/hls/D1111QQ.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Zalgiris%20Kaunas%20vs%20Baskonia.html"
+  },
+  "[Basketball Euroleague] Fenerbahce vs Anadolu Efes (FAWA)": {
+    "source": "http://193.47.62.55/hls/LFFAAAQF.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Fenerbahce%20vs%20Anadolu%20Efes.html"
+  },
+  "[Saudi Premier League] Al Diriyah vs Al Fayha (FAWA)": {
+    "source": "http://193.47.62.55/hls/wawawaq.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Al%20Diriyah%20vs%20Al%20Fayha.html"
+  },
+  "[Swiss Ice Hockey Games] Finland vs Czech Republic (FAWA)": {
+    "source": "http://193.47.62.55/hls/wawawa.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Finland%20vs%20Czech%20Republic.html"
+  },
+  "[Handball EHF Euro Women] Denmark W vs Romania W (FAWA)": {
+    "source": "http://193.47.62.55/hls/IMMMAAAQQ.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Denmark%20W%20vs%20Romania%20W.html"
+  },
+  "[Cricket T20] South Africa vs Bangladesh (FAWA)": {
+    "source": "http://193.47.62.55/hls/IMMMAAAQ.m3u8",
+    "logo": "https://files.catbox.moe/rwd8mv.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Cricket.Dummy.us",
+    "link": "http://www.fawanews.sc/South%20Africa%20vs%20Bangladesh.html"
+  },
+  "[Saudi Premier League] Al Faisaly vs Al Khaleej (FAWA)": {
+    "source": "http://193.47.62.55/hls/KKKIaa.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Al%20Faisaly%20vs%20Al%20Khaleej.html"
+  },
+  "[Tennis ATP] Tennis ATP Next Gen Finals (FAWA)": {
+    "source": "http://193.47.62.50/hls/BUUUAAAA.m3u8",
+    "logo": "https://files.catbox.moe/q8ljra.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Tennis.Dummy.us",
+    "link": "http://www.fawanews.sc/Tennis%20ATP%20Next%20Gen%20Finals.html"
+  },
+  "[Handball EHF Euro Women] Hungary W vs Spain W (FAWA)": {
+    "source": "http://193.47.62.55/hls/KKKIaaa.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Hungary%20W%20vs%20Spain%20W.html"
+  },
+  "[India ISL League] Chennaiyin vs Churchill Brothers (FAWA)": {
+    "source": "http://193.47.62.55/hls/KKKIa.m3u8",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3a/Indian_Super_League_white_logo_sponsorless.png/revision/latest",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1796928300.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Chennaiyin%20vs%20Churchill%20Brothers.html"
   },
   "[Snooker] Snooker Shoot-Out (FAWA)": {
     "source": "http://193.47.62.41/hls/SASASAAQQ.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
+    "timestamp": 1796928300.0,
     "tvg-id": "Live.Event.us",
     "link": "http://www.fawanews.sc/Snooker%20Shoot-Out.html"
-  },
-  "[Saudi Premier League] Abha vs Al Riyadh (FAWA)": {
-    "source": "http://193.47.62.55/hls/GOOOAAAAAA.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Abha%20vs%20Al%20Riyadh.html"
-  },
-  "[ASEAN Championship] Cong An Ha Noi vs Svay Rieng (FAWA)": {
-    "source": "http://193.47.62.55/hls/GOOOAAAAA.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2261.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Cong%20An%20Ha%20Noi%20vs%20Svay%20Rieng.html"
-  },
-  "[Serbia Super Liga] Radnicki 1923 vs Partizan (FAWA)": {
-    "source": "http://193.47.62.55/hls/GOOOAAAA.m3u8",
-    "logo": "https://assets.footylogos.com/previews/serbian-superliga/serbian-superliga-logo-footylogos-1200.webp",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Radnicki%201923%20vs%20Partizan.html"
-  },
-  "[ASEAN Championship] Johor DT vs Shan Utd (FAWA)": {
-    "source": "http://193.47.62.55/hls/GOOOAAA.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2261.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Johor%20DT%20vs%20Shan%20Utd.html"
-  },
-  "[India ISL League] Kerala Blasters vs SC Delhi (FAWA)": {
-    "source": "http://193.47.62.55/hls/GOOOAA.m3u8",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3a/Indian_Super_League_white_logo_sponsorless.png/revision/latest",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Kerala%20Blasters%20vs%20SC%20Delhi.html"
-  },
-  "[ASEAN Championship] Lion City vs Persib Bandung (FAWA)": {
-    "source": "http://193.47.62.55/hls/GOOOA.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2261.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Lion%20City%20vs%20Persib%20Bandung.html"
-  },
-  "[Ski Cross] Ski Cross World Cup (FAWA)": {
-    "source": "http://193.47.62.55/hls/GOOOAAAAAAA.m3u8",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Ski%20Cross%20World%20Cup.html"
-  },
-  "[Horse Racing] Horse Racing 1 (FAWA)": {
-    "source": "http://193.47.62.55/hls/vavavava.m3u8",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Horse%20Racing%2011.html"
-  },
-  "[Horse Racing] Horse Racing 2 (FAWA)": {
-    "source": "http://193.47.62.55/hls/vavavavaq.m3u8",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Horse%20Racing%2022.html"
-  },
-  "[Golf] Golf Mauritius Open (FAWA)": {
-    "source": "http://193.47.62.55/hls/GOOO.m3u8",
-    "logo": "https://files.catbox.moe/0u2n4x.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Golf.Dummy.us",
-    "link": "http://www.fawanews.sc/Golf%20Mauritius%20Open.html"
-  },
-  "[Basketball NBL] Illawarra Hawks vs Tasmania JackJumpers (FAWA)": {
-    "source": "http://193.47.62.55/hls/KKKK.m3u8",
-    "logo": "https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Illawarra%20Hawks%20vs%20Tasmania%20JackJumpers.html"
-  },
-  "[Thailand Cup] Udon Banjan vs Rayong FC (FAWA)": {
-    "source": "http://193.47.62.55/hls/KKKKA.m3u8",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Udon%20Banjan%20vs%20Rayong%20FC.html"
   },
   "[Cricket] South Africa W vs India W (FAWA)": {
     "source": "http://193.47.62.41/hls/MUUUAA.m3u8",
     "logo": "https://files.catbox.moe/rwd8mv.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
+    "timestamp": 1796928300.0,
     "tvg-id": "Cricket.Dummy.us",
     "link": "http://www.fawanews.sc/South%20Africa%20W%20vs%20India%20W.html"
-  },
-  "[Cricket] Australia vs New Zealand (FAWA)": {
-    "source": "http://193.47.62.41/hls/A333Q.m3u8",
-    "logo": "https://files.catbox.moe/rwd8mv.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1796910300.0,
-    "tvg-id": "Cricket.Dummy.us",
-    "link": "http://www.fawanews.sc/Australia%20vs%20New%20Zealand.html"
   }
 }
