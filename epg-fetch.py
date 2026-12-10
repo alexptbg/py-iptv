@@ -20,17 +20,19 @@ EPG_URLS = [
         "CA2",
         "CH1",
         "CO1",
+        "CZ1",
         # "DE1",
         "DUMMY_CHANNELS",
         "ES1",
         # "FANDUEL1",
         "FR1",
+        "HK1",
         # "IE1",
         # "PEACOCK1",
         "PLEX1",
         "UK1",
         "US2",
-        "US_LOCALS1",
+        #"US_LOCALS1",
         # "UY1",
     ]
 ]
@@ -82,6 +84,10 @@ REPLACE_IDs = {
     "UFC": {
         "old": "UFC.247.Dummy.us",
         "new": "UFC.Dummy.us",
+    },
+    "Vatican Media": {
+        "old": "Religious.Dummy.us",
+        "new": "Vatican.Dummy.us",
     },
 }
 
