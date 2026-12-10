@@ -46,7 +46,6 @@ files = [
 
 BASE_FILE, EVENTS_FILE, COMBINED_FILE, KODI_FILE = files
 
-
 def load_base() -> tuple[list[str], int]:
     data = BASE_FILE.read_text(encoding="utf-8")
 
@@ -67,7 +66,7 @@ def base_to_kodi(base_m3u8: list[str]) -> list[str]:
     parsed_opts = {}
 
     out = [
-        '#EXTM3U url-tvg="https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml"\n'
+        '#EXTM3U url-tvg="https://raw.githubusercontent.com/alexptbg/py-iptv/refs/heads/main/TV.xml"\n'
     ]
 
     for line in base_m3u8:
@@ -237,7 +236,7 @@ async def main() -> None:
     log.info(f"Base + Events saved to {COMBINED_FILE.resolve()}")
 
     EVENTS_FILE.write_text(
-        '#EXTM3U url-tvg="https://home.ka-ex.net/M3U8/TV.xml"\n'
+        '#EXTM3U url-tvg="https://raw.githubusercontent.com/alexptbg/py-iptv/refs/heads/main/TV.xml"\n'
         + "\n".join(live_events),
         encoding="utf-8",
     )

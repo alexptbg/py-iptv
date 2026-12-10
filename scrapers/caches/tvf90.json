@@ -1,58 +1,520 @@
 {
-  "[NHL] Los Angeles Kings vs San Jose Sharks | Disney+ (TVF90)": {
-    "source": "https://13.ftlly.com:443/disney16/mono.m3u8?token=2fbfcecab9df6f3a476519240a5f174c93c9b649-f1-1796891403-1796873403",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "https://tvf90.com/1.php?stream=disney16",
-    "timestamp": 1796874300.0,
-    "tvg-id": "NHL.Hockey.Dummy.us"
-  },
-  "[Primera División] Alajuelense vs Deportivo Saprissa | FUTV (TVF90)": {
-    "source": "https://9.ftlly.com:443/futv/mono.m3u8?token=4dacb588834c7290e63fe48b0b1f61571b33c81b-54-1796891403-1796873403",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tvf90.com/1.php?stream=futv",
-    "timestamp": 1796874300.0,
+  "[UEFA Europa League] Rennes vs Dinamo Zagreb | ESPN 3 (TVF90)": {
+    "source": "https://3.ftlly.com:443/espn3/mono.m3u8?token=b59dfa6de31902a9e7f9e175493f80d3d6c22b68-5a-1796927403-1796909403",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn3",
+    "timestamp": 1796910300.0,
     "tvg-id": "Soccer.Dummy.us"
   },
-  "[Liga MX Femenil] Guadalajara vs Monterrey | FOX Deportes (TVF90)": {
-    "source": "https://7.ftlly.com:443/foxdeportes/mono.m3u8?token=c6cbcc1eb1a829987828c4498d89c51588a79c23-fd-1796891403-1796873403",
-    "logo": "https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png",
+  "[UEFA Europa League] Rennes vs Dinamo Zagreb | ESPN 3 | OP2 (TVF90)": {
+    "source": "https://11.ftlly.com:443/espn3/mono.m3u8?token=9cb9fe9b6f9a215c5244a9e9e4a2fc2616b7d002-5b-1796927403-1796909403",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn3",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Rennes vs Dinamo Zagreb | ESPN 3 | OP3 (TVF90)": {
+    "source": "https://8.ftlly.com:443/espn3/mono.m3u8?token=f21792cc3a782b34d02af85b699962fa1c4e6613-d9-1796927403-1796909403",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn3",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Rennes vs Dinamo Zagreb | ESPN 3 | HD (TVF90)": {
+    "source": "https://6.ftlly.com:443/espn3/mono.m3u8?token=90ad06c37999b8c136ad8415a74e58e412e8f590-c2-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn3",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Olympique Marseille vs Celta de Vigo | ESPN 2 (TVF90)": {
+    "source": "https://12.ftlly.com:443/espn2/mono.m3u8?token=a7e3a924bc163b67884b76d6f263873a460d5a02-2f-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn2",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Olympique Marseille vs Celta de Vigo | ESPN 2 | OP2 (TVF90)": {
+    "source": "https://7.ftlly.com:443/espn2/mono.m3u8?token=fb7d37693d38184725fab587f9e9bbceeb547d65-8c-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn2",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Olympique Marseille vs Celta de Vigo | ESPN 2 | OP3 (TVF90)": {
+    "source": "https://4.ftlly.com:443/espn2/mono.m3u8?token=88a6377b3bbb95b37133cb97d9dba6f59b5cfb29-62-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn2",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Olympique Marseille vs Celta de Vigo | ESPN 2 | HD (TVF90)": {
+    "source": "https://6.ftlly.com:443/espn2/mono.m3u8?token=fcd441b3e16c6c3c0ac222aa23def6a4f71504be-69-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn2",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] AZ vs Sturm Graz | ESPN 4 (TVF90)": {
+    "source": "https://13.ftlly.com:443/espn4/mono.m3u8?token=037a20aede59e540ebaf9a542ab62f913a9d3a5a-fb-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn4",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] AZ vs Sturm Graz | ESPN 4 | OP2 (TVF90)": {
+    "source": "https://7.ftlly.com:443/espn4/mono.m3u8?token=4e660aabd7b971b21f7222a9c5bc972ef1921e23-d7-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn4",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] AZ vs Sturm Graz | ESPN 4 | OP3 (TVF90)": {
+    "source": "https://1.ftlly.com:443/espn4/mono.m3u8?token=8f6b0e1b58cc8d329e90d2ed8da8fd905c62cca6-ea-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn4",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] AZ vs Sturm Graz | ESPN 4 | HD (TVF90)": {
+    "source": "https://13.ftlly.com:443/espn4/mono.m3u8?token=84f0aff0f83946c6d3bb43889a46a7267b8b99d5-2-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn4",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Anderlecht vs Hoffenheim | ESPN 7 (TVF90)": {
+    "source": "https://6.ftlly.com:443/espn7/mono.m3u8?token=fe022d4c265717cffb4c4b444706254b5e51d094-95-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn7",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Anderlecht vs Hoffenheim | ESPN 7 | OP2 (TVF90)": {
+    "source": "https://3.ftlly.com:443/espn7/mono.m3u8?token=7a6bd9c5a4c6d8cb459e320cc2c6538a5d8a99a2-3-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn7",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Anderlecht vs Hoffenheim | ESPN 7 | OP3 (TVF90)": {
+    "source": "https://5.ftlly.com:443/espn7/mono.m3u8?token=9b6d11196fb209259849665d5855b4126d9e57a9-78-1796927404-1796909404",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn7",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Milan vs Sunderland | ESPN (TVF90)": {
+    "source": "https://14.ftlly.com:443/espn/mono.m3u8?token=035f46d015d167824c96b84843b8246ab0cc8d6e-57-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/canal.php?stream=espn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Milan vs Sunderland | ESPN AR┃OP2 (TVF90)": {
+    "source": "https://12.ftlly.com:443/espn/mono.m3u8?token=3f8361cf750b2e0cbf51d19ce7179289d960e72a-c5-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Milan vs Sunderland | ESPN AR┃OP3 (TVF90)": {
+    "source": "https://12.ftlly.com:443/espn/mono.m3u8?token=7d51a2ef6f450683563a491291505fefdabe6201-d5-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Benfica vs OFI | ESPN 2 (TVF90)": {
+    "source": "https://8.ftlly.com:443/espn2/mono.m3u8?token=2c76e58ce8e3c1421b3e37f4a6fadedc9336f97c-b4-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn2",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Benfica vs OFI | ESPN 2 | OP2 (TVF90)": {
+    "source": "https://13.ftlly.com:443/espn2/mono.m3u8?token=ecf067adf0e12e4aed13cd51edbaa6c16dcdd63b-74-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn2",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Benfica vs OFI | ESPN 2 | OP3 (TVF90)": {
+    "source": "https://8.ftlly.com:443/espn2/mono.m3u8?token=6de1f7af1040121f691fe99d0c4a127431ec2d63-70-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn2",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Benfica vs OFI | ESPN 2 | HD (TVF90)": {
+    "source": "https://10.ftlly.com:443/espn2/mono.m3u8?token=6a9e3c4e64da873e1818a3ab91be511f7e1bcc73-8-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn2",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Real Sociedad vs Torreense | ESPN 5 (TVF90)": {
+    "source": "https://3.ftlly.com:443/espn5/mono.m3u8?token=bf825227c22911eecb72cc5e530b7719d8d5830e-65-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn5",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Real Sociedad vs Torreense | ESPN 5 | OP2 (TVF90)": {
+    "source": "https://13.ftlly.com:443/espn5/mono.m3u8?token=c84d324f0844241000efe74c271116f208905736-61-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn5",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Real Sociedad vs Torreense | ESPN 5 | OP3 (TVF90)": {
+    "source": "https://7.ftlly.com:443/espn5/mono.m3u8?token=2995a6b04f3b4a85884543a03223afe375fb8e31-3f-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn5",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Real Sociedad vs Torreense | ESPN 5 | HD (TVF90)": {
+    "source": "https://4.ftlly.com:443/espn5/mono.m3u8?token=97243c3e039c2473bd6038675658a523b69725c6-90-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn5",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Chile] Colo-Colo vs O'Higgins | MAX (TVF90)": {
+    "source": "https://1.ftlly.com:443/max1/mono.m3u8?token=7ac64be3eb3ec357b0cd60ab2e28ea2e1bd330b0-2-1796927405-1796909405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2331.png",
+    "refer": "https://tvf90.com/1.php?stream=max1",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Chile] Colo-Colo vs O'Higgins | TNT Sports Chile (TVF90)": {
+    "source": "https://13.ftlly.com:443/tntsportschile/mono.m3u8?token=0d88d29593c75564d45d8d175db2865d1fdcad14-27-1796927406-1796909406",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2331.png",
+    "refer": "https://tvf90.com/1.php?stream=tntsportschile",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga Nacional] Xelajú vs Antigua GFC | FOX Deportes (TVF90)": {
+    "source": "https://5.ftlly.com:443/foxdeportes/mono.m3u8?token=12514979060f6c589d138f5ddb2ed30e32490e55-f0-1796927406-1796909406",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2248.png",
     "refer": "https://tvf90.com/1.php?stream=foxdeportes",
-    "timestamp": 1796874300.0,
+    "timestamp": 1796910300.0,
     "tvg-id": "Soccer.Dummy.us"
   },
-  "[Liga MX Femenil] Guadalajara vs Monterrey | FOX Deportes | OP2 (TVF90)": {
-    "source": "https://3.ftlly.com:443/foxdeportes/mono.m3u8?token=6cf3d86149ce93cd636b955596065d31fb9a4c59-e8-1796891404-1796873404",
-    "logo": "https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png",
+  "[Liga Nacional] Xelajú vs Antigua GFC | FOX Deportes | OP2 (TVF90)": {
+    "source": "https://6.ftlly.com:443/foxdeportes/mono.m3u8?token=06604ca8cb1074e2a9b3483e1b04bad7505ad84a-50-1796927406-1796909406",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2248.png",
     "refer": "https://tvf90.com/2.php?stream=foxdeportes",
-    "timestamp": 1796874300.0,
+    "timestamp": 1796910300.0,
     "tvg-id": "Soccer.Dummy.us"
   },
-  "[Liga MX Femenil] Guadalajara vs Monterrey | FOX Deportes | OP3 (TVF90)": {
-    "source": "https://11.ftlly.com:443/foxdeportes/mono.m3u8?token=484511a8d1b3ee20320da0856e211a655ceb9173-4c-1796891404-1796873404",
-    "logo": "https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png",
+  "[Liga Nacional] Xelajú vs Antigua GFC | FOX Deportes | OP3 (TVF90)": {
+    "source": "https://6.ftlly.com:443/foxdeportes/mono.m3u8?token=b8a0b155c548ef6445b038a29b636905269d9940-c0-1796927406-1796909406",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2248.png",
     "refer": "https://tvf90.com/3.php?stream=foxdeportes",
-    "timestamp": 1796874300.0,
+    "timestamp": 1796910300.0,
     "tvg-id": "Soccer.Dummy.us"
   },
-  "[Liga MX Femenil] Guadalajara vs Monterrey | FOX Deportes | HD (TVF90)": {
-    "source": "https://10.ftlly.com:443/foxdeportes/mono.m3u8?token=c61d375816657c7767e43bc1ffa23e2ff22fde79-79-1796891404-1796873404",
-    "logo": "https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png",
+  "[Liga Nacional] Xelajú vs Antigua GFC | FOX Deportes | HD (TVF90)": {
+    "source": "https://5.ftlly.com:443/foxdeportes/mono.m3u8?token=beae22e512887dc6d21e3b5c8af4041114dafe61-70-1796927406-1796909406",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2248.png",
     "refer": "https://tvf90.com/hd.php?stream=foxdeportes",
-    "timestamp": 1796874300.0,
+    "timestamp": 1796910300.0,
     "tvg-id": "Soccer.Dummy.us"
   },
-  "[Liga MX Femenil] Guadalajara vs Monterrey | Universo (TVF90)": {
-    "source": "https://5.ftlly.com:443/universo/mono.m3u8?token=004f80636fad6ac1cc4b32045ad67788c0e8f9bd-c-1796891404-1796873404",
-    "logo": "https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png",
-    "refer": "https://tvf90.com/1.php?stream=universo",
-    "timestamp": 1796874300.0,
+  "[Copa Mundial Sub] 17: España  vs Senegal | Dsports Argentina (TVF90)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tv-90.com/drm/dsports.php",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España  vs Senegal | Dsports | 1 hd. (TVF90)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tv-90.com/drm/dsports.php",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España  vs Senegal | Fox Sports 2 USA (TVF90)": {
+    "source": "https://10.ftlly.com:443/foxsports2_usa/mono.m3u8?token=bafeaa26daaeb5a3d0456e2db04080e58ae45e2a-26-1796927406-1796909406",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/1.php?stream=foxsports2_usa",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España  vs Senegal | Fox Sports 2 USA | OP2 (TVF90)": {
+    "source": "https://3.ftlly.com:443/foxsports2_usa/mono.m3u8?token=e9c9d02c74ff027f42d95b43970fed3118a1b918-f5-1796927406-1796909406",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/2.php?stream=foxsports2_usa",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España  vs Senegal | DSports | HD (TVF90)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tv-90.com/drm/dsports.php",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España  vs Senegal | DSports (TVF90)": {
+    "source": "https://4.ftlly.com:443/dsports/mono.m3u8?token=2574de5965207289d551a45c65efe885e3ca5e02-3c-1796927406-1796909406",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/plus1.php?stream=dsports",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España  vs Senegal | DSports | OP2 (TVF90)": {
+    "source": "https://6.ftlly.com:443/dsports/mono.m3u8?token=7662187c696dfbc8b38f30a24272ec9f8c75a633-55-1796927406-1796909406",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/1.php?stream=dsports",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España  vs Senegal | DSports | OP3 (TVF90)": {
+    "source": "https://6.ftlly.com:443/dsports/mono.m3u8?token=3eba2a3ab6fdb20b6d175fff6b46ff6f31cb60ac-3f-1796927407-1796909407",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/2.php?stream=dsports",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[UEFA Europa League] Jagiellonia Białystok vs Crystal Palace | ESPN 5 (TVF90)": {
+    "source": "https://12.ftlly.com:443/espn5/mono.m3u8?token=b9318969a19fa6bfd802977e9ac15bb7c61146c5-8e-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn5",
+    "timestamp": 1796910300.0,
     "tvg-id": "Soccer.Dummy.us"
   },
-  "[Liga MX Femenil] Guadalajara vs Monterrey | Universo | HD (TVF90)": {
-    "source": "https://5.ftlly.com:443/universo/mono.m3u8?token=a4e4a15994b8d9346d66b799e3595a8ffc39a811-2c-1796891404-1796873404",
-    "logo": "https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png",
-    "refer": "https://tvf90.com/hd.php?stream=universo",
-    "timestamp": 1796874300.0,
+  "[UEFA Europa League] Jagiellonia Białystok vs Crystal Palace | ESPN 5 | OP2 (TVF90)": {
+    "source": "https://8.ftlly.com:443/espn5/mono.m3u8?token=bc9f276c6b877e9c9f11c2ca48e3b9d55ffb5310-90-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn5",
+    "timestamp": 1796910300.0,
     "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Jagiellonia Białystok vs Crystal Palace | ESPN 5 | OP3 (TVF90)": {
+    "source": "https://11.ftlly.com:443/espn5/mono.m3u8?token=e4b99320c9a54c350cdef077f98c1c2bc339090e-4-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn5",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Jagiellonia Białystok vs Crystal Palace | ESPN 5 | HD (TVF90)": {
+    "source": "https://6.ftlly.com:443/espn5/mono.m3u8?token=8980c28e13e96826a4d8879f6b29139346c7996a-ec-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn5",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Hapoel Be'er Sheva vs Juventus | ESPN (TVF90)": {
+    "source": "https://6.ftlly.com:443/espn/mono.m3u8?token=1e72fb434845124441a4ad20f055b698176609a9-91-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/canal.php?stream=espn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Hapoel Be'er Sheva vs Juventus | ESPN AR┃OP2 (TVF90)": {
+    "source": "https://11.ftlly.com:443/espn/mono.m3u8?token=e5e4aafa786fc29f930be0e78cd418b604734e1e-a1-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Hapoel Be'er Sheva vs Juventus | ESPN AR┃OP3 (TVF90)": {
+    "source": "https://2.ftlly.com:443/espn/mono.m3u8?token=9917d39fa68e9d9085d5baecbe9fc2b4976be449-93-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Bayer Leverkusen vs Beşiktaş | ESPN 4 (TVF90)": {
+    "source": "https://9.ftlly.com:443/espn4/mono.m3u8?token=a015e42aa397a30d5b389bfc04b063655de8d6b4-a0-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn4",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Bayer Leverkusen vs Beşiktaş | ESPN 4 | OP2 (TVF90)": {
+    "source": "https://9.ftlly.com:443/espn4/mono.m3u8?token=3510d89f77aae2115e0eb06007ba07c70cfa4c49-de-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn4",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Bayer Leverkusen vs Beşiktaş | ESPN 4 | OP3 (TVF90)": {
+    "source": "https://6.ftlly.com:443/espn4/mono.m3u8?token=0488df01a8673b079ca24d71f4e342d69cea7a0f-4d-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn4",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Bayer Leverkusen vs Beşiktaş | ESPN 4 | HD (TVF90)": {
+    "source": "https://12.ftlly.com:443/espn4/mono.m3u8?token=bab4236ef9560e087c6fefd946ed901d654873eb-b6-1796927407-1796909407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn4",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] AFC Bournemouth vs Viktoria Plzeň | ESPN 7 (TVF90)": {
+    "source": "https://7.ftlly.com:443/espn7/mono.m3u8?token=591d7b4907f1584a81b889f80854836adc10ba3e-12-1796927408-1796909408",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn7",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] AFC Bournemouth vs Viktoria Plzeň | ESPN 7 | OP2 (TVF90)": {
+    "source": "https://3.ftlly.com:443/espn7/mono.m3u8?token=6065f118a9c52d58049e65bd556ea7ef741f18a9-aa-1796927408-1796909408",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn7",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] AFC Bournemouth vs Viktoria Plzeň | ESPN 7 | OP3 (TVF90)": {
+    "source": "https://3.ftlly.com:443/espn7/mono.m3u8?token=5553c088262e055144194845dad791f3cec51b95-39-1796927408-1796909408",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn7",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Olympique Lyonnais vs Union Saint-Gilloise | ESPN 3 (TVF90)": {
+    "source": "https://14.ftlly.com:443/espn3/mono.m3u8?token=2ee8cbeadf85540727fc04f6e4cc90f26a40553e-a6-1796927408-1796909408",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/1.php?stream=espn3",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Olympique Lyonnais vs Union Saint-Gilloise | ESPN 3 | OP2 (TVF90)": {
+    "source": "https://6.ftlly.com:443/espn3/mono.m3u8?token=65f4f67f11a8f6bf0e39f9d0ac9376609a35ea5e-16-1796927408-1796909408",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/2.php?stream=espn3",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Olympique Lyonnais vs Union Saint-Gilloise | ESPN 3 | OP3 (TVF90)": {
+    "source": "https://12.ftlly.com:443/espn3/mono.m3u8?token=feaede6b0a11a9280c28b29eb5afd841840db866-54-1796927408-1796909408",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/3.php?stream=espn3",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[UEFA Europa League] Olympique Lyonnais vs Union Saint-Gilloise | ESPN 3 | HD (TVF90)": {
+    "source": "https://2.ftlly.com:443/espn3/mono.m3u8?token=4196265bf226e103b91775b3abe182b504c72f5d-a3-1796927408-1796909408",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2310.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn3",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Ecuador] Independiente del Valle vs Universidad Católica | Dsports 2 (TVF90)": {
+    "source": "https://11.ftlly.com:443/dsports2/mono.m3u8?token=9c83c7e87f9fdcef8f5d72ccc27122bb61f0800f-35-1796927408-1796909408",
+    "logo": "https://r2.thesportsdb.com/images/media/league/badge/86kk7j1753772273.png",
+    "refer": "https://tvf90.com/3.php?stream=dsports2",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Ecuador] Independiente del Valle vs Universidad Católica | TeleAmazonas (TVF90)": {
+    "source": "https://12.ftlly.com:443/teleamazonas/mono.m3u8?token=a1b1b4b7fd3b32582b955cb6161eb75ddcc0b6f6-1f-1796927408-1796909408",
+    "logo": "https://r2.thesportsdb.com/images/media/league/badge/86kk7j1753772273.png",
+    "refer": "https://tvf90.com/1.php?stream=teleamazonas",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Ecuador] Independiente del Valle vs Universidad Católica | ECUAVISA (TVF90)": {
+    "source": "https://9.ftlly.com:443/ecdf/mono.m3u8?token=f816fced0f6027f4d6525736d88ccf7b2cc11ff1-f3-1796927408-1796909408",
+    "logo": "https://r2.thesportsdb.com/images/media/league/badge/86kk7j1753772273.png",
+    "refer": "https://tvf90.com/1.php?stream=ecdf",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Chile] Universidad Chile vs Coquimbo Unido | TNT Sports Premiun CL (TVF90)": {
+    "source": "https://2.ftlly.com:443/tntsportschile/mono.m3u8?token=9f722bb6c3a56987a64f2907546fd615bd719a5e-40-1796927408-1796909408",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2331.png",
+    "refer": "https://tvf90.com/1.php?stream=tntsportschile",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Chile] Universidad Chile vs Coquimbo Unido | TNT Sports Premiun CL OP2 (TVF90)": {
+    "source": "https://5.ftlly.com:443/tntsportschile/mono.m3u8?token=298bf741b8d19ba950f48342f7764f1f06a274e4-cc-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2331.png",
+    "refer": "https://tvf90.com/2.php?stream=tntsportschile",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Chile] Universidad Chile vs Coquimbo Unido | TNT Sports Premiun CL HD (TVF90)": {
+    "source": "https://14.ftlly.com:443/tntsportschile/mono.m3u8?token=9de270c347e09bb3871971903d6c97451bea17cd-88-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2331.png",
+    "refer": "https://tvf90.com/hd.php?stream=tntsportschile",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Primera División] Sporting San José vs Cartaginés | FOX Deportes (TVF90)": {
+    "source": "https://7.ftlly.com:443/foxdeportes/mono.m3u8?token=d9479d6c9c8a63b5105eeeb79100ddbd45ad1b82-70-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://tvf90.com/1.php?stream=foxdeportes",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Primera División] Sporting San José vs Cartaginés | FOX Deportes | OP2 (TVF90)": {
+    "source": "https://9.ftlly.com:443/foxdeportes/mono.m3u8?token=68a3c31396fe9d146eb719b11209d04f53089697-43-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://tvf90.com/2.php?stream=foxdeportes",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Primera División] Sporting San José vs Cartaginés | FOX Deportes | OP3 (TVF90)": {
+    "source": "https://7.ftlly.com:443/foxdeportes/mono.m3u8?token=b53fe074c1e68bde0e8cd41cad58f00ee67a0aa7-4-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://tvf90.com/3.php?stream=foxdeportes",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Primera División] Sporting San José vs Cartaginés | FOX Deportes | HD (TVF90)": {
+    "source": "https://13.ftlly.com:443/foxdeportes/mono.m3u8?token=57ace3fbc4a770b21768e785f9a007659b569a94-66-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://tvf90.com/hd.php?stream=foxdeportes",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga MX] Cruz Azul vs Guadalajara | TUDN USA (TVF90)": {
+    "source": "https://10.ftlly.com:443/tudn/mono.m3u8?token=cf2d890bd6c3e094bd133b3124ef429d10f0f4d9-f4-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/22.png",
+    "refer": "https://tvf90.com/3.php?stream=tudn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga MX] Cruz Azul vs Guadalajara | TUDN USA | OP2 (TVF90)": {
+    "source": "https://7.ftlly.com:443/tudn/mono.m3u8?token=9468921d702ee93a2872b7740a4987d21e159238-86-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/22.png",
+    "refer": "https://tvf90.com/1.php?stream=tudn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga MX] Cruz Azul vs Guadalajara | TUDN USA | OP3 (TVF90)": {
+    "source": "https://3.ftlly.com:443/tudn/mono.m3u8?token=3a064962a19e3f4d980da2d64934c73fe0d3083f-30-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/22.png",
+    "refer": "https://tvf90.com/2.php?stream=tudn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga MX] Cruz Azul vs Guadalajara | TUDN USA | HD (TVF90)": {
+    "source": "https://5.ftlly.com:443/tudn/mono.m3u8?token=fd84065ff8de13ed8d379278932193c04b42efcb-65-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/22.png",
+    "refer": "https://tvf90.com/hd.php?stream=tudn",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga MX] Cruz Azul vs Guadalajara | Univision (TVF90)": {
+    "source": "https://7.ftlly.com:443/univision/mono.m3u8?token=bf54ea5138e92489541e9e84373a5abdbf2be199-a3-1796927409-1796909409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/22.png",
+    "refer": "https://tvf90.com/1.php?stream=univision",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Mundial Sub] 17: Francia vs Italia | Dsports 2  | 2HD. (TVF90)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tv-90.com/drm/dsports2.php",
+    "timestamp": 1796910300.0,
+    "tvg-id": "Live.Event.us"
   }
 }
