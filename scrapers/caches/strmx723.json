@@ -1,1 +1,751 @@
-{}
+{
+  "[Eredivisie] PSV vs Telstar 1 (STRMX723)": {
+    "source": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=7deef6f9110146856a6fe3ab6b50415e374e4ad2-af-1797168604-1797150604",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] PSV vs Telstar 2 (STRMX723)": {
+    "source": "https://99.envivos85x.beer:443/espn3cl/mono.m3u8?token=03e1918d54560b60716e6360260331c5c0a0d15d-c7-1797168604-1797150604",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3cl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] PSV vs Telstar 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Lazio vs Roma 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Lazio vs Roma 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn1cl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Lazio vs Roma 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Lazio vs Roma 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Lazio vs Roma 5 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnmx",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Lazio vs Roma 6 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=telemundo",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Mundial Sub] 17: Senegal Sub-17 vs Francia - 3er. Puesto 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=sportv2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: Senegal Sub-17 vs Francia - 3er. Puesto 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=fox2usa",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[LaLiga] Atlético Madrid vs Valencia 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/drm/dsports-hd.html",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Atlético Madrid vs Valencia | Es 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnplus1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Atlético Madrid vs Valencia 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportscl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Atlético Madrid vs Valencia 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportsar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Atlético Madrid vs Valencia 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espndeportes",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] Eibar vs Sporting Gijón 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] Groningen vs Feyenoord 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney3",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] Groningen vs Feyenoord 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3cl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] Groningen vs Feyenoord 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Inter vs Torino 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney4",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Inter vs Torino 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2cl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Inter vs Torino 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2ar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Inter vs Torino 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Inter vs Torino 5 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnmx",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Inter vs Torino 6 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=telemundo",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs AFC Bournemouth 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney5",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs AFC Bournemouth 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=max1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs AFC Bournemouth 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn1cl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs AFC Bournemouth 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs AFC Bournemouth 5 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Sunderland vs Nottingham Forest 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney6",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Sunderland vs Nottingham Forest 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=max2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Brighton & Hove Albion vs Everton 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney7",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Brighton & Hove Albion vs Everton 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Ligue 1] Lorient vs Lille 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://ligue1.com/images/Logo_Ligue_1.webp",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney8",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Ligue 1] Lorient vs Lille 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://ligue1.com/images/Logo_Ligue_1.webp",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Mainz 05 vs Freiburg 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney9",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Mainz 05 vs Freiburg 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone3",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Mainz 05 vs Freiburg 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=universo",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Superliga de Grecia] Atromitos vs Olympiakos Piraeus 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png",
+    "refer": "https://stream85x.sbs/drm/claro-sports-hd.htm",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Superliga de Grecia] Atromitos vs Olympiakos Piraeus 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=clarosports",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo La Coruña vs Athletic Club 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney10",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo La Coruña vs Athletic Club | Es 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnplus2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo La Coruña vs Athletic Club 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn4",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo La Coruña vs Athletic Club 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espndeportes",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] Granada vs Girona 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] AZ vs NEC 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney11",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Mundial Sub] 17: España vs Italia - Final 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/drm/dsports-hd.html",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España vs Italia - Final 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportscl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España vs Italia - Final 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportsar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa Mundial Sub] 17: España vs Italia - Final 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=tudnmx",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Super Lig] Fenerbahçe vs Trabzonspor 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney12",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Super Lig] Fenerbahçe vs Trabzonspor 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn7",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Ligue 1] Rennes vs Monaco 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://ligue1.com/images/Logo_Ligue_1.webp",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney13",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Ligue 1] Rennes vs Monaco 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://ligue1.com/images/Logo_Ligue_1.webp",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone4",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Coventry City vs Aston Villa 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney14",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Coventry City vs Aston Villa 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=max3",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Coventry City vs Aston Villa 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn1cl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Coventry City vs Aston Villa 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Coventry City vs Aston Villa 5 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn5",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Coventry City vs Aston Villa 6 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=universo",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Hoffenheim vs Bayern München 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney15",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Hoffenheim vs Bayern München 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone5",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Hoffenheim vs Bayern München 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Hoffenheim vs Bayern München 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=telemundo",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Parma vs Fiorentina 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney16",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Sociedad vs Getafe 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/drm/dsports-hd.html",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Sociedad vs Getafe | Es 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnplus3",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Sociedad vs Getafe 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportscl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Sociedad vs Getafe 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportsar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Sociedad vs Getafe 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espndeportes",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] Córdoba vs CD Castellon 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] Mallorca vs Burgos 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Werder Bremen vs Bayer Leverkusen 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney17",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Werder Bremen vs Bayer Leverkusen 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone6",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Crystal Palace vs Manchester United 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney18",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Crystal Palace vs Manchester United 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone7",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] Ajax vs Cambuur 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney19",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Napoli vs Milan 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney20",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Napoli vs Milan 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn1cl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Napoli vs Milan 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Napoli vs Milan 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Napoli vs Milan 5 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=telemundo_deportes",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Ligue 1] Olympique Lyonnais vs Olympique Marseille 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://ligue1.com/images/Logo_Ligue_1.webp",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Ligue 1] Olympique Lyonnais vs Olympique Marseille 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://ligue1.com/images/Logo_Ligue_1.webp",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone8",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Ligue 1] Olympique Lyonnais vs Olympique Marseille 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://ligue1.com/images/Logo_Ligue_1.webp",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2cl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Ligue 1] Olympique Lyonnais vs Olympique Marseille 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://ligue1.com/images/Logo_Ligue_1.webp",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2ar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Ligue 1] Olympique Lyonnais vs Olympique Marseille 5 (STRMX723)": {
+    "source": null,
+    "logo": "https://ligue1.com/images/Logo_Ligue_1.webp",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Madrid vs Osasuna 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/drm/dsports-hd.html",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Madrid vs Osasuna | Es 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnplus4",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Madrid vs Osasuna 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportscl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Madrid vs Osasuna 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportsar",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Real Madrid vs Osasuna 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espndeportes",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] Real Valladolid vs Tenerife 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[NBA] Celtics vs Nets 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=ivc",
+    "timestamp": 1797151500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[Primeira Liga] Porto vs Estrela 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsports2cl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Primeira Liga] Porto vs Estrela 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsports2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Amistoso Internacional] EE. UU. vs Jamaica 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/r05ma0.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney2",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Amistoso Internacional] EE. UU. vs Jamaica 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/r05ma0.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=max4",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Amistoso Internacional] EE. UU. vs Jamaica 3 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/r05ma0.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=telemundo",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Amistoso Internacional] EE. UU. vs Jamaica 4 (STRMX723)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/r05ma0.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=universo",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa Chile] Colo-Colo vs Universidad Chile - Final 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2331.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=tntsportscl",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga 1] Alianza Lima vs Universitario - Final/Vuelta 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1813.png",
+    "refer": "https://streamx723.sbs/global1.php?channel=liga1max",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga BetPlay] Santa Fe vs Atlético Bucaramanga - Final/Ida 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1543.png",
+    "refer": "https://streamx723.sbs/global1.php?channel=winplus",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 1 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/22.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=amazon1",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 2 (STRMX723)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/22.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=telemundo",
+    "timestamp": 1797151500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  }
+}
