@@ -14,16 +14,16 @@ from scrapers import (
     gsports,
     istreameast,
     kingdome,
-    la18hd,
+    #la18hd,
     mainportal,
     sportsbite,
     sportspass,
+    stream85x,
     streamfree,
-    strmfreest,
     strmfreepk,
+    strmfreest,
     streamgate,
     streamtp,
-    streamx723,
     streamxhd,
     tvf90,
     webcast,
@@ -46,6 +46,7 @@ files = [
 
 BASE_FILE, EVENTS_FILE, COMBINED_FILE, KODI_FILE = files
 
+
 def load_base() -> tuple[list[str], int]:
     data = BASE_FILE.read_text(encoding="utf-8")
 
@@ -66,7 +67,7 @@ def base_to_kodi(base_m3u8: list[str]) -> list[str]:
     parsed_opts = {}
 
     out = [
-        '#EXTM3U url-tvg="https://raw.githubusercontent.com/alexptbg/py-iptv/refs/heads/main/TV.xml"\n'
+        '#EXTM3U url-tvg="https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml"\n'
     ]
 
     for line in base_m3u8:
@@ -106,9 +107,9 @@ async def main() -> None:
 
     kodi_base = base_to_kodi(base_m3u8)
 
-    hdl_brwsr = None
-
     async with async_playwright() as p:
+        hdl_brwsr = None
+
         try:
             await network.setup_adblock()
 
@@ -117,30 +118,30 @@ async def main() -> None:
             # xtrnl_brwsr = await network.browser(p, external=True)
 
             pw_tasks = [
-                asyncio.create_task(gsports.scrape(hdl_brwsr)),
+                # asyncio.create_task(gsports.scrape(hdl_brwsr)),
+                # asyncio.create_task(la18hd.scrape(hdl_brwsr)),
                 asyncio.create_task(sportspass.scrape(hdl_brwsr)),
-               # asyncio.create_task(kingdome.scrape(hdl_brwsr)),
+                asyncio.create_task(stream85x.scrape(hdl_brwsr)),
+                asyncio.create_task(streamtp.scrape()),
+                asyncio.create_task(streamxhd.scrape()),
+                # asyncio.create_task(kingdome.scrape(hdl_brwsr)),
             ]
 
             httpx_tasks = [
-                asyncio.create_task(dami.scrape()),
+                # asyncio.create_task(dami.scrape()),
                 asyncio.create_task(fawa.scrape()),
                 asyncio.create_task(futbolx.scrape()),
                 asyncio.create_task(istreameast.scrape()),
-                asyncio.create_task(la18hd.scrape()),
                 asyncio.create_task(mainportal.scrape()),
                 asyncio.create_task(sportsbite.scrape()),
-                asyncio.create_task(streamfree.scrape()),
-                asyncio.create_task(strmfreest.scrape()),
+                # asyncio.create_task(streamfree.scrape()),
                 asyncio.create_task(strmfreepk.scrape()),
+                asyncio.create_task(strmfreest.scrape()),
                 asyncio.create_task(streamgate.scrape()),
-               # asyncio.create_task(streamtp.scrape()),
-                asyncio.create_task(streamx723.scrape()),
-               # asyncio.create_task(streamxhd.scrape()),
                 asyncio.create_task(tvf90.scrape()),
                 asyncio.create_task(webcast.scrape()),
-                asyncio.create_task(xyz2.scrape()),
-                asyncio.create_task(xyzstreams.scrape()),
+                # asyncio.create_task(xyz2.scrape()),
+                # asyncio.create_task(xyzstreams.scrape()),
             ]
 
             await asyncio.gather(*(pw_tasks + httpx_tasks))
@@ -160,16 +161,16 @@ async def main() -> None:
         | gsports.urls
         | istreameast.urls
         | kingdome.urls
-        | la18hd.urls
+        # | la18hd.urls
         | mainportal.urls
         | sportsbite.urls
         | sportspass.urls
+        | stream85x.urls
         | streamfree.urls
-        | strmfreest.urls
         | strmfreepk.urls
+        | strmfreest.urls
         | streamgate.urls
         | streamtp.urls
-        | streamx723.urls
         | streamxhd.urls
         | tvf90.urls
         | webcast.urls
@@ -236,7 +237,7 @@ async def main() -> None:
     log.info(f"Base + Events saved to {COMBINED_FILE.resolve()}")
 
     EVENTS_FILE.write_text(
-        '#EXTM3U url-tvg="https://raw.githubusercontent.com/alexptbg/py-iptv/refs/heads/main/TV.xml"\n'
+        '#EXTM3U url-tvg="https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml"\n'
         + "\n".join(live_events),
         encoding="utf-8",
     )
@@ -263,7 +264,7 @@ async def main() -> None:
 
     if result.returncode != 0:
         raise RuntimeError(f"make-links.py failed: {result.stderr.strip()}")
-
+    
 if __name__ == "__main__":
     asyncio.run(main())
 
