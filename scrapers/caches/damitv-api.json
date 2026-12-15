@@ -1,14 +1,14 @@
 [
   {
-    "id": "tsdb-2633085",
-    "title": "World Snooker BetVictor Scottish Open, Round 1, Day 1",
-    "name": "World Snooker BetVictor Scottish Open, Round 1, Day 1",
-    "category": "snooker",
-    "league": "World Snooker",
-    "tag": "World Snooker",
+    "id": "tsdb-2635232",
+    "title": "PDC Darts Paddy Power World Darts Championship Day 5",
+    "name": "PDC Darts Paddy Power World Darts Championship Day 5",
+    "category": "darts",
+    "league": "PDC Darts",
+    "tag": "PDC Darts",
     "teams": {
       "home": {
-        "name": "World Snooker BetVictor Scottish Open, Round 1, Day 1",
+        "name": "PDC Darts Paddy Power World Darts Championship Day 5",
         "badge": "",
         "color": ""
       },
@@ -18,88 +18,887 @@
         "color": ""
       }
     },
-    "date": 1797242400000,
+    "date": 1797292800000,
     "status": "live",
-    "poster": "https://r2.thesportsdb.com/images/media/event/thumb/fsg6q51795820778.jpg/preview",
+    "poster": "https://r2.thesportsdb.com/images/media/event/thumb/wqahw31764593886.jpg/preview",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/0gmkgj1555600537.png",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/isf07m1555602216.png",
     "tvChannels": [
       {
-        "id": "8afdcdd622",
-        "name": "TNT Sports 1 UK",
+        "id": "f3534236bb",
+        "name": "Sky Sports F1 UK",
         "lang": "en"
       },
       {
-        "id": "d4a4fa01bf",
-        "name": "TNT Sports 4 UK",
+        "id": "4a2c801ab2",
+        "name": "Sky Sports Main Event",
         "lang": "en"
       },
       {
-        "id": "08ba71acd4",
-        "name": "Sky Sport 4 NZ",
+        "id": "60d47ba098",
+        "name": "Sky Sports+ UK",
         "lang": "en"
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2633085",
+        "id": "tsdb-2635232",
         "name": "TV"
       }
     ],
     "substreams": []
   },
   {
-    "id": "tsdb-2546708",
-    "title": "Turan Tovuz vs Araz-Naxçıvan",
-    "name": "Turan Tovuz vs Araz-Naxçıvan",
-    "category": "football",
-    "league": "Azerbaijani Premier League",
-    "tag": "Azerbaijani Premier League",
+    "id": "espn-401910108",
+    "title": "Chicago Bulls vs Miami Heat",
+    "name": "Chicago Bulls vs Miami Heat",
+    "category": "basketball",
+    "league": "National Basketball Association",
+    "tag": "National Basketball Association",
     "teams": {
       "home": {
-        "name": "Turan Tovuz",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dmv36j1661517903.png",
+        "name": "Chicago Bulls",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
         "color": ""
       },
       "away": {
-        "name": "Araz-Naxçıvan",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/zt02cf1689793480.png",
+        "name": "Miami Heat",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "color": ""
       }
     },
-    "date": 1797253200000,
+    "date": 1797296400000,
     "status": "live",
-    "poster": "/img/cards/m/6c7c2858ba9cdc53.jpg?v=3nf.t4l",
+    "poster": "/img/cards/nba/401910108.jpg?v=ghst2nf",
     "isEspn": true,
-    "ppvId": "",
+    "ppvId": "nba/2026-12-14/mia-chi",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/urt6hw1614346226.png",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
     "tvChannels": [
       {
-        "id": "2429f0b2ba",
-        "name": "CBC Sport Azerbaijan",
+        "id": "ca4553fbbf",
+        "name": "Chicago Sports Network",
+        "lang": "en"
+      },
+      {
+        "id": "7ec69e034e",
+        "name": "NBA League Pass",
+        "lang": ""
+      },
+      {
+        "id": "886e1beec6",
+        "name": "Event SD Stream",
         "lang": ""
       }
     ],
     "sources": [
       {
+        "source": "hls",
+        "id": "s1",
+        "name": "NBA Home HD"
+      },
+      {
         "source": "c",
-        "id": "tsdb-2546708",
+        "id": "espn-401910108",
         "name": "TV"
       }
     ],
-    "substreams": [],
+    "substreams": [
+      {
+        "id": "nba/2026-12-14/mia-chi_540p",
+        "name": "SD | Home",
+        "iframe": "enc:cDA0NV9paGMtYWltLzQxLTIxLTYyMDIvYWJuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "NBA Home",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:ca4553fbbf",
+      "tv:7ec69e034e",
+      "ppv",
+      "tv:886e1beec6"
+    ],
     "pAlt": null,
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/m/6c7c2858ba9cdc53.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/dmv36j1661517903.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/zt02cf1689793480.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/urt6hw1614346226.png"
+      "bg": "/img/cards/hero/nba/401910108.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "mark": "/img/cards/hero/mark-nba.png?v=1"
     }
+  },
+  {
+    "id": "espn-401910109",
+    "title": "Dallas Mavericks vs Milwaukee Bucks",
+    "name": "Dallas Mavericks vs Milwaukee Bucks",
+    "category": "basketball",
+    "league": "National Basketball Association",
+    "tag": "National Basketball Association",
+    "teams": {
+      "home": {
+        "name": "Dallas Mavericks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+        "color": ""
+      }
+    },
+    "date": 1797296400000,
+    "status": "live",
+    "poster": "/img/cards/nba/401910109.jpg?v=ghst2nf",
+    "isEspn": true,
+    "ppvId": "nba/2026-12-14/mil-dal",
+    "broadcaster": "KFAA-TV",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+    "tvChannels": [
+      {
+        "id": "0def19c867",
+        "name": "NBA League Pass",
+        "lang": ""
+      }
+    ],
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "NBA Home HD"
+      },
+      {
+        "source": "c",
+        "id": "espn-401910109",
+        "name": "TV"
+      }
+    ],
+    "substreams": [
+      {
+        "id": "nba/2026-12-14/mil-dal_540p",
+        "name": "SD | Home",
+        "iframe": "enc:cDA0NV9sYWQtbGltLzQxLTIxLTYyMDIvYWJuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
+        "locale": "en"
+      },
+      {
+        "id": "nba/2026-12-14/mil-dal/away",
+        "name": "HD | Away",
+        "iframe": "enc:eWF3YS9sYWQtbGltLzQxLTIxLTYyMDIvYWJuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
+        "locale": "en"
+      },
+      {
+        "id": "nba/2026-12-14/mil-dal/away_540p",
+        "name": "SD | Away",
+        "iframe": "enc:cDA0NV95YXdhL2xhZC1saW0vNDEtMjEtNjIwMi9hYm4vZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "NBA Home",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:0def19c867",
+      "ppv",
+      "tv:1de559604f"
+    ],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/nba/401910109.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "mark": "/img/cards/hero/mark-nba.png?v=1"
+    }
+  },
+  {
+    "id": "espn-401910110",
+    "title": "Memphis Grizzlies vs Golden State Warriors",
+    "name": "Memphis Grizzlies vs Golden State Warriors",
+    "category": "basketball",
+    "league": "National Basketball Association",
+    "tag": "National Basketball Association",
+    "teams": {
+      "home": {
+        "name": "Memphis Grizzlies",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "color": ""
+      }
+    },
+    "date": 1797296400000,
+    "status": "live",
+    "poster": "/img/cards/nba/401910110.jpg?v=ghst2nf",
+    "isEspn": true,
+    "ppvId": "nba/2026-12-14/gs-mem",
+    "broadcaster": "DAZN MEM",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+    "tvChannels": [
+      {
+        "id": "f00beb2c93",
+        "name": "NBCS Bay Area",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "NBA Home HD"
+      },
+      {
+        "source": "c",
+        "id": "espn-401910110",
+        "name": "TV"
+      }
+    ],
+    "substreams": [
+      {
+        "id": "nba/2026-12-14/gs-mem_540p",
+        "name": "SD | Home",
+        "iframe": "enc:cDA0NV9tZW0tc2cvNDEtMjEtNjIwMi9hYm4vZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "NBA Home",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:f00beb2c93",
+      "ppv"
+    ],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/nba/401910110.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "mark": "/img/cards/hero/mark-nba.png?v=1"
+    }
+  },
+  {
+    "id": "mm-raw-20261214",
+    "title": "WWE Monday Night Raw",
+    "category": "fight",
+    "league": "WWE",
+    "poster": "https://ondemand.st/posters/wwe-raw.jpg",
+    "status": "live",
+    "date": 1797296400000,
+    "endsAt": 1797307200000,
+    "kind": "event",
+    "auto": "raw",
+    "teams": {
+      "home": {
+        "name": "",
+        "badge": ""
+      },
+      "away": {
+        "name": "",
+        "badge": ""
+      }
+    },
+    "sources": [
+      {
+        "source": "manual",
+        "id": "m-mm-raw-20261214"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "espn-401873123",
+    "title": "Jacksonville Jaguars vs Pittsburgh Steelers",
+    "name": "Jacksonville Jaguars vs Pittsburgh Steelers",
+    "category": "american-football",
+    "league": "National Football League",
+    "tag": "National Football League",
+    "teams": {
+      "home": {
+        "name": "Jacksonville Jaguars",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Pittsburgh Steelers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+        "color": ""
+      }
+    },
+    "date": 1797297300000,
+    "status": "live",
+    "poster": "/img/cards/nfl/401873123.jpg?v=img3nf",
+    "isEspn": true,
+    "ppvId": "nfl/2026-12-14/pit-jax",
+    "broadcaster": "ESPN",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+    "tvChannels": [
+      {
+        "id": "472c235c30",
+        "name": "Sky Sports NFL UK",
+        "lang": "en"
+      },
+      {
+        "id": "7ad408a19c",
+        "name": "ESPN2 USA",
+        "lang": "en"
+      },
+      {
+        "id": "b8e5c6f84d",
+        "name": "ESPN Deportes",
+        "lang": "es"
+      }
+    ],
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "ESPN HD"
+      },
+      {
+        "source": "c",
+        "id": "espn-401873123",
+        "name": "TV"
+      }
+    ],
+    "substreams": [
+      {
+        "id": "nfl/2026-12-14/pit-jax_540p",
+        "name": "SD | ESPN",
+        "iframe": "enc:cDA0NV94YWotdGlwLzQxLTIxLTYyMDIvbGZuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "ESPN",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:472c235c30",
+      "tv:7ad408a19c",
+      "tv:b8e5c6f84d",
+      "ppv"
+    ],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/nfl.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+      "mark": "/img/cards/hero/mark-nfl.png?v=1"
+    }
+  },
+  {
+    "id": "espn-401910111",
+    "title": "Houston Rockets vs New York Knicks",
+    "name": "Houston Rockets vs New York Knicks",
+    "category": "basketball",
+    "league": "National Basketball Association",
+    "tag": "National Basketball Association",
+    "teams": {
+      "home": {
+        "name": "Houston Rockets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "color": ""
+      },
+      "away": {
+        "name": "New York Knicks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "color": ""
+      }
+    },
+    "date": 1797298200000,
+    "status": "live",
+    "poster": "/img/cards/nba/401910111.jpg?v=ghst2nf",
+    "isEspn": true,
+    "ppvId": "nba/2026-12-14/ny-hou",
+    "broadcaster": "",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+    "tvChannels": [
+      {
+        "id": "6da7108b96",
+        "name": "MSG USA",
+        "lang": "en"
+      },
+      {
+        "id": "575d140b55",
+        "name": "Space City Home Network",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "NBA Home HD"
+      },
+      {
+        "source": "c",
+        "id": "espn-401910111",
+        "name": "TV"
+      }
+    ],
+    "substreams": [
+      {
+        "id": "nba/2026-12-14/ny-hou_540p",
+        "name": "SD | Home",
+        "iframe": "enc:cDA0NV91b2gteW4vNDEtMjEtNjIwMi9hYm4vZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "NBA Home",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:6da7108b96",
+      "tv:575d140b55",
+      "ppv"
+    ],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/nba/401910111.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "mark": "/img/cards/hero/mark-nba.png?v=1"
+    }
+  },
+  {
+    "id": "espn-401910112",
+    "title": "Phoenix Suns vs Atlanta Hawks",
+    "name": "Phoenix Suns vs Atlanta Hawks",
+    "category": "basketball",
+    "league": "National Basketball Association",
+    "tag": "National Basketball Association",
+    "teams": {
+      "home": {
+        "name": "Phoenix Suns",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Atlanta Hawks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "color": ""
+      }
+    },
+    "date": 1797300000000,
+    "status": "live",
+    "poster": "/img/cards/nba/401910112.jpg?v=ghst2nf",
+    "isEspn": true,
+    "ppvId": "nba/2026-12-14/atl-phx",
+    "broadcaster": "Suns Live",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+    "tvChannels": [
+      {
+        "id": "36d51eda59",
+        "name": "NBA League Pass",
+        "lang": ""
+      }
+    ],
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "NBA Home HD"
+      },
+      {
+        "source": "c",
+        "id": "espn-401910112",
+        "name": "TV"
+      }
+    ],
+    "substreams": [
+      {
+        "id": "nba/2026-12-14/atl-phx_540p",
+        "name": "SD | Home",
+        "iframe": "enc:cDA0NV94aHAtbHRhLzQxLTIxLTYyMDIvYWJuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "NBA Home",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:36d51eda59",
+      "ppv"
+    ],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/nba/401910112.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "mark": "/img/cards/hero/mark-nba.png?v=1"
+    }
+  },
+  {
+    "id": "espn-401910113",
+    "title": "Utah Jazz vs Minnesota Timberwolves",
+    "name": "Utah Jazz vs Minnesota Timberwolves",
+    "category": "basketball",
+    "league": "National Basketball Association",
+    "tag": "National Basketball Association",
+    "teams": {
+      "home": {
+        "name": "Utah Jazz",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Minnesota Timberwolves",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "color": ""
+      }
+    },
+    "date": 1797300000000,
+    "status": "live",
+    "poster": "/img/cards/nba/401910113.jpg?v=ghst2nf",
+    "isEspn": true,
+    "ppvId": "nba/2026-12-14/min-utah",
+    "broadcaster": "KJZZ-TV",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+    "tvChannels": [
+      {
+        "id": "4e9279ddc4",
+        "name": "NBA League Pass",
+        "lang": ""
+      }
+    ],
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "NBA Home HD"
+      },
+      {
+        "source": "c",
+        "id": "espn-401910113",
+        "name": "TV"
+      }
+    ],
+    "substreams": [
+      {
+        "id": "nba/2026-12-14/min-utah_540p",
+        "name": "SD | Home",
+        "iframe": "enc:cDA0NV9oYXR1LW5pbS80MS0yMS02MjAyL2Fibi9kZWJtZS9haXNhLmdvbGItZG9vZmlhdC8vOnNwdHRo",
+        "locale": "en"
+      },
+      {
+        "id": "nba/2026-12-14/min-utah/away",
+        "name": "HD | Away",
+        "iframe": "enc:eWF3YS9oYXR1LW5pbS80MS0yMS02MjAyL2Fibi9kZWJtZS9haXNhLmdvbGItZG9vZmlhdC8vOnNwdHRo",
+        "locale": "en"
+      },
+      {
+        "id": "nba/2026-12-14/min-utah/away_540p",
+        "name": "SD | Away",
+        "iframe": "enc:cDA0NV95YXdhL2hhdHUtbmltLzQxLTIxLTYyMDIvYWJuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "NBA Home",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:4e9279ddc4",
+      "ppv"
+    ],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/nba/401910113.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "mark": "/img/cards/hero/mark-nba.png?v=1"
+    }
+  },
+  {
+    "id": "espn-401892929",
+    "title": "Colorado Avalanche vs Utah Mammoth",
+    "name": "Colorado Avalanche vs Utah Mammoth",
+    "category": "hockey",
+    "league": "National Hockey League",
+    "tag": "National Hockey League",
+    "teams": {
+      "home": {
+        "name": "Colorado Avalanche",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Utah Mammoth",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+        "color": ""
+      }
+    },
+    "date": 1797300000000,
+    "status": "live",
+    "poster": "/img/cards/nhl/401892929.jpg?v=spl2nf",
+    "isEspn": true,
+    "ppvId": "nhl/2026-12-14/uta-col",
+    "broadcaster": "ESPN+",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "tvChannels": [
+      {
+        "id": "5ba39a95b5",
+        "name": "Viaplay Sports 1 UK",
+        "lang": "en"
+      },
+      {
+        "id": "4d6dffafb2",
+        "name": "Altitude USA",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "Altitude Sports HD"
+      },
+      {
+        "source": "c",
+        "id": "espn-401892929",
+        "name": "TV"
+      }
+    ],
+    "substreams": [
+      {
+        "id": "nhl/2026-12-14/uta-col_540p",
+        "name": "SD | Altitude Sports",
+        "iframe": "enc:cDA0NV9sb2MtYXR1LzQxLTIxLTYyMDIvbGhuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "Altitude Sports",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:5ba39a95b5",
+      "tv:4d6dffafb2",
+      "ppv"
+    ],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/nhl.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+      "mark": "/img/cards/hero/mark-nhl.png?v=1"
+    }
+  },
+  {
+    "id": "espn-401910114",
+    "title": "Los Angeles Lakers vs New Orleans Pelicans",
+    "name": "Los Angeles Lakers vs New Orleans Pelicans",
+    "category": "basketball",
+    "league": "National Basketball Association",
+    "tag": "National Basketball Association",
+    "teams": {
+      "home": {
+        "name": "Los Angeles Lakers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "color": ""
+      },
+      "away": {
+        "name": "New Orleans Pelicans",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "color": ""
+      }
+    },
+    "date": 1797303600000,
+    "status": "live",
+    "poster": "/img/cards/nba/401910114.jpg?v=ghst2nf",
+    "isEspn": true,
+    "ppvId": "nba/2026-12-14/no-lal",
+    "broadcaster": "NBA TV",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+    "tvChannels": [
+      {
+        "id": "b0362efc67",
+        "name": "Sportsnet One",
+        "lang": "en"
+      },
+      {
+        "id": "60f7152988",
+        "name": "Spectrum SportsNet USA",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "NBA TV HD"
+      },
+      {
+        "source": "c",
+        "id": "espn-401910114",
+        "name": "TV"
+      }
+    ],
+    "substreams": [
+      {
+        "id": "nba/2026-12-14/no-lal_540p",
+        "name": "SD | NBA TV",
+        "iframe": "enc:cDA0NV9sYWwtb24vNDEtMjEtNjIwMi9hYm4vZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
+        "locale": "en"
+      },
+      {
+        "id": "nba/2026-12-14/no-lal/home",
+        "name": "HD | Home",
+        "iframe": "enc:ZW1vaC9sYWwtb24vNDEtMjEtNjIwMi9hYm4vZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
+        "locale": "en"
+      },
+      {
+        "id": "nba/2026-12-14/no-lal/home_540p",
+        "name": "SD | Home",
+        "iframe": "enc:cDA0NV9lbW9oL2xhbC1vbi80MS0yMS02MjAyL2Fibi9kZWJtZS9haXNhLmdvbGItZG9vZmlhdC8vOnNwdHRo",
+        "locale": "en"
+      },
+      {
+        "id": "nba/2026-12-14/no-lal/away",
+        "name": "HD | Away",
+        "iframe": "enc:eWF3YS9sYWwtb24vNDEtMjEtNjIwMi9hYm4vZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
+        "locale": "en"
+      },
+      {
+        "id": "nba/2026-12-14/no-lal/away_540p",
+        "name": "SD | Away",
+        "iframe": "enc:cDA0NV95YXdhL2xhbC1vbi80MS0yMS02MjAyL2Fibi9kZWJtZS9haXNhLmdvbGItZG9vZmlhdC8vOnNwdHRo",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "NBA TV",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:b0362efc67",
+      "tv:60f7152988",
+      "ppv"
+    ],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/nba/401910114.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "mark": "/img/cards/hero/mark-nba.png?v=1"
+    }
+  },
+  {
+    "id": "espn-401892930",
+    "title": "San Jose Sharks vs Vancouver Canucks",
+    "name": "San Jose Sharks vs Vancouver Canucks",
+    "category": "hockey",
+    "league": "National Hockey League",
+    "tag": "National Hockey League",
+    "teams": {
+      "home": {
+        "name": "San Jose Sharks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Vancouver Canucks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+        "color": ""
+      }
+    },
+    "date": 1797303600000,
+    "status": "live",
+    "poster": "/img/cards/nhl/401892930.jpg?v=spl2nf",
+    "isEspn": true,
+    "ppvId": "nhl/2026-12-14/van-sj",
+    "broadcaster": "ESPN+",
+    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "tvChannels": [
+      {
+        "id": "351b9e9a45",
+        "name": "NBC Sports California",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "hls",
+        "id": "s1",
+        "name": "NBC Sports BA HD"
+      },
+      {
+        "source": "c",
+        "id": "espn-401892930",
+        "name": "TV"
+      }
+    ],
+    "substreams": [
+      {
+        "id": "nhl/2026-12-14/van-sj_540p",
+        "name": "SD | NBC Sports BA",
+        "iframe": "enc:cDA0NV9qcy1uYXYvNDEtMjEtNjIwMi9saG4vZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
+        "locale": "en"
+      }
+    ],
+    "ppvChannel": "NBC Sports BA",
+    "ppvLocale": "en",
+    "srcOrder": [
+      "tv:351b9e9a45",
+      "ppv"
+    ],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/nhl.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+      "r": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+      "mark": "/img/cards/hero/mark-nhl.png?v=1"
+    }
+  },
+  {
+    "id": "espn-1539523",
+    "title": "New Zealand Women vs Bangladesh Women",
+    "name": "New Zealand Women vs Bangladesh Women",
+    "category": "cricket",
+    "league": "Bangladesh Women tour of New Zealand 2026/27",
+    "tag": "Bangladesh Women tour of New Zealand 2026/27",
+    "teams": {
+      "home": {
+        "name": "New Zealand Women",
+        "badge": "https://a.espncdn.com/i/teamlogos/cricket/500/2563.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Bangladesh Women",
+        "badge": "https://a.espncdn.com/i/teamlogos/cricket/500/299037.png",
+        "color": ""
+      }
+    },
+    "date": 1797303600000,
+    "status": "live",
+    "poster": "/img/chlogos/cricdl-e4e33a36485a-nf.jpg?v=1797231628",
+    "isEspn": true,
+    "ppvId": "",
+    "broadcaster": "",
+    "leagueLogo": "",
+    "tvChannels": [
+      {
+        "id": "11f7be7b85",
+        "name": "Sky Sport 1 NZ",
+        "lang": "en"
+      },
+      {
+        "id": "8afdcdd622",
+        "name": "TNT Sports 1 UK",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "espn-1539523",
+        "name": "TV"
+      }
+    ],
+    "substreams": []
   },
   {
     "id": "247-nfl-network",
@@ -108,7 +907,7 @@
     "category": "24/7-streams",
     "league": "American Football",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-nfl-network.jpg?v=6",
@@ -157,7 +956,7 @@
     "category": "24/7-streams",
     "league": "Australian Football",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-247-fox-footy.jpg?v=6",
@@ -190,7 +989,7 @@
     "category": "24/7-streams",
     "league": "Cricket",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-247-willow.jpg?v=6",
@@ -223,7 +1022,7 @@
     "category": "24/7-streams",
     "league": "Cricket",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-247-fox-cricket.jpg?v=6",
@@ -256,7 +1055,7 @@
     "category": "24/7-streams",
     "league": "Ice Hockey",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-nhl-network-29780.jpg?v=6",
@@ -289,7 +1088,7 @@
     "category": "24/7-streams",
     "league": "Rugby League",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-247-fox-league.jpg?v=6",
@@ -322,7 +1121,7 @@
     "category": "24/7-streams",
     "league": "Cartoons",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-247-south-park.jpg?v=6",
@@ -355,7 +1154,7 @@
     "category": "24/7-streams",
     "league": "Cartoons",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-247-family-guy.jpg?v=6",
@@ -388,7 +1187,7 @@
     "category": "24/7-streams",
     "league": "Cartoons",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-247-the-simpsons.jpg?v=6",
@@ -421,7 +1220,7 @@
     "category": "24/7-streams",
     "league": "Motorsport",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-rally-tv.jpg?v=6",
@@ -454,7 +1253,7 @@
     "category": "24/7-streams",
     "league": "Tennis",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-dl-40.jpg?v=6",
@@ -493,7 +1292,7 @@
     "category": "24/7-streams",
     "league": "Golf",
     "tag": "24/7",
-    "date": 1797255903110,
+    "date": 1797306303563,
     "status": "live",
     "always_live": true,
     "poster": "/img/cards/247/247-dl-70.jpg?v=6",
@@ -526,81 +1325,31 @@
     ]
   },
   {
-    "id": "tsdb-2577999",
-    "title": "Kuwait SC vs Al-Fahaheel",
-    "name": "Kuwait SC vs Al-Fahaheel",
-    "category": "football",
-    "league": "Kuwait Premier League",
-    "tag": "Kuwait Premier League",
-    "teams": {
-      "home": {
-        "name": "Kuwait SC",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qinw481583952839.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Al-Fahaheel",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/m0dde91692251122.png",
-        "color": ""
-      }
-    },
-    "date": 1797258000000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/b27394fa5e14a7c1.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/s2xwxu1589986519.png",
-    "tvChannels": [
-      {
-        "id": "e3c05f3d87",
-        "name": "KTV Sport",
-        "lang": ""
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2577999",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/b27394fa5e14a7c1.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/qinw481583952839.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/m0dde91692251122.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/s2xwxu1589986519.png"
-    }
-  },
-  {
-    "id": "espn-1557472",
-    "title": "Abu Dhabi Knight Riders vs Dubai Capitals",
-    "name": "Abu Dhabi Knight Riders vs Dubai Capitals",
+    "id": "espn-1545499",
+    "title": "Brisbane Heat vs Sydney Sixers",
+    "name": "Brisbane Heat vs Sydney Sixers",
     "category": "cricket",
-    "league": "International League T20",
-    "tag": "International League T20",
+    "league": "Big Bash League",
+    "tag": "Big Bash League",
     "teams": {
       "home": {
-        "name": "Abu Dhabi Knight Riders",
-        "badge": "https://a.espncdn.com/i/teamlogos/cricket/500/1346027.png",
+        "name": "Brisbane Heat",
+        "badge": "https://a.espncdn.com/i/teamlogos/cricket/500/509668.png",
         "color": ""
       },
       "away": {
-        "name": "Dubai Capitals",
-        "badge": "https://a.espncdn.com/i/teamlogos/cricket/500/1346029.png",
+        "name": "Sydney Sixers",
+        "badge": "https://a.espncdn.com/i/teamlogos/cricket/500/509673.png",
         "color": ""
       }
     },
-    "date": 1797258600000,
+    "date": 1797322500000,
     "status": "upcoming",
-    "poster": "/img/chlogos/cricdl-046477193c15-lg.jpg?v=1797205234",
+    "poster": null,
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/omdaqg1721481629.png",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/i3wqnk1796373716.png",
     "tvChannels": [
       {
         "id": "1f31c3c89a",
@@ -608,197 +1357,201 @@
         "lang": "en"
       },
       {
-        "id": "3477a63c86",
-        "name": "TNT Sports 2 UK",
+        "id": "9bec686fd0",
+        "name": "Sky Sports Cricket UK",
         "lang": "en"
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "espn-1557472",
+        "id": "espn-1545499",
         "name": "TV"
       }
     ],
     "substreams": []
   },
   {
-    "id": "tsdb-2561170",
-    "title": "Smouha vs Zamalek",
-    "name": "Smouha vs Zamalek",
+    "id": "mm-own-c8229968db",
+    "title": "Adelaide United FC vs Brisbane Roar FC",
     "category": "football",
-    "league": "Egyptian Premier League",
-    "tag": "Egyptian Premier League",
+    "league": "A-League",
+    "poster": "/img/cards/aus.1/401892157.jpg?v=3nf",
+    "status": "upcoming",
+    "date": 1797323400000,
+    "endsAt": 1797332400000,
+    "kind": "match",
+    "auto": "own",
     "teams": {
       "home": {
-        "name": "Smouha",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
-        "color": ""
+        "name": "Adelaide United FC",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png"
       },
       "away": {
-        "name": "Zamalek",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
-        "color": ""
+        "name": "Brisbane Roar FC",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5326.png"
       }
     },
-    "date": 1797260400000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/8934c62dcee5f0d5.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "tvChannels": [
       {
-        "id": "cfbbfda8f8",
-        "name": "ON Sport Plus Egypt",
-        "lang": ""
+        "id": "8afdcdd622",
+        "name": "TNT Sports 1 UK",
+        "lang": "en"
+      },
+      {
+        "id": "87cad238ba",
+        "name": "Sky Sport 2 NZ",
+        "lang": "en"
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2561170",
+        "id": "espn-401892157",
         "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-own-c8229968db"
       }
     ],
     "substreams": [],
-    "pAlt": null,
+    "isManual": true,
+    "imgB": true,
+    "pAlt": "",
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/m/8934c62dcee5f0d5.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png"
+      "bg": "/img/cards/hero/aus.1/401892157.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/5326.png",
+      "mark": "/img/cards/hero/mark-aus.1.png?v=1"
     }
   },
   {
-    "id": "tsdb-2561172",
-    "title": "ZED vs Petrojet",
-    "name": "ZED vs Petrojet",
-    "category": "football",
-    "league": "Egyptian Premier League",
-    "tag": "Egyptian Premier League",
+    "id": "tsdb-2633086",
+    "title": "World Snooker BetVictor Scottish Open, Round 1, Day 2",
+    "name": "World Snooker BetVictor Scottish Open, Round 1, Day 2",
+    "category": "snooker",
+    "league": "World Snooker",
+    "tag": "World Snooker",
     "teams": {
       "home": {
-        "name": "ZED",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
+        "name": "World Snooker BetVictor Scottish Open, Round 1, Day 2",
+        "badge": "",
         "color": ""
       },
       "away": {
-        "name": "Petrojet",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
+        "name": "",
+        "badge": "",
         "color": ""
       }
     },
-    "date": 1797260400000,
+    "date": 1797328800000,
     "status": "upcoming",
-    "poster": "/img/cards/m/eac1bb6a57c62a2d.jpg?v=3nf.t4l",
+    "poster": "https://r2.thesportsdb.com/images/media/event/thumb/8lv5yf1795820825.jpg/preview",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/0gmkgj1555600537.png",
     "tvChannels": [
       {
-        "id": "b1ec718583",
-        "name": "ON Sport Max Egypt",
-        "lang": ""
+        "id": "8afdcdd622",
+        "name": "TNT Sports 1 UK",
+        "lang": "en"
+      },
+      {
+        "id": "d4a4fa01bf",
+        "name": "TNT Sports 4 UK",
+        "lang": "en"
+      },
+      {
+        "id": "87cad238ba",
+        "name": "Sky Sport 2 NZ",
+        "lang": "en"
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2561172",
+        "id": "tsdb-2633086",
         "name": "TV"
       }
     ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/eac1bb6a57c62a2d.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png"
-    }
+    "substreams": []
   },
   {
-    "id": "tsdb-2497860",
-    "title": "Zlín vs Viktoria Plzeň",
-    "name": "Zlín vs Viktoria Plzeň",
+    "id": "mm-own-f7dfad6591",
+    "title": "Al Hazem vs Al Qadsiah",
     "category": "football",
-    "league": "Czech First League",
-    "tag": "Czech First League",
+    "league": "Saudi Pro League",
+    "poster": "/img/cards/ksa.1/401900851.jpg?v=3nf",
+    "status": "upcoming",
+    "date": 1797346200000,
+    "endsAt": 1797355200000,
+    "kind": "match",
+    "auto": "own",
     "teams": {
       "home": {
-        "name": "Zlín",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dlljv61693459452.png",
-        "color": ""
+        "name": "Al Hazem",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png"
       },
       "away": {
-        "name": "Viktoria Plzeň",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/at8i2h1679265942.png",
-        "color": ""
+        "name": "Al Qadsiah",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png"
       }
     },
-    "date": 1797264000000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/67493ae153d352c0.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/g6dyni1791697685.png",
     "tvChannels": [
       {
-        "id": "fc7f2ffeec",
-        "name": "Oneplay Sport 3 CZ",
-        "lang": "cs"
+        "id": "9f3426fa49",
+        "name": "SSC Sport 1",
+        "lang": "ar"
       },
       {
-        "id": "380455dc12",
-        "name": "Oneplay Sport 4 CZ",
-        "lang": "cs"
+        "id": "092849d0fa",
+        "name": "SSC Sport 2",
+        "lang": "ar"
       }
     ],
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/ksa.1/401900851.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
+      "mark": "/img/cards/hero/mark-ksa.1.png?v=1"
+    },
     "sources": [
       {
-        "source": "c",
-        "id": "tsdb-2497860",
-        "name": "TV"
+        "source": "manual",
+        "id": "m-mm-own-f7dfad6591"
       }
     ],
     "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/67493ae153d352c0.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/at8i2h1679265942.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/dlljv61693459452.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/g6dyni1791697685.png"
-    }
+    "isManual": true,
+    "imgB": true
   },
   {
-    "id": "tsdb-2625484",
-    "title": "Slavia Sofia vs CSKA Sofia",
-    "name": "Slavia Sofia vs CSKA Sofia",
+    "id": "tsdb-2625481",
+    "title": "Levski Sofia vs Ludogorets Razgrad",
+    "name": "Levski Sofia vs Ludogorets Razgrad",
     "category": "football",
     "league": "Bulgarian Cup",
     "tag": "Bulgarian Cup",
     "teams": {
       "home": {
-        "name": "Slavia Sofia",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/g3sbd81579033347.png",
+        "name": "Levski Sofia",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9krgx71781149189.png",
         "color": ""
       },
       "away": {
-        "name": "CSKA Sofia",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/e9tykm1752947048.png",
+        "name": "Ludogorets Razgrad",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/35cw6l1752946925.png",
         "color": ""
       }
     },
-    "date": 1797264000000,
+    "date": 1797350400000,
     "status": "upcoming",
-    "poster": "/img/cards/m/5d3a248db5f42128.jpg?v=3nf.t4l",
+    "poster": "/img/cards/m/a94a183efb5a8b00.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
@@ -818,7 +1571,7 @@
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2625484",
+        "id": "tsdb-2625481",
         "name": "TV"
       }
     ],
@@ -826,249 +1579,93 @@
     "pAlt": null,
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/m/5d3a248db5f42128.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/g3sbd81579033347.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/e9tykm1752947048.png",
+      "bg": "/img/cards/hero/m/a94a183efb5a8b00.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/9krgx71781149189.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/35cw6l1752946925.png",
       "mark": "https://r2.thesportsdb.com/images/media/league/badge/9dbke51791818434.png"
     }
   },
   {
-    "id": "tsdb-2588330",
-    "title": "Al-Sahel vs Al-Jahra",
-    "name": "Al-Sahel vs Al-Jahra",
-    "category": "football",
-    "league": "Kuwait Premier League",
-    "tag": "Kuwait Premier League",
+    "id": "tsdb-2557733",
+    "title": "Gorky Nizhny Novgorod vs Lokomotiv Novosibirsk",
+    "name": "Gorky Nizhny Novgorod vs Lokomotiv Novosibirsk",
+    "category": "volleyball",
+    "league": "Russian Volleyball Super League",
+    "tag": "Russian Volleyball Super League",
     "teams": {
       "home": {
-        "name": "Al-Sahel",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/njynk71589986546.png",
+        "name": "Gorky Nizhny Novgorod",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vap8ny1785572734.png",
         "color": ""
       },
       "away": {
-        "name": "Al-Jahra",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/81nyxl1692811739.png",
+        "name": "Lokomotiv Novosibirsk",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/i5fq771742329306.png",
         "color": ""
       }
     },
-    "date": 1797266100000,
+    "date": 1797350400000,
     "status": "upcoming",
-    "poster": "/img/cards/m/0c5e31fb41296257.jpg?v=3nf.t4l",
+    "poster": "/img/cards/m/66ccdfc023425343.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/s2xwxu1589986519.png",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/qcfkh51570401116.png",
     "tvChannels": [
       {
-        "id": "e3c05f3d87",
-        "name": "KTV Sport",
-        "lang": ""
+        "id": "3a3e331568",
+        "name": "Arena Sport 3 Serbia",
+        "lang": "sr"
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2588330",
+        "id": "tsdb-2557733",
         "name": "TV"
       }
     ],
     "substreams": [],
     "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/0c5e31fb41296257.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/njynk71589986546.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/81nyxl1692811739.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/s2xwxu1589986519.png"
-    }
+    "_ownCard": true
   },
   {
-    "id": "tsdb-2482602",
-    "title": "Lokomotiva Zagreb vs Dinamo Zagreb",
-    "name": "Lokomotiva Zagreb vs Dinamo Zagreb",
-    "category": "football",
-    "league": "Croatian First Football League",
-    "tag": "Croatian First Football League",
+    "id": "tsdb-2607248",
+    "title": "Hapoel Haifa BC vs Maccabi Petah Tikva Elitzur",
+    "name": "Hapoel Haifa BC vs Maccabi Petah Tikva Elitzur",
+    "category": "basketball",
+    "league": "Israeli Basketball National League",
+    "tag": "Israeli Basketball National League",
     "teams": {
       "home": {
-        "name": "Lokomotiva Zagreb",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vzl3cy1578830545.png",
+        "name": "Hapoel Haifa BC",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/r2vb8i1737214162.png",
         "color": ""
       },
       "away": {
-        "name": "Dinamo Zagreb",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/zcb6f61784988620.png",
+        "name": "Maccabi Petah Tikva Elitzur",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8bmkls1767857567.png",
         "color": ""
       }
     },
-    "date": 1797267600000,
+    "date": 1797353100000,
     "status": "upcoming",
-    "poster": "/img/cards/m/4c81fe68cb2ed9a2.jpg?v=3nf.t4l",
+    "poster": "/img/cards/m/ad98e26c37e2804b.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/bgo85e1781975278.png",
-    "tvChannels": [
-      {
-        "id": "5f319702b7",
-        "name": "MAX Sport 1 Croatia",
-        "lang": "hr"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2482602",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/4c81fe68cb2ed9a2.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/vzl3cy1578830545.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/zcb6f61784988620.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/bgo85e1781975278.png"
-    }
-  },
-  {
-    "id": "tsdb-2493852",
-    "title": "Maccabi Akhi Nazareth vs Hapoel Ra'anana",
-    "name": "Maccabi Akhi Nazareth vs Hapoel Ra'anana",
-    "category": "football",
-    "league": "Israeli Liga Leumit",
-    "tag": "Israeli Liga Leumit",
-    "teams": {
-      "home": {
-        "name": "Maccabi Akhi Nazareth",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/jwfaup1781827483.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Hapoel Ra'anana",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/h7annf1513886063.png",
-        "color": ""
-      }
-    },
-    "date": 1797267600000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/e97236b2f216725b.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/54hu9p1664190019.png",
-    "tvChannels": [
-      {
-        "id": "1495b0c94b",
-        "name": "5Stars Israel",
-        "lang": "he"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2493852",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/e97236b2f216725b.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/jwfaup1781827483.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/h7annf1513886063.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/54hu9p1664190019.png"
-    }
-  },
-  {
-    "id": "tsdb-2493854",
-    "title": "Maccabi Herzliya vs Ironi Modi'in",
-    "name": "Maccabi Herzliya vs Ironi Modi'in",
-    "category": "football",
-    "league": "Israeli Liga Leumit",
-    "tag": "Israeli Liga Leumit",
-    "teams": {
-      "home": {
-        "name": "Maccabi Herzliya",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Ironi Modi'in",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8lsfra1751280876.png",
-        "color": ""
-      }
-    },
-    "date": 1797267600000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/21e59cf01fd2dfcc.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/54hu9p1664190019.png",
-    "tvChannels": [
-      {
-        "id": "7d072bd4ba",
-        "name": "5 Live Israel",
-        "lang": "he"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2493854",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/21e59cf01fd2dfcc.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/8lsfra1751280876.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/54hu9p1664190019.png"
-    }
-  },
-  {
-    "id": "tsdb-2493856",
-    "title": "Bnei Yehuda vs Maccabi Bnei Reineh",
-    "name": "Bnei Yehuda vs Maccabi Bnei Reineh",
-    "category": "football",
-    "league": "Israeli Liga Leumit",
-    "tag": "Israeli Liga Leumit",
-    "teams": {
-      "home": {
-        "name": "Bnei Yehuda",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/axtvuc1579019984.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Maccabi Bnei Reineh",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/b97dj21664188696.png",
-        "color": ""
-      }
-    },
-    "date": 1797267600000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/3e21865d479544b4.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/54hu9p1664190019.png",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/qy7ubp1737282301.png",
     "tvChannels": [
       {
         "id": "c48db597b1",
-        "name": "5Plus Israel",
+        "name": "Sport 5 Plus Israel",
         "lang": "he"
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2493856",
+        "id": "tsdb-2607248",
         "name": "TV"
       }
     ],
@@ -1076,200 +1673,38 @@
     "pAlt": null,
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/m/3e21865d479544b4.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/axtvuc1579019984.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/b97dj21664188696.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/54hu9p1664190019.png"
+      "bg": "/img/cards/hero/m/ad98e26c37e2804b.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/r2vb8i1737214162.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/8bmkls1767857567.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/qy7ubp1737282301.png"
     }
   },
   {
-    "id": "tsdb-2495564",
-    "title": "Chrobry Głogów vs Stal Rzeszów",
-    "name": "Chrobry Głogów vs Stal Rzeszów",
+    "id": "tsdb-2547611",
+    "title": "Concordia Chiajna vs CSA Steaua Bucureşti",
+    "name": "Concordia Chiajna vs CSA Steaua Bucureşti",
     "category": "football",
-    "league": "Polish I liga",
-    "tag": "Polish I liga",
+    "league": "Romanian Liga II",
+    "tag": "Romanian Liga II",
     "teams": {
       "home": {
-        "name": "Chrobry Głogów",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/tpymjq1681320459.png",
+        "name": "Concordia Chiajna",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/6qo9x41580764301.png",
         "color": ""
       },
       "away": {
-        "name": "Stal Rzeszów",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mdyyiv1655569395.png",
+        "name": "CSA Steaua Bucureşti",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mml1fc1730928996.png",
         "color": ""
       }
     },
-    "date": 1797267600000,
+    "date": 1797354000000,
     "status": "upcoming",
-    "poster": "/img/cards/m/19af5716af9401ec.jpg?v=3nf.t4l",
+    "poster": "/img/cards/m/d393ca9a61e88075.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/kf2y521760289353.png",
-    "tvChannels": [
-      {
-        "id": "49f1316771",
-        "name": "TVP Sport Poland",
-        "lang": "pl"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2495564",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/19af5716af9401ec.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/tpymjq1681320459.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/mdyyiv1655569395.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/kf2y521760289353.png"
-    }
-  },
-  {
-    "id": "mm-own-ac6aa191d7",
-    "title": "Gaziantep FK vs Besiktas",
-    "category": "football",
-    "league": "Süper Lig",
-    "poster": "/img/cards/tur.1/401888228.jpg?v=3nf",
-    "status": "upcoming",
-    "date": 1797267600000,
-    "endsAt": 1797276600000,
-    "kind": "match",
-    "auto": "own",
-    "teams": {
-      "home": {
-        "name": "Gaziantep FK",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png"
-      },
-      "away": {
-        "name": "Besiktas",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png"
-      }
-    },
-    "tvChannels": [
-      {
-        "id": "d43268eb45",
-        "name": "beIN SPORTS USA",
-        "lang": "en"
-      },
-      {
-        "id": "77badd3359",
-        "name": "beIN Sports 1 Turkey",
-        "lang": "tr"
-      },
-      {
-        "id": "28e67da889",
-        "name": "beIN SPORTS en Español",
-        "lang": "es"
-      },
-      {
-        "id": "47254305f9",
-        "name": "beIN Sports HD 2",
-        "lang": "ar"
-      }
-    ],
-    "pAlt": "",
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/tur.1/401888228.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-      "mark": "/img/cards/hero/mark-tur.1.png?v=1"
-    },
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2527855",
-        "name": "TV"
-      },
-      {
-        "source": "manual",
-        "id": "m-mm-own-ac6aa191d7"
-      }
-    ],
-    "substreams": [],
-    "isManual": true,
-    "imgB": true
-  },
-  {
-    "id": "mm-own-09f982302f",
-    "title": "Kifisia vs OFI Crete",
-    "category": "football",
-    "league": "Greek Super League",
-    "poster": "/img/cards/m/c44db5a0ebf0260c.jpg?v=3nf.t4l",
-    "status": "upcoming",
-    "date": 1797267600000,
-    "endsAt": 1797276600000,
-    "kind": "match",
-    "auto": "own",
-    "teams": {
-      "home": {
-        "name": "Kifisia",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21969.png"
-      },
-      "away": {
-        "name": "OFI Crete",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png"
-      }
-    },
-    "tvChannels": [
-      {
-        "id": "b50d6e58d4",
-        "name": "Magenta Hellas Sport 1 League",
-        "lang": ""
-      }
-    ],
-    "sources": [
-      {
-        "source": "manual",
-        "id": "m-mm-own-09f982302f"
-      }
-    ],
-    "substreams": [],
-    "isManual": true,
-    "imgB": true,
-    "pAlt": "",
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/c44db5a0ebf0260c.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/21969.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/sni7f51782459204.png"
-    }
-  },
-  {
-    "id": "tsdb-2503090",
-    "title": "Oțelul Galați vs Petrolul Ploiești",
-    "name": "Oțelul Galați vs Petrolul Ploiești",
-    "category": "football",
-    "league": "Romanian Liga I",
-    "tag": "Romanian Liga I",
-    "teams": {
-      "home": {
-        "name": "Oțelul Galați",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/cfkqt61770049560.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Petrolul Ploiești",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mv8kh01656874656.png",
-        "color": ""
-      }
-    },
-    "date": 1797269400000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/c48e059dcdc1f18f.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/x9ordh1662657856.png",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/m7b7xt1580764061.png",
     "tvChannels": [
       {
         "id": "fc6b7532a9",
@@ -1285,7 +1720,7 @@
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2503090",
+        "id": "tsdb-2547611",
         "name": "TV"
       }
     ],
@@ -1293,31 +1728,365 @@
     "pAlt": null,
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/m/c48e059dcdc1f18f.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/mv8kh01656874656.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/cfkqt61770049560.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/x9ordh1662657856.png"
+      "bg": "/img/cards/hero/m/d393ca9a61e88075.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/6qo9x41580764301.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/mml1fc1730928996.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/m7b7xt1580764061.png"
     }
   },
   {
-    "id": "mm-own-43e286d89f",
-    "title": "Atalanta vs Genoa",
+    "id": "tsdb-2548763",
+    "title": "Omonia Aradippou vs Omonia Nicosia",
+    "name": "Omonia Aradippou vs Omonia Nicosia",
     "category": "football",
-    "league": "Serie A",
-    "poster": "/img/cards/ita.1/401875032.jpg?v=light1nf",
+    "league": "Cypriot First Division",
+    "tag": "Cypriot First Division",
+    "teams": {
+      "home": {
+        "name": "Omonia Aradippou",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/a7kaix1615835243.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Omonia Nicosia",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/nmd7vt1779579017.png",
+        "color": ""
+      }
+    },
+    "date": 1797354000000,
     "status": "upcoming",
-    "date": 1797269400000,
-    "endsAt": 1797278400000,
+    "poster": "/img/cards/m/51e50e04c64d5d0b.jpg?v=3nf.t4l",
+    "isEspn": true,
+    "ppvId": "",
+    "broadcaster": "",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/ivdlve1760652025.png",
+    "tvChannels": [
+      {
+        "id": "b135eb1659",
+        "name": "Cytavision Sports 1 Cyprus",
+        "lang": "cy"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "tsdb-2548763",
+        "name": "TV"
+      }
+    ],
+    "substreams": [],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/51e50e04c64d5d0b.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/a7kaix1615835243.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/nmd7vt1779579017.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/ivdlve1760652025.png"
+    }
+  },
+  {
+    "id": "tsdb-2588536",
+    "title": "BC Balkan Botevgrad vs BC Roma SPQR",
+    "name": "BC Balkan Botevgrad vs BC Roma SPQR",
+    "category": "basketball",
+    "league": "EuroCup Basketball",
+    "tag": "EuroCup Basketball",
+    "teams": {
+      "home": {
+        "name": "BC Balkan Botevgrad",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/lx6a311759323831.png",
+        "color": ""
+      },
+      "away": {
+        "name": "BC Roma SPQR",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dn89jw1792763170.png",
+        "color": ""
+      }
+    },
+    "date": 1797354000000,
+    "status": "upcoming",
+    "poster": "/img/cards/m/69e33a7d5a58a3da.jpg?v=3nf.t4l",
+    "isEspn": true,
+    "ppvId": "",
+    "broadcaster": "",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png",
+    "tvChannels": [
+      {
+        "id": "eaef65ab1f",
+        "name": "MAX Sport 2 Bulgaria",
+        "lang": "bg"
+      },
+      {
+        "id": "08de142983",
+        "name": "STV 1 Slovenia",
+        "lang": ""
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "tsdb-2588536",
+        "name": "TV"
+      }
+    ],
+    "substreams": [],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/69e33a7d5a58a3da.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/lx6a311759323831.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/dn89jw1792763170.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png"
+    }
+  },
+  {
+    "id": "mm-el-E2026-161",
+    "title": "Maccabi vs Zalgiris",
+    "category": "basketball",
+    "league": "EuroLeague",
+    "poster": "/img/chlogos/el4-E2026-161.jpg",
+    "status": "upcoming",
+    "date": 1797354000000,
+    "endsAt": 1797363000000,
+    "kind": "match",
+    "auto": "euroleague",
+    "teams": {
+      "home": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+      },
+      "away": {
+        "name": "Zalgiris Kaunas",
+        "badge": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png"
+      }
+    },
+    "pAlt": "/img/chlogos/el4-E2026-161.jpg",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/4ca2860e03b2402f.jpg?v=1",
+      "l": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
+      "r": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/m70fvx1757702450.png"
+    },
+    "sources": [
+      {
+        "source": "c",
+        "id": "tsdb-2565607",
+        "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-el-E2026-161"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true,
+    "tvChannels": [
+      {
+        "id": "7ec69e034e",
+        "name": "Magenta Sport 310",
+        "lang": ""
+      },
+      {
+        "id": "dce2e75902",
+        "name": "Nova Sports 2 Greece",
+        "lang": "el"
+      },
+      {
+        "id": "409ba10b0f",
+        "name": "M+ Baloncesto Spain",
+        "lang": "es"
+      }
+    ]
+  },
+  {
+    "id": "mm-own-9a51951337",
+    "title": "Al Ahli vs Al Ettifaq",
+    "category": "football",
+    "league": "Saudi Pro League",
+    "poster": "/img/cards/ksa.1/401900854.jpg?v=3nf",
+    "status": "upcoming",
+    "date": 1797354000000,
+    "endsAt": 1797363000000,
     "kind": "match",
     "auto": "own",
     "teams": {
       "home": {
-        "name": "Atalanta",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+        "name": "Al Ahli",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png"
       },
       "away": {
-        "name": "Genoa",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
+        "name": "Al Ettifaq",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "9312c6fb66",
+        "name": "Fox Sports 2 USA",
+        "lang": "en"
+      },
+      {
+        "id": "2429f0b2ba",
+        "name": "Thmanyah",
+        "lang": ""
+      },
+      {
+        "id": "d6626bcd55",
+        "name": "Movistar Liga de Campeones",
+        "lang": "es"
+      }
+    ],
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/ksa.1/401900854.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+      "mark": "/img/cards/hero/mark-ksa.1.png?v=1"
+    },
+    "sources": [
+      {
+        "source": "manual",
+        "id": "m-mm-own-9a51951337"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "mm-el-E2026-169",
+    "title": "Anadolu Efes vs Partizan",
+    "category": "basketball",
+    "league": "EuroLeague",
+    "poster": "/img/chlogos/el4-E2026-169.jpg",
+    "status": "upcoming",
+    "date": 1797354900000,
+    "endsAt": 1797363900000,
+    "kind": "match",
+    "auto": "euroleague",
+    "teams": {
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png"
+      },
+      "away": {
+        "name": "Partizan Mozzart Bet Belgrade",
+        "badge": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png"
+      }
+    },
+    "pAlt": "/img/chlogos/el4-E2026-169.jpg",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/9bdd2d52865e8650.jpg?v=1",
+      "l": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png",
+      "r": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/m70fvx1757702450.png"
+    },
+    "sources": [
+      {
+        "source": "c",
+        "id": "tsdb-2565615",
+        "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-el-E2026-169"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true,
+    "tvChannels": [
+      {
+        "id": "0def19c867",
+        "name": "Magenta Sport 302",
+        "lang": ""
+      },
+      {
+        "id": "32991620be",
+        "name": "Nova Sports 3 Greece",
+        "lang": "el"
+      },
+      {
+        "id": "b1ec718583",
+        "name": "M+ Baloncesto 3 Spain",
+        "lang": "es"
+      }
+    ]
+  },
+  {
+    "id": "mm-own-1d8b834498",
+    "title": "Kaizer Chiefs vs TS Galaxy FC",
+    "category": "football",
+    "league": "South African Premiership",
+    "poster": "/img/cards/m/4f430a42f108853d.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797355800000,
+    "endsAt": 1797364800000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "Kaizer Chiefs",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/7081.png"
+      },
+      "away": {
+        "name": "TS Galaxy FC",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/19298.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "2a39136b28",
+        "name": "SuperSport PSL",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "espn-401901987",
+        "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-own-1d8b834498"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true,
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/4f430a42f108853d.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/7081.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/19298.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/e59xj11725174551.png"
+    }
+  },
+  {
+    "id": "mm-own-326c53f8fc",
+    "title": "Kruger United vs Siwelele",
+    "category": "football",
+    "league": "South African Premiership",
+    "poster": "/img/cards/m/64f3a392fe815d2e.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797355800000,
+    "endsAt": 1797364800000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "Kruger United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/22350.png"
+      },
+      "away": {
+        "name": "Siwelele",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/131361.png"
       }
     },
     "tvChannels": [
@@ -1325,246 +2094,102 @@
         "id": "ddd610528c",
         "name": "SuperSport Football",
         "lang": "en"
-      },
-      {
-        "id": "702329d6bf",
-        "name": "ZONA DAZN Italy",
-        "lang": "it"
-      },
-      {
-        "id": "d187434677",
-        "name": "NBC UNIVERSO",
-        "lang": "es"
       }
     ],
-    "pAlt": "",
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/ita.1.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-      "mark": "/img/cards/hero/mark-ita.1.png?v=1"
-    },
     "sources": [
       {
-        "source": "hls",
-        "id": "s1",
-        "name": "Paramount+ HD"
-      },
-      {
         "source": "c",
-        "id": "espn-401875032",
+        "id": "espn-401901991",
         "name": "TV"
       },
       {
         "source": "manual",
-        "id": "m-mm-own-43e286d89f"
+        "id": "m-mm-own-326c53f8fc"
       }
     ],
-    "substreams": [
-      {
-        "id": "seriea/2026-12-14/ata-gen_540p",
-        "name": "SD | Paramount+",
-        "iframe": "enc:cDA0NV9uZWctYXRhLzQxLTIxLTYyMDIvYWVpcmVzL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
+    "substreams": [],
     "isManual": true,
     "imgB": true,
-    "ppvId": "seriea/2026-12-14/ata-gen",
-    "isEspn": true,
-    "ppvChannel": "Paramount+",
-    "ppvLocale": "en"
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/64f3a392fe815d2e.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/22350.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/131361.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/e59xj11725174551.png"
+    }
   },
   {
-    "id": "tsdb-2490346",
-    "title": "Piast Gliwice vs Zagłębie Lubin",
-    "name": "Piast Gliwice vs Zagłębie Lubin",
-    "category": "football",
-    "league": "Polish Ekstraklasa",
-    "tag": "Polish Ekstraklasa",
+    "id": "espn-1564611",
+    "title": "West Indies Women vs Pakistan Women",
+    "name": "West Indies Women vs Pakistan Women",
+    "category": "cricket",
+    "league": "Pakistan Women tour of West Indies 2026/27",
+    "tag": "Pakistan Women tour of West Indies 2026/27",
     "teams": {
       "home": {
-        "name": "Piast Gliwice",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qywuux1448219182.png",
+        "name": "West Indies Women",
+        "badge": "https://a.espncdn.com/i/teamlogos/cricket/500/3816.png",
         "color": ""
       },
       "away": {
-        "name": "Zagłębie Lubin",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/7n07qf1702990302.png",
+        "name": "Pakistan Women",
+        "badge": "https://a.espncdn.com/i/teamlogos/cricket/500/2971.png",
         "color": ""
       }
     },
-    "date": 1797271200000,
+    "date": 1797357600000,
     "status": "upcoming",
-    "poster": "/img/cards/m/b1021e68f0df7033.jpg?v=3nf.t4l",
+    "poster": "/img/chlogos/cricdl-f015f7d6c6d3-nf.jpg?v=1797291853",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/l3jovw1516960585.png",
+    "leagueLogo": "",
     "tvChannels": [
       {
-        "id": "41808b2ae3",
-        "name": "Canal+ Sport 3 Poland",
-        "lang": "fr"
-      },
-      {
-        "id": "9f2de15775",
-        "name": "Canal+ Sport 5 Poland",
-        "lang": "fr"
+        "id": "3477a63c86",
+        "name": "TNT Sports 2 UK",
+        "lang": "en"
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2490346",
+        "id": "espn-1564611",
         "name": "TV"
       }
     ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/b1021e68f0df7033.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/qywuux1448219182.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/7n07qf1702990302.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/l3jovw1516960585.png"
-    }
+    "substreams": []
   },
   {
-    "id": "tsdb-2493641",
-    "title": "Hapoel Haifa vs Hapoel Be'er Sheva",
-    "name": "Hapoel Haifa vs Hapoel Be'er Sheva",
-    "category": "football",
-    "league": "Israeli Premier League",
-    "tag": "Israeli Premier League",
-    "teams": {
-      "home": {
-        "name": "Hapoel Haifa",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ytmoe71639433126.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Hapoel Be'er Sheva",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ar5zft1781239007.png",
-        "color": ""
-      }
-    },
-    "date": 1797271200000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/bafa5614d3cec2af.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/glvhg51664190048.png",
-    "tvChannels": [
-      {
-        "id": "fb04b3f489",
-        "name": "Sport 2 Israel",
-        "lang": "he"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2493641",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/bafa5614d3cec2af.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/ytmoe71639433126.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/ar5zft1781239007.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/glvhg51664190048.png"
-    }
-  },
-  {
-    "id": "tsdb-2497865",
-    "title": "Teplice vs Sparta Prague",
-    "name": "Teplice vs Sparta Prague",
-    "category": "football",
-    "league": "Czech First League",
-    "tag": "Czech First League",
-    "teams": {
-      "home": {
-        "name": "Teplice",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0hnqi61777766291.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Sparta Prague",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/j00qct1718287150.png",
-        "color": ""
-      }
-    },
-    "date": 1797271200000,
-    "status": "upcoming",
-    "poster": "/img/cards/m/07bf28d38d7f0fe2.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/g6dyni1791697685.png",
-    "tvChannels": [
-      {
-        "id": "ec916bda15",
-        "name": "Oneplay Sport 1 CZ",
-        "lang": "cs"
-      },
-      {
-        "id": "380455dc12",
-        "name": "Oneplay Sport 4 CZ",
-        "lang": "cs"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2497865",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/07bf28d38d7f0fe2.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/0hnqi61777766291.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/j00qct1718287150.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/g6dyni1791697685.png"
-    }
-  },
-  {
-    "id": "tsdb-2561171",
-    "title": "Pyramids vs National Bank of Egypt",
-    "name": "Pyramids vs National Bank of Egypt",
+    "id": "tsdb-2561175",
+    "title": "Wadi Degla vs Ceramica Cleopatra",
+    "name": "Wadi Degla vs Ceramica Cleopatra",
     "category": "football",
     "league": "Egyptian Premier League",
     "tag": "Egyptian Premier League",
     "teams": {
       "home": {
-        "name": "Pyramids",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
+        "name": "Wadi Degla",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
         "color": ""
       },
       "away": {
-        "name": "National Bank of Egypt",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
+        "name": "Ceramica Cleopatra",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png",
         "color": ""
       }
     },
-    "date": 1797271200000,
+    "date": 1797357600000,
     "status": "upcoming",
-    "poster": "/img/cards/m/d6e0188f040cfe9c.jpg?v=3nf.t4l",
+    "poster": "/img/cards/m/3522e558b3f8f2f3.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
     "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "tvChannels": [
       {
-        "id": "b1ec718583",
+        "id": "27f6d12d01",
         "name": "ON Sport Max Egypt",
         "lang": ""
       }
@@ -1572,7 +2197,7 @@
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2561171",
+        "id": "tsdb-2561175",
         "name": "TV"
       }
     ],
@@ -1580,34 +2205,34 @@
     "pAlt": null,
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/m/d6e0188f040cfe9c.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
+      "bg": "/img/cards/hero/m/3522e558b3f8f2f3.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png",
       "mark": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png"
     }
   },
   {
-    "id": "tsdb-2561174",
-    "title": "Al Ahly vs Asyut Petroleum",
-    "name": "Al Ahly vs Asyut Petroleum",
+    "id": "tsdb-2561176",
+    "title": "El Qanah vs Al Ittihad Alexandria",
+    "name": "El Qanah vs Al Ittihad Alexandria",
     "category": "football",
     "league": "Egyptian Premier League",
     "tag": "Egyptian Premier League",
     "teams": {
       "home": {
-        "name": "Al Ahly",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
+        "name": "El Qanah",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
         "color": ""
       },
       "away": {
-        "name": "Asyut Petroleum",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
+        "name": "Al Ittihad Alexandria",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
         "color": ""
       }
     },
-    "date": 1797271200000,
+    "date": 1797357600000,
     "status": "upcoming",
-    "poster": "/img/cards/m/22a47f99881fc16d.jpg?v=3nf.t4l",
+    "poster": "/img/cards/m/dd7143d55eae3d71.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
@@ -1615,14 +2240,14 @@
     "tvChannels": [
       {
         "id": "625fd7adc5",
-        "name": "OnTime Sports Egypt",
-        "lang": "eg"
+        "name": "ON Sport 1 Egypt",
+        "lang": ""
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2561174",
+        "id": "tsdb-2561176",
         "name": "TV"
       }
     ],
@@ -1630,49 +2255,140 @@
     "pAlt": null,
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/m/22a47f99881fc16d.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
+      "bg": "/img/cards/hero/m/dd7143d55eae3d71.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
       "mark": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png"
     }
   },
   {
-    "id": "tsdb-2493640",
-    "title": "Beitar Jerusalem vs Hapoel Tel-Aviv",
-    "name": "Beitar Jerusalem vs Hapoel Tel-Aviv",
+    "id": "mm-own-9b9e309d17",
+    "title": "CE Europa vs Málaga",
     "category": "football",
-    "league": "Israeli Premier League",
-    "tag": "Israeli Premier League",
+    "league": "Copa del Rey",
+    "poster": "",
+    "status": "upcoming",
+    "date": 1797357600000,
+    "endsAt": 1797366600000,
+    "kind": "match",
+    "auto": "own",
     "teams": {
       "home": {
-        "name": "Beitar Jerusalem",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/lsg64h1781239463.png",
+        "name": "CE Europa",
+        "badge": ""
+      },
+      "away": {
+        "name": "Málaga",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "1b21d946da",
+        "name": "ESPN+ USA",
+        "lang": "en"
+      },
+      {
+        "id": "59b807e4a5",
+        "name": "Movistar Liga de Campeones 2",
+        "lang": "es"
+      }
+    ],
+    "sources": [
+      {
+        "source": "manual",
+        "id": "m-mm-own-9b9e309d17"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "mm-own-07cb3b5ed7",
+    "title": "Zamora CF vs Real Betis",
+    "category": "football",
+    "league": "Copa del Rey",
+    "poster": "",
+    "status": "upcoming",
+    "date": 1797357600000,
+    "endsAt": 1797366600000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "Zamora CF",
+        "badge": ""
+      },
+      "away": {
+        "name": "Real Betis",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "267f9c71ba",
+        "name": "Viaplay Sports 2 UK",
+        "lang": "en"
+      },
+      {
+        "id": "a7a6c8f48c",
+        "name": "Premier Sports 2 Ireland",
+        "lang": "en"
+      },
+      {
+        "id": "f9e5b3bdd3",
+        "name": "M+ LALIGA TV 2",
+        "lang": "es"
+      }
+    ],
+    "sources": [
+      {
+        "source": "manual",
+        "id": "m-mm-own-07cb3b5ed7"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "tsdb-2588537",
+    "title": "Skyliners Frankfurt vs London Lions",
+    "name": "Skyliners Frankfurt vs London Lions",
+    "category": "basketball",
+    "league": "EuroCup Basketball",
+    "tag": "EuroCup Basketball",
+    "teams": {
+      "home": {
+        "name": "Skyliners Frankfurt",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/hjzqx81729321257.png",
         "color": ""
       },
       "away": {
-        "name": "Hapoel Tel-Aviv",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/19siqf1781239772.png",
+        "name": "London Lions",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/g6dfrf1755455124.png",
         "color": ""
       }
     },
-    "date": 1797273000000,
+    "date": 1797359400000,
     "status": "upcoming",
-    "poster": "/img/cards/m/e4e44dd47d5c9dc2.jpg?v=3nf.t4l",
+    "poster": "/img/cards/m/1e3e57a09b0b47cf.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/glvhg51664190048.png",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png",
     "tvChannels": [
       {
-        "id": "0278c7d01a",
-        "name": "5Sport Israel",
-        "lang": "he"
+        "id": "a27df851ef",
+        "name": "Magenta Sport 303",
+        "lang": ""
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "tsdb-2493640",
+        "id": "tsdb-2588537",
         "name": "TV"
       }
     ],
@@ -1680,275 +2396,225 @@
     "pAlt": null,
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/m/e4e44dd47d5c9dc2.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/lsg64h1781239463.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/19siqf1781239772.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/glvhg51664190048.png"
+      "bg": "/img/cards/hero/m/1e3e57a09b0b47cf.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/hjzqx81729321257.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/g6dfrf1755455124.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png"
     }
   },
   {
-    "id": "tsdb-2513047",
-    "title": "Felgueiras vs Torreense",
-    "name": "Felgueiras vs Torreense",
-    "category": "football",
-    "league": "Portuguese LigaPro",
-    "tag": "Portuguese LigaPro",
+    "id": "tsdb-2588524",
+    "title": "Rostock Seawolves vs Le Mans Sarthe Basket",
+    "name": "Rostock Seawolves vs Le Mans Sarthe Basket",
+    "category": "basketball",
+    "league": "EuroCup Basketball",
+    "tag": "EuroCup Basketball",
     "teams": {
       "home": {
-        "name": "Felgueiras",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/yt6cw41720545499.png",
+        "name": "Rostock Seawolves",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8rkn4b1714562777.png",
         "color": ""
       },
       "away": {
-        "name": "Torreense",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/byn6c21659694982.png",
+        "name": "Le Mans Sarthe Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/iouj5l1757607112.png",
         "color": ""
       }
     },
-    "date": 1797273900000,
+    "date": 1797361200000,
     "status": "upcoming",
-    "poster": "/img/cards/m/de597429aa8b60af.jpg?v=3nf.t4l",
+    "poster": "/img/cards/m/de8c1e1c4db1ec76.jpg?v=3nf.t4l",
     "isEspn": true,
     "ppvId": "",
     "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/pns32l1782689191.png",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png",
+    "tvChannels": [
+      {
+        "id": "ffd1359af6",
+        "name": "Magenta Sport 304",
+        "lang": ""
+      },
+      {
+        "id": "0a9a0f051d",
+        "name": "STV 3 Slovenia",
+        "lang": ""
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "tsdb-2588524",
+        "name": "TV"
+      }
+    ],
+    "substreams": [],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/de8c1e1c4db1ec76.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/8rkn4b1714562777.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/iouj5l1757607112.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png"
+    }
+  },
+  {
+    "id": "tsdb-2588535",
+    "title": "Napoli Basket vs Śląsk Wrocław",
+    "name": "Napoli Basket vs Śląsk Wrocław",
+    "category": "basketball",
+    "league": "EuroCup Basketball",
+    "tag": "EuroCup Basketball",
+    "teams": {
+      "home": {
+        "name": "Napoli Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/4dkgx11784568429.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Śląsk Wrocław",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/5yimb71678899672.png",
+        "color": ""
+      }
+    },
+    "date": 1797361200000,
+    "status": "upcoming",
+    "poster": "/img/cards/m/a3d25042fe898fed.jpg?v=3nf.t4l",
+    "isEspn": true,
+    "ppvId": "",
+    "broadcaster": "",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png",
+    "tvChannels": [
+      {
+        "id": "956213fe28",
+        "name": "Arena Sport 8 Serbia",
+        "lang": "sr"
+      },
+      {
+        "id": "6c5ee1eaa8",
+        "name": "Polsat Sport 3 Poland",
+        "lang": "pl"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "tsdb-2588535",
+        "name": "TV"
+      }
+    ],
+    "substreams": [],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/a3d25042fe898fed.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/4dkgx11784568429.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/5yimb71678899672.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png"
+    }
+  },
+  {
+    "id": "mm-el-E2026-164",
+    "title": "Fenerbahce vs Hapoel TLV",
+    "category": "basketball",
+    "league": "EuroLeague",
+    "poster": "/img/chlogos/el4-E2026-164.jpg",
+    "status": "upcoming",
+    "date": 1797362100000,
+    "endsAt": 1797371100000,
+    "kind": "match",
+    "auto": "euroleague",
+    "teams": {
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png"
+      },
+      "away": {
+        "name": "Hapoel IBI Tel Aviv",
+        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+      }
+    },
+    "pAlt": "/img/chlogos/el4-E2026-164.jpg",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/e93953c79bb9b1dc.jpg?v=1",
+      "l": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png",
+      "r": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/m70fvx1757702450.png"
+    },
+    "sources": [
+      {
+        "source": "c",
+        "id": "tsdb-2565606",
+        "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-el-E2026-164"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true,
+    "tvChannels": [
+      {
+        "id": "b964da3ec0",
+        "name": "Magenta Sport 305",
+        "lang": ""
+      },
+      {
+        "id": "07d63d0e65",
+        "name": "Nova Sports 5 Greece",
+        "lang": "el"
+      }
+    ]
+  },
+  {
+    "id": "tsdb-2588528",
+    "title": "Basquet Manresa vs Bahçeşehir Koleji SK",
+    "name": "Basquet Manresa vs Bahçeşehir Koleji SK",
+    "category": "basketball",
+    "league": "EuroCup Basketball",
+    "tag": "EuroCup Basketball",
+    "teams": {
+      "home": {
+        "name": "Basquet Manresa",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vm1il61792765973.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Bahçeşehir Koleji SK",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/twgvxv1726910272.png",
+        "color": ""
+      }
+    },
+    "date": 1797363000000,
+    "status": "upcoming",
+    "poster": "/img/cards/m/693f890a21b29a0c.jpg?v=3nf.t4l",
+    "isEspn": true,
+    "ppvId": "",
+    "broadcaster": "",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png",
     "tvChannels": [
       {
         "id": "af05b60ffe",
         "name": "Sport TV3 Portugal",
         "lang": "pt"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2513047",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/de597429aa8b60af.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/yt6cw41720545499.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/byn6c21659694982.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/pns32l1782689191.png"
-    }
-  },
-  {
-    "id": "espn-401892926",
-    "title": "Ottawa Senators vs Buffalo Sabres",
-    "name": "Ottawa Senators vs Buffalo Sabres",
-    "category": "hockey",
-    "league": "National Hockey League",
-    "tag": "National Hockey League",
-    "teams": {
-      "home": {
-        "name": "Ottawa Senators",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Buffalo Sabres",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-        "color": ""
-      }
-    },
-    "date": 1797274800000,
-    "status": "upcoming",
-    "poster": "/img/cards/nhl/401892926.jpg?v=spl2nf",
-    "isEspn": true,
-    "ppvId": "nhl/2026-12-14/buf-ott",
-    "broadcaster": "ESPN+",
-    "leagueLogo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-    "tvChannels": [
-      {
-        "id": "6c8a4bad9c",
-        "name": "ITV 4 UK",
-        "lang": "en"
       },
       {
-        "id": "d750eeeaec",
-        "name": "TSN5",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "MSGB HD"
+        "id": "bbb38096a3",
+        "name": "Arena Sport 4 Serbia",
+        "lang": "sr"
       },
       {
-        "source": "c",
-        "id": "espn-401892926",
-        "name": "TV"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "nhl/2026-12-14/buf-ott_540p",
-        "name": "SD | MSGB",
-        "iframe": "enc:cDA0NV90dG8tZnViLzQxLTIxLTYyMDIvbGhuL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
-    "ppvChannel": "MSGB",
-    "ppvLocale": "en",
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/nhl.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-      "r": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-      "mark": "/img/cards/hero/mark-nhl.png?v=1"
-    }
-  },
-  {
-    "id": "mm-own-025306894a",
-    "title": "FC Emmen vs Helmond Sport",
-    "category": "football",
-    "league": "Eerste Divisie",
-    "poster": "/img/cards/ned.2/401875828.jpg?v=3nf",
-    "status": "upcoming",
-    "date": 1797274800000,
-    "endsAt": 1797283800000,
-    "kind": "match",
-    "auto": "own",
-    "teams": {
-      "home": {
-        "name": "FC Emmen",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3707.png"
-      },
-      "away": {
-        "name": "Helmond Sport",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3775.png"
-      }
-    },
-    "tvChannels": [
-      {
-        "id": "0f6a5ba1b0",
-        "name": "ESPN 2 NL",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "espn-401875828",
-        "name": "TV"
-      },
-      {
-        "source": "manual",
-        "id": "m-mm-own-025306894a"
-      }
-    ],
-    "substreams": [],
-    "isManual": true,
-    "imgB": true,
-    "pAlt": "",
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/ned.2/401875828.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/3707.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/3775.png",
-      "mark": "/img/cards/hero/mark-ned.2.png?v=1"
-    }
-  },
-  {
-    "id": "mm-own-43f3fb5631",
-    "title": "FC Volendam vs FC Eindhoven",
-    "category": "football",
-    "league": "Eerste Divisie",
-    "poster": "/img/cards/ned.2/401876062.jpg?v=3nf",
-    "status": "upcoming",
-    "date": 1797274800000,
-    "endsAt": 1797283800000,
-    "kind": "match",
-    "auto": "own",
-    "teams": {
-      "home": {
-        "name": "FC Volendam",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2727.png"
-      },
-      "away": {
-        "name": "FC Eindhoven",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3732.png"
-      }
-    },
-    "tvChannels": [
-      {
-        "id": "176d6d52c2",
-        "name": "ESPN 1 NL",
-        "lang": "en"
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "espn-401876062",
-        "name": "TV"
-      },
-      {
-        "source": "manual",
-        "id": "m-mm-own-43f3fb5631"
-      }
-    ],
-    "substreams": [],
-    "isManual": true,
-    "imgB": true,
-    "pAlt": "",
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/ned.2/401876062.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/2727.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/3732.png",
-      "mark": "/img/cards/hero/mark-ned.2.png?v=1"
-    }
-  },
-  {
-    "id": "espn-401882289",
-    "title": "Eldense vs FC Andorra",
-    "name": "Eldense vs FC Andorra",
-    "category": "football",
-    "league": "Spanish LALIGA 2",
-    "tag": "Spanish LALIGA 2",
-    "teams": {
-      "home": {
-        "name": "Eldense",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png",
-        "color": ""
-      },
-      "away": {
-        "name": "FC Andorra",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
-        "color": ""
-      }
-    },
-    "date": 1797276600000,
-    "status": "upcoming",
-    "poster": "/img/cards/esp.2/401882289.jpg?v=3nf",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "ESPN+",
-    "leagueLogo": "http://a.espncdn.com/i/leaguelogos/soccer/500/107.png",
-    "tvChannels": [
-      {
-        "id": "08de142983",
-        "name": "ESPN+ USA",
-        "lang": "en"
-      },
-      {
-        "id": "d5575e3510",
-        "name": "LALIGA TV Hypermotion",
+        "id": "e96b595e88",
+        "name": "M+ Baloncesto 2 Spain",
         "lang": "es"
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "espn-401882289",
+        "id": "tsdb-2588528",
         "name": "TV"
       }
     ],
@@ -1956,301 +2622,457 @@
     "pAlt": null,
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/esp.2/401882289.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
-      "mark": "/img/cards/hero/mark-esp.2.png?v=1"
+      "bg": "/img/cards/hero/m/693f890a21b29a0c.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/vm1il61792765973.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/twgvxv1726910272.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/w54nor1554757326.png"
     }
   },
   {
-    "id": "tsdb-2555164",
-    "title": "Barletta vs Sorrento",
-    "name": "Barletta vs Sorrento",
-    "category": "football",
-    "league": "Italian Serie C Girone C",
-    "tag": "Italian Serie C Girone C",
-    "teams": {
-      "home": {
-        "name": "Barletta",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9hk0by1736529525.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Sorrento",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/bp9c7d1754609308.png",
-        "color": ""
-      }
-    },
-    "date": 1797276600000,
+    "id": "mm-el-E2026-163",
+    "title": "Virtus Bologna vs LDLC ASVEL",
+    "category": "basketball",
+    "league": "EuroLeague",
+    "poster": "/img/chlogos/el4-E2026-163.jpg",
     "status": "upcoming",
-    "poster": "/img/cards/m/daf880ff57ce491d.jpg?v=3nf.t4l",
-    "isEspn": true,
-    "ppvId": "",
-    "broadcaster": "",
-    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/m450je1753593640.png",
-    "tvChannels": [
-      {
-        "id": "cfbbfda8f8",
-        "name": "Sky Sport 253 Italia",
-        "lang": ""
-      }
-    ],
-    "sources": [
-      {
-        "source": "c",
-        "id": "tsdb-2555164",
-        "name": "TV"
-      }
-    ],
-    "substreams": [],
-    "pAlt": null,
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/m/daf880ff57ce491d.jpg?v=1",
-      "l": "https://r2.thesportsdb.com/images/media/team/badge/9hk0by1736529525.png",
-      "r": "https://r2.thesportsdb.com/images/media/team/badge/bp9c7d1754609308.png",
-      "mark": "https://r2.thesportsdb.com/images/media/league/badge/m450je1753593640.png"
-    }
-  },
-  {
-    "id": "mm-own-0917ecea4e",
-    "title": "Juventus vs Monza",
-    "category": "football",
-    "league": "Serie A",
-    "poster": "/img/cards/ita.1/401874783.jpg?v=light1nf",
-    "status": "upcoming",
-    "date": 1797277500000,
-    "endsAt": 1797286500000,
+    "date": 1797363000000,
+    "endsAt": 1797372000000,
     "kind": "match",
-    "auto": "own",
+    "auto": "euroleague",
     "teams": {
       "home": {
-        "name": "Juventus",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+        "name": "Virtus Bologna",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
       },
       "away": {
-        "name": "Monza",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
+        "name": "LDLC ASVEL Villeurbanne",
+        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
       }
     },
-    "tvChannels": [
-      {
-        "id": "ddd610528c",
-        "name": "SuperSport Football",
-        "lang": "en"
-      },
-      {
-        "id": "863d033bf1",
-        "name": "Sky Sport 251 IT",
-        "lang": "it"
-      },
-      {
-        "id": "9c9cab7dbb",
-        "name": "ESPN2 Argentina",
-        "lang": "es"
-      }
-    ],
-    "pAlt": "",
+    "pAlt": "/img/chlogos/el4-E2026-163.jpg",
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/ita.1.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-      "mark": "/img/cards/hero/mark-ita.1.png?v=1"
+      "bg": "/img/cards/hero/m/a5e6a5390293b40c.jpg?v=1",
+      "l": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png",
+      "r": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/m70fvx1757702450.png"
     },
     "sources": [
       {
-        "source": "hls",
-        "id": "s1",
-        "name": "Paramount+ HD"
-      },
-      {
         "source": "c",
-        "id": "espn-401874783",
+        "id": "tsdb-2565609",
         "name": "TV"
       },
       {
         "source": "manual",
-        "id": "m-mm-own-0917ecea4e"
+        "id": "m-mm-el-E2026-163"
       }
     ],
-    "substreams": [
-      {
-        "id": "seriea/2026-12-14/juv-mon_540p",
-        "name": "SD | Paramount+",
-        "iframe": "enc:cDA0NV9ub20tdnVqLzQxLTIxLTYyMDIvYWVpcmVzL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
+    "substreams": [],
     "isManual": true,
     "imgB": true,
-    "ppvId": "seriea/2026-12-14/juv-mon",
-    "isEspn": true,
-    "ppvChannel": "Paramount+",
-    "ppvLocale": "en"
-  },
-  {
-    "id": "mm-own-da7fce6112",
-    "title": "Sochaux vs Montpellier",
-    "category": "football",
-    "league": "Ligue 2",
-    "poster": "/img/cards/fra.2/401876665.jpg?v=3nf",
-    "status": "upcoming",
-    "date": 1797277500000,
-    "endsAt": 1797286500000,
-    "kind": "match",
-    "auto": "own",
-    "teams": {
-      "home": {
-        "name": "Sochaux",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png"
-      },
-      "away": {
-        "name": "Montpellier",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png"
-      }
-    },
     "tvChannels": [
       {
-        "id": "ec14aa2419",
-        "name": "beIN Sports 1 France",
-        "lang": "fr"
-      },
-      {
-        "id": "0def19c867",
-        "name": "Arena 5 Premium Serbia",
+        "id": "b3c96e3b63",
+        "name": "Magenta Sport 307",
         "lang": ""
       },
       {
-        "id": "c17b7963e3",
-        "name": "beIN SPORTS XTRA USA",
-        "lang": "ar"
+        "id": "c66a1393b5",
+        "name": "Nova Sports Start Greece",
+        "lang": "el"
+      },
+      {
+        "id": "578f7e9951",
+        "name": "M+ Baloncesto 5 Spain",
+        "lang": "es"
       }
-    ],
+    ]
+  },
+  {
+    "id": "mm-el-E2026-162",
+    "title": "Valencia vs Dubai",
+    "category": "basketball",
+    "league": "EuroLeague",
+    "poster": "/img/chlogos/el4-E2026-162.jpg",
+    "status": "upcoming",
+    "date": 1797363000000,
+    "endsAt": 1797372000000,
+    "kind": "match",
+    "auto": "euroleague",
+    "teams": {
+      "home": {
+        "name": "Valencia Basket",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png"
+      },
+      "away": {
+        "name": "Dubai Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png"
+      }
+    },
+    "pAlt": "/img/chlogos/el4-E2026-162.jpg",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/3f00f6affbcfb0d7.jpg?v=1",
+      "l": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png",
+      "r": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/m70fvx1757702450.png"
+    },
     "sources": [
       {
         "source": "c",
-        "id": "espn-401876665",
+        "id": "tsdb-2565608",
         "name": "TV"
       },
       {
         "source": "manual",
-        "id": "m-mm-own-da7fce6112"
+        "id": "m-mm-el-E2026-162"
       }
     ],
     "substreams": [],
     "isManual": true,
     "imgB": true,
-    "pAlt": "",
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/fra.2/401876665.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
-      "mark": "/img/cards/hero/mark-fra.2.png?v=1"
-    }
-  },
-  {
-    "id": "mm-own-165ad2d217",
-    "title": "Hull City vs Tottenham Hotspur",
-    "category": "football",
-    "league": "Premier League",
-    "poster": "/img/cards/eng.1/401879205.jpg?v=grn2nf",
-    "status": "upcoming",
-    "date": 1797278400000,
-    "endsAt": 1797287400000,
-    "kind": "match",
-    "auto": "own",
-    "teams": {
-      "home": {
-        "name": "Hull City",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
-      },
-      "away": {
-        "name": "Tottenham Hotspur",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/367.png"
-      }
-    },
     "tvChannels": [
       {
-        "id": "0ff8b6a8e2",
-        "name": "USA Network",
-        "lang": "en"
+        "id": "3d4513c685",
+        "name": "Magenta Sport 306",
+        "lang": ""
       },
       {
-        "id": "02dfc63195",
-        "name": "Sky Sports Premier League UK",
-        "lang": "en"
+        "id": "dce2e75902",
+        "name": "Nova Sports 2 Greece",
+        "lang": "el"
       },
       {
-        "id": "d187434677",
-        "name": "NBC UNIVERSO",
+        "id": "a25f771cb4",
+        "name": "M+ Vamos Spain",
         "lang": "es"
-      },
-      {
-        "id": "d58cd0bd41",
-        "name": "beIN Sports HD 1",
-        "lang": "ar"
       }
-    ],
-    "pAlt": "",
+    ]
+  },
+  {
+    "id": "mm-el-E2026-166",
+    "title": "Real Madrid vs Bayern Munich",
+    "category": "basketball",
+    "league": "EuroLeague",
+    "poster": "/img/chlogos/el4-E2026-166.jpg",
+    "status": "upcoming",
+    "date": 1797363900000,
+    "endsAt": 1797372900000,
+    "kind": "match",
+    "auto": "euroleague",
+    "teams": {
+      "home": {
+        "name": "Real Madrid",
+        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
+      },
+      "away": {
+        "name": "FC Bayern Munich",
+        "badge": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png"
+      }
+    },
+    "pAlt": "/img/chlogos/el4-E2026-166.jpg",
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/eng.1.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "mark": "/img/cards/hero/mark-eng.1.png?v=1"
+      "bg": "/img/cards/hero/m/1a70c984e07cd252.jpg?v=1",
+      "l": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png",
+      "r": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/m70fvx1757702450.png"
     },
     "sources": [
       {
-        "source": "hls",
-        "id": "s1",
-        "name": "Premier League HD"
-      },
-      {
         "source": "c",
-        "id": "espn-401879205",
+        "id": "tsdb-2565611",
         "name": "TV"
       },
       {
         "source": "manual",
-        "id": "m-mm-own-165ad2d217"
+        "id": "m-mm-el-E2026-166"
       }
     ],
-    "substreams": [
-      {
-        "id": "pl/2026-12-14/hul-tot_540p",
-        "name": "SD | Premier League",
-        "iframe": "enc:cDA0NV90b3QtbHVoLzQxLTIxLTYyMDIvbHAvZGVibWUvYWlzYS5nb2xiLWRvb2ZpYXQvLzpzcHR0aA==",
-        "locale": "en"
-      }
-    ],
+    "substreams": [],
     "isManual": true,
     "imgB": true,
-    "ppvId": "pl/2026-12-14/hul-tot",
-    "isEspn": true,
-    "ppvChannel": "Premier League",
-    "ppvLocale": "en"
+    "tvChannels": [
+      {
+        "id": "36d51eda59",
+        "name": "Magenta Sport 308",
+        "lang": ""
+      },
+      {
+        "id": "32991620be",
+        "name": "Nova Sports 3 Greece",
+        "lang": "el"
+      },
+      {
+        "id": "409ba10b0f",
+        "name": "M+ Baloncesto Spain",
+        "lang": "es"
+      }
+    ]
   },
   {
-    "id": "mm-own-3ded9fdcf2",
-    "title": "Espanyol vs Celta Vigo",
-    "category": "football",
-    "league": "LaLiga",
-    "poster": "/img/cards/esp.1/401882772.jpg?v=3nf",
+    "id": "mm-el-E2026-165",
+    "title": "Paris vs Olympiacos",
+    "category": "basketball",
+    "league": "EuroLeague",
+    "poster": "/img/chlogos/el4-E2026-165.jpg",
     "status": "upcoming",
-    "date": 1797278400000,
-    "endsAt": 1797287400000,
+    "date": 1797363900000,
+    "endsAt": 1797372900000,
+    "kind": "match",
+    "auto": "euroleague",
+    "teams": {
+      "home": {
+        "name": "Paris Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
+      }
+    },
+    "pAlt": "/img/chlogos/el4-E2026-165.jpg",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/0c92bdee22573dad.jpg?v=1",
+      "l": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
+      "r": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/m70fvx1757702450.png"
+    },
+    "sources": [
+      {
+        "source": "manual",
+        "id": "m-mm-el-E2026-165"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "mm-own-769137a624",
+    "title": "Barnsley vs Milton Keynes Dons",
+    "category": "football",
+    "league": "League One",
+    "poster": "/img/cards/m/704b9f2a4f8d08b8.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797363900000,
+    "endsAt": 1797372900000,
     "kind": "match",
     "auto": "own",
     "teams": {
       "home": {
-        "name": "Espanyol",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
+        "name": "Barnsley",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png"
       },
       "away": {
-        "name": "Celta Vigo",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
+        "name": "Milton Keynes Dons",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "8cd946ac22",
+        "name": "Sky Sports+",
+        "lang": "en"
+      }
+    ],
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/704b9f2a4f8d08b8.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/hl1oz41729975140.png"
+    },
+    "sources": [
+      {
+        "source": "c",
+        "id": "espn-401880825",
+        "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-own-769137a624"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "mm-own-5facd314ef",
+    "title": "Doncaster Rovers vs Oxford United",
+    "category": "football",
+    "league": "League One",
+    "poster": "/img/cards/m/7297c74cd6abc578.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797363900000,
+    "endsAt": 1797372900000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "Doncaster Rovers",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png"
+      },
+      "away": {
+        "name": "Oxford United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/311.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "60d47ba098",
+        "name": "Sky Sports+ Plus",
+        "lang": "en"
+      },
+      {
+        "id": "3490f75e3e",
+        "name": "Sky Sports Football UK",
+        "lang": "en"
+      }
+    ],
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/7297c74cd6abc578.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/311.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/hl1oz41729975140.png"
+    },
+    "sources": [
+      {
+        "source": "manual",
+        "id": "m-mm-own-5facd314ef"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "mm-own-a6112a3c64",
+    "title": "Peterborough United vs Notts County",
+    "category": "football",
+    "league": "League One",
+    "poster": "/img/cards/m/f8ef1a943d082cb6.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797363900000,
+    "endsAt": 1797372900000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "Peterborough United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png"
+      },
+      "away": {
+        "name": "Notts County",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "5f7cfad2c8",
+        "name": "Sky Sports+",
+        "lang": "en"
+      }
+    ],
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/f8ef1a943d082cb6.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/hl1oz41729975140.png"
+    },
+    "sources": [
+      {
+        "source": "c",
+        "id": "espn-401880818",
+        "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-own-a6112a3c64"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "mm-own-27ad05277f",
+    "title": "Colchester United vs Port Vale",
+    "category": "football",
+    "league": "League Two",
+    "poster": "/img/cards/m/f0431ed96f4f6a98.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797363900000,
+    "endsAt": 1797372900000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "Colchester United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png"
+      },
+      "away": {
+        "name": "Port Vale",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "34bde6042b",
+        "name": "Sky Sports+",
+        "lang": "en"
+      }
+    ],
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/f0431ed96f4f6a98.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/e7vhw41680388986.png"
+    },
+    "sources": [
+      {
+        "source": "c",
+        "id": "espn-401881345",
+        "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-own-27ad05277f"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "mm-own-6da244493c",
+    "title": "Real Zaragoza vs Barcelona",
+    "category": "football",
+    "league": "Copa del Rey",
+    "poster": "/img/cards/m/c87f3890cb960748.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797364800000,
+    "endsAt": 1797373800000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "Real Zaragoza",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png"
+      },
+      "away": {
+        "name": "Barcelona",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
       }
     },
     "tvChannels": [
@@ -2265,110 +3087,23 @@
         "lang": "en"
       },
       {
-        "id": "b35f77e910",
-        "name": "DAZN LaLiga",
-        "lang": "es"
-      },
-      {
-        "id": "47254305f9",
-        "name": "beIN Sports HD 2",
-        "lang": "ar"
-      }
-    ],
-    "pAlt": "",
-    "_ownCard": true,
-    "hero": {
-      "bg": "/img/cards/hero/esp.1.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-      "mark": "/img/cards/hero/mark-esp.1.png?v=1"
-    },
-    "sources": [
-      {
-        "source": "hls",
-        "id": "s1",
-        "name": "ESPN+ HD"
-      },
-      {
-        "source": "c",
-        "id": "espn-401882772",
-        "name": "TV"
-      },
-      {
-        "source": "manual",
-        "id": "m-mm-own-3ded9fdcf2"
-      }
-    ],
-    "substreams": [
-      {
-        "id": "laliga/2026-12-14/esp-cel_540p",
-        "name": "SD | ESPN+",
-        "iframe": "enc:cDA0NV9sZWMtcHNlLzQxLTIxLTYyMDIvYWdpbGFsL2RlYm1lL2Fpc2EuZ29sYi1kb29maWF0Ly86c3B0dGg=",
-        "locale": "en"
-      }
-    ],
-    "isManual": true,
-    "imgB": true,
-    "ppvId": "laliga/2026-12-14/esp-cel",
-    "isEspn": true,
-    "ppvChannel": "ESPN+",
-    "ppvLocale": "en"
-  },
-  {
-    "id": "mm-own-eaf052c49f",
-    "title": "Benfica vs Braga",
-    "category": "football",
-    "league": "Primeira Liga",
-    "poster": "/img/cards/por.1/401885368.jpg?v=3nf",
-    "status": "upcoming",
-    "date": 1797279300000,
-    "endsAt": 1797288300000,
-    "kind": "match",
-    "auto": "own",
-    "teams": {
-      "home": {
-        "name": "Benfica",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
-      },
-      "away": {
-        "name": "Braga",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
-      }
-    },
-    "tvChannels": [
-      {
-        "id": "d43268eb45",
-        "name": "beIN SPORTS USA",
-        "lang": "en"
-      },
-      {
-        "id": "12933cfd1c",
-        "name": "Benfica TV",
-        "lang": "pt"
-      },
-      {
-        "id": "28e67da889",
-        "name": "beIN SPORTS en Español",
+        "id": "7af26ce520",
+        "name": "TVE La 1 Spain",
         "lang": "es"
       }
     ],
     "pAlt": "",
     "_ownCard": true,
     "hero": {
-      "bg": "/img/cards/hero/por.1/401885368.jpg?v=1",
-      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-      "mark": "/img/cards/hero/mark-por.1.png?v=1"
+      "bg": "/img/cards/hero/m/c87f3890cb960748.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png"
     },
     "sources": [
       {
-        "source": "c",
-        "id": "espn-401885368",
-        "name": "TV"
-      },
-      {
         "source": "manual",
-        "id": "m-mm-own-eaf052c49f"
+        "id": "m-mm-own-6da244493c"
       }
     ],
     "substreams": [],
@@ -2376,46 +3111,380 @@
     "imgB": true
   },
   {
-    "id": "espn-401927973",
-    "title": "Stony Brook Seawolves vs Georgian Court Lions",
-    "name": "Stony Brook Seawolves vs Georgian Court Lions",
-    "category": "basketball",
-    "league": "NCAA Women's Basketball",
-    "tag": "NCAA Women's Basketball",
+    "id": "mm-own-b844ac99d4",
+    "title": "Manchester City vs Bradford City",
+    "category": "football",
+    "league": "Carabao Cup",
+    "poster": "/img/cards/m/886069ec4a6ea44d.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797364800000,
+    "endsAt": 1797373800000,
+    "kind": "match",
+    "auto": "own",
     "teams": {
       "home": {
-        "name": "Stony Brook Seawolves",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
+        "name": "Manchester City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+      },
+      "away": {
+        "name": "Bradford City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "3490f75e3e",
+        "name": "Sky Sports Football UK",
+        "lang": "en"
+      },
+      {
+        "id": "7adc073dbc",
+        "name": "SuperSport Premier League",
+        "lang": "en"
+      },
+      {
+        "id": "9ebe621c5a",
+        "name": "ESPN2 Mexico",
+        "lang": "es"
+      },
+      {
+        "id": "d58cd0bd41",
+        "name": "beIN Sports HD 1",
+        "lang": "ar"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "espn-401932185",
+        "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-own-b844ac99d4"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true,
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/886069ec4a6ea44d.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/x1va771565372556.png"
+    }
+  },
+  {
+    "id": "mm-own-e76536e739",
+    "title": "Antequera CF vs Villarreal",
+    "category": "football",
+    "league": "Copa del Rey",
+    "poster": "",
+    "status": "upcoming",
+    "date": 1797364800000,
+    "endsAt": 1797373800000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "Antequera CF",
+        "badge": ""
+      },
+      "away": {
+        "name": "Villarreal",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "1bf0493f3b",
+        "name": "ESPN+ USA",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "manual",
+        "id": "m-mm-own-e76536e739"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true
+  },
+  {
+    "id": "mm-own-d50bb2672f",
+    "title": "FC Cartagena vs Sevilla",
+    "category": "football",
+    "league": "Copa del Rey",
+    "poster": "/img/cards/m/9c0c739ea564f98c.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797364800000,
+    "endsAt": 1797373800000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "FC Cartagena",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png"
+      },
+      "away": {
+        "name": "Sevilla",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "1391a0ca8a",
+        "name": "Eleven Sports 2 Poland",
+        "lang": "pl"
+      },
+      {
+        "id": "5a0eb3944e",
+        "name": "M+ LALIGA TV",
+        "lang": "es"
+      }
+    ],
+    "sources": [
+      {
+        "source": "manual",
+        "id": "m-mm-own-d50bb2672f"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true,
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/9c0c739ea564f98c.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png"
+    }
+  },
+  {
+    "id": "mm-own-52df6e2ac2",
+    "title": "Bologna vs Palermo",
+    "category": "football",
+    "league": "Coppa Italia",
+    "poster": "/img/cards/m/87b65954ffce33ba.jpg?v=3nf.t4l",
+    "status": "upcoming",
+    "date": 1797364800000,
+    "endsAt": 1797373800000,
+    "kind": "match",
+    "auto": "own",
+    "teams": {
+      "home": {
+        "name": "Bologna",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+      },
+      "away": {
+        "name": "Palermo",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png"
+      }
+    },
+    "tvChannels": [
+      {
+        "id": "baeebc67f1",
+        "name": "CBS Sports Network",
+        "lang": "en"
+      },
+      {
+        "id": "108463e0d0",
+        "name": "Italia 1 Italy",
+        "lang": "it"
+      },
+      {
+        "id": "57497055c3",
+        "name": "DAZN1 Spain",
+        "lang": "es"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "espn-401912258",
+        "name": "TV"
+      },
+      {
+        "source": "manual",
+        "id": "m-mm-own-52df6e2ac2"
+      }
+    ],
+    "substreams": [],
+    "isManual": true,
+    "imgB": true,
+    "pAlt": "",
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/87b65954ffce33ba.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+      "r": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/hrm1vo1692679408.png"
+    }
+  },
+  {
+    "id": "espn-401874403",
+    "title": "Tulsa Golden Hurricane vs Kennesaw State Owls",
+    "name": "Tulsa Golden Hurricane vs Kennesaw State Owls",
+    "category": "american-football",
+    "league": "NCAA - Football",
+    "tag": "NCAA - Football",
+    "teams": {
+      "home": {
+        "name": "Tulsa Golden Hurricane",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
         "color": ""
       },
       "away": {
-        "name": "Georgian Court Lions",
-        "badge": "",
+        "name": "Kennesaw State Owls",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
         "color": ""
       }
     },
-    "date": 1797291060000,
+    "date": 1797373800000,
     "status": "upcoming",
-    "poster": null,
+    "poster": "/img/cards/college-football/401874403.jpg?v=nf2nf",
     "isEspn": true,
     "ppvId": "",
-    "broadcaster": "FloSports",
-    "leagueLogo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+    "broadcaster": "ESPN",
+    "leagueLogo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png",
     "tvChannels": [
       {
-        "id": "81eec810d6",
-        "name": "SNY USA",
+        "id": "3c1c199431",
+        "name": "ESPN USA",
+        "lang": "en"
+      },
+      {
+        "id": "26e4646f90",
+        "name": "TSN1",
+        "lang": "en"
+      },
+      {
+        "id": "b8e5c6f84d",
+        "name": "ESPN Deportes",
+        "lang": "es"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "espn-401874403",
+        "name": "TV"
+      }
+    ],
+    "substreams": [],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/college-football/401874403.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+      "r": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+      "mark": "/img/cards/hero/mark-college-football.png?v=1"
+    }
+  },
+  {
+    "id": "tsdb-2621714",
+    "title": "Ohio State vs Stony Brook",
+    "name": "Ohio State vs Stony Brook",
+    "category": "basketball",
+    "league": "NCAA Division I Basketball Mens",
+    "tag": "NCAA Division I Basketball Mens",
+    "teams": {
+      "home": {
+        "name": "Ohio State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/wwj5691586526939.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Stony Brook",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1ncmkn1642722759.png",
+        "color": ""
+      }
+    },
+    "date": 1797375600000,
+    "status": "upcoming",
+    "poster": "/img/cards/m/2edab0a0a3647851.jpg?v=3nf.t4l",
+    "isEspn": true,
+    "ppvId": "",
+    "broadcaster": "",
+    "leagueLogo": "https://r2.thesportsdb.com/images/media/league/badge/ibf3d21731087087.png",
+    "tvChannels": [
+      {
+        "id": "4c830cb083",
+        "name": "BTN USA",
         "lang": "en"
       }
     ],
     "sources": [
       {
         "source": "c",
-        "id": "espn-401927973",
+        "id": "tsdb-2621714",
         "name": "TV"
       }
     ],
     "substreams": [],
-    "timestamp": 1797255900.0
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/2edab0a0a3647851.jpg?v=1",
+      "l": "https://r2.thesportsdb.com/images/media/team/badge/wwj5691586526939.png",
+      "r": "https://r2.thesportsdb.com/images/media/team/badge/1ncmkn1642722759.png",
+      "mark": "https://r2.thesportsdb.com/images/media/league/badge/ibf3d21731087087.png"
+    }
+  },
+  {
+    "id": "espn-401904445",
+    "title": "Dartmouth Big Green vs Holy Cross Crusaders",
+    "name": "Dartmouth Big Green vs Holy Cross Crusaders",
+    "category": "hockey",
+    "league": "NCAA Men's Ice Hockey",
+    "tag": "NCAA Men's Ice Hockey",
+    "teams": {
+      "home": {
+        "name": "Dartmouth Big Green",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Holy Cross Crusaders",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
+        "color": ""
+      }
+    },
+    "date": 1797377400000,
+    "status": "upcoming",
+    "poster": "/img/cards/m/f0960dbf6798bb49.jpg?v=3nf.t4l",
+    "isEspn": true,
+    "ppvId": "",
+    "broadcaster": "ESPN+",
+    "leagueLogo": "https://a.espncdn.com/redesign/assets/img/icons/ESPN-icon-hockey.png",
+    "tvChannels": [
+      {
+        "id": "7891d3533f",
+        "name": "NESN USA",
+        "lang": "en"
+      }
+    ],
+    "sources": [
+      {
+        "source": "c",
+        "id": "espn-401904445",
+        "name": "TV"
+      }
+    ],
+    "substreams": [],
+    "pAlt": null,
+    "_ownCard": true,
+    "hero": {
+      "bg": "/img/cards/hero/m/f0960dbf6798bb49.jpg?v=1",
+      "l": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
+      "r": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
+      "mark": "https://a.espncdn.com/redesign/assets/img/icons/ESPN-icon-hockey.png"
+    },
+    "timestamp": 1797306300.0
   }
 ]
