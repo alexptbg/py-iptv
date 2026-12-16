@@ -1,225 +1,6 @@
 {
-  "count": 32,
+  "count": 14,
   "streams": [
-    {
-      "id": "málaga-vs-ce-europa",
-      "name": "Málaga vs CE Europa",
-      "category": "soccer",
-      "league": "Copa del Rey",
-      "stream_key": "málaga-vs-ce-europa",
-      "match_timestamp": 1797357600,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/soccer_málaga-vs-ce-europa_Málaga_vs_CE_Europa",
-      "iframe": "https://strmfree.st/embed/soccer/málaga-vs-ce-europa1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Málaga",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
-      },
-      "viewers": 0
-    },
-    {
-      "id": "real-betis-vs-zamora-cf",
-      "name": "Real Betis vs Zamora CF",
-      "category": "soccer",
-      "league": "Copa del Rey",
-      "stream_key": "real-betis-vs-zamora-cf",
-      "match_timestamp": 1797357600,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/soccer_real-betis-vs-zamora-cf_Real_Betis_vs_Zamora_CF",
-      "iframe": "https://strmfree.st/embed/soccer/real-betis-vs-zamora-cf1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Real Betis",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-      },
-      "viewers": 3
-    },
-    {
-      "id": "bradford-city-vs-manchester-city",
-      "name": "Bradford City vs Manchester City",
-      "category": "soccer",
-      "league": "Carabao Cup",
-      "stream_key": "bradford-city-vs-manchester-city",
-      "match_timestamp": 1797364800,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/soccer_bradford-city-vs-manchester-city_Bradford_City_vs_Manchester_Ci",
-      "iframe": "https://strmfree.st/embed/soccer/bradford-city-vs-manchester-city1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Bradford City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png"
-      },
-      "team2": {
-        "name": "Manchester City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
-      },
-      "viewers": 2
-    },
-    {
-      "id": "palermo-vs-bologna",
-      "name": "Palermo vs Bologna",
-      "category": "soccer",
-      "league": "Coppa Italia",
-      "stream_key": "palermo-vs-bologna",
-      "match_timestamp": 1797364800,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/soccer_palermo-vs-bologna_Palermo_vs_Bologna",
-      "iframe": "https://strmfree.st/embed/soccer/palermo-vs-bologna1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Palermo",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png"
-      },
-      "team2": {
-        "name": "Bologna",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
-      },
-      "viewers": 2
-    },
-    {
-      "id": "villarreal-vs-antequera-cf",
-      "name": "Villarreal vs Antequera CF",
-      "category": "soccer",
-      "league": "Copa del Rey",
-      "stream_key": "villarreal-vs-antequera-cf",
-      "match_timestamp": 1797364800,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/soccer_villarreal-vs-antequera-cf_Villarreal_vs_Antequera_CF",
-      "iframe": "https://strmfree.st/embed/soccer/villarreal-vs-antequera-cf1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Villarreal",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
-      },
-      "viewers": 2
-    },
-    {
-      "id": "sevilla-vs-fc-cartagena",
-      "name": "Sevilla vs FC Cartagena",
-      "category": "soccer",
-      "league": "Copa del Rey",
-      "stream_key": "sevilla-vs-fc-cartagena",
-      "match_timestamp": 1797364800,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/soccer_sevilla-vs-fc-cartagena_Sevilla_vs_FC_Cartagena",
-      "iframe": "https://strmfree.st/embed/soccer/sevilla-vs-fc-cartagena1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Sevilla",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
-      },
-      "team2": {
-        "name": "FC Cartagena",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png"
-      },
-      "viewers": 1
-    },
-    {
-      "id": "barcelona-vs-real-zaragoza",
-      "name": "Barcelona vs Real Zaragoza",
-      "category": "soccer",
-      "league": "Copa del Rey",
-      "stream_key": "barcelona-vs-real-zaragoza",
-      "match_timestamp": 1797364800,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/soccer_barcelona-vs-real-zaragoza_Barcelona_vs_Real_Zaragoza",
-      "iframe": "https://strmfree.st/embed/soccer/barcelona-vs-real-zaragoza1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Barcelona",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-      },
-      "team2": {
-        "name": "Real Zaragoza",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png"
-      },
-      "viewers": 2
-    },
-    {
-      "id": "campbell-fighting-camels-vs-duke-blue-devils",
-      "name": "Campbell Fighting Camels vs Duke Blue Devils",
-      "category": "basketball",
-      "league": "NCAA Men's Basketball",
-      "stream_key": "campbell-fighting-camels-vs-duke-blue-devils",
-      "match_timestamp": 1797379200,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/basketball_campbell-fighting-camels-vs-duke-blue-devils_Campbell_Fighting_Camels_vs_Du",
-      "iframe": "https://strmfree.st/embed/basketball/campbell-fighting-camels-vs-duke-blue-devils1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Campbell Fighting Camels",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png"
-      },
-      "team2": {
-        "name": "Duke Blue Devils",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png"
-      },
-      "viewers": 1
-    },
-    {
-      "id": "delaware-state-hornets-vs-uconn-huskies",
-      "name": "Delaware State Hornets vs UConn Huskies",
-      "category": "basketball",
-      "league": "NCAA Men's Basketball",
-      "stream_key": "delaware-state-hornets-vs-uconn-huskies",
-      "match_timestamp": 1797379200,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/basketball_delaware-state-hornets-vs-uconn-huskies_Delaware_State_Hornets_vs_UCon",
-      "iframe": "https://strmfree.st/embed/basketball/delaware-state-hornets-vs-uconn-huskies1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Delaware State Hornets",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png"
-      },
-      "team2": {
-        "name": "UConn Huskies",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
-      },
-      "viewers": 1
-    },
-    {
-      "id": "youngstown-state-penguins-vs-ole-miss-rebels",
-      "name": "Youngstown State Penguins vs Ole Miss Rebels",
-      "category": "basketball",
-      "league": "NCAA Men's Basketball",
-      "stream_key": "youngstown-state-penguins-vs-ole-miss-rebels",
-      "match_timestamp": 1797379200,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/basketball_youngstown-state-penguins-vs-ole-miss-rebels_Youngstown_State_Penguins_vs_O",
-      "iframe": "https://strmfree.st/embed/basketball/youngstown-state-penguins-vs-ole-miss-rebels1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Youngstown State Penguins",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png"
-      },
-      "team2": {
-        "name": "Ole Miss Rebels",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png"
-      },
-      "viewers": 1
-    },
-    {
-      "id": "incarnate-word-cardinals-vs-texas-tech-red-raiders",
-      "name": "Incarnate Word Cardinals vs Texas Tech Red Raiders",
-      "category": "basketball",
-      "league": "NCAA Men's Basketball",
-      "stream_key": "incarnate-word-cardinals-vs-texas-tech-red-raiders",
-      "match_timestamp": 1797381000,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/basketball_incarnate-word-cardinals-vs-texas-tech-red-raiders_Incarnate_Word_Cardinals_vs_Te",
-      "iframe": "https://strmfree.st/embed/basketball/incarnate-word-cardinals-vs-texas-tech-red-raiders1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Incarnate Word Cardinals",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png"
-      },
-      "team2": {
-        "name": "Texas Tech Red Raiders",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png"
-      },
-      "viewers": 1
-    },
     {
       "id": "san-antonio-spurs-vs-cleveland-cavaliers",
       "name": "San Antonio Spurs vs Cleveland Cavaliers",
@@ -239,7 +20,7 @@
         "name": "Cleveland Cavaliers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
       },
-      "viewers": 1
+      "viewers": 3521
     },
     {
       "id": "weber-state-wildcats-vs-byu-cougars",
@@ -260,7 +41,7 @@
         "name": "BYU Cougars",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png"
       },
-      "viewers": 0
+      "viewers": 9
     },
     {
       "id": "denver-nuggets-vs-portland-trail-blazers",
@@ -281,133 +62,7 @@
         "name": "Portland Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
       },
-      "viewers": 0
-    },
-    {
-      "id": "florida-panthers-vs-boston-bruins",
-      "name": "Florida Panthers vs Boston Bruins",
-      "category": "hockey",
-      "league": "NHL",
-      "stream_key": "florida-panthers-vs-boston-bruins",
-      "match_timestamp": 1797379200,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/hockey_florida-panthers-vs-boston-bruins_Florida_Panthers_vs_Boston_Bru",
-      "iframe": "https://strmfree.st/embed/hockey/florida-panthers-vs-boston-bruins1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Florida Panthers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
-      },
-      "team2": {
-        "name": "Boston Bruins",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
-      },
-      "viewers": 0
-    },
-    {
-      "id": "calgary-flames-vs-buffalo-sabres",
-      "name": "Calgary Flames vs Buffalo Sabres",
-      "category": "hockey",
-      "league": "NHL",
-      "stream_key": "calgary-flames-vs-buffalo-sabres",
-      "match_timestamp": 1797379200,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/hockey_calgary-flames-vs-buffalo-sabres_Calgary_Flames_vs_Buffalo_Sabr",
-      "iframe": "https://strmfree.st/embed/hockey/calgary-flames-vs-buffalo-sabres1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Calgary Flames",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
-      },
-      "team2": {
-        "name": "Buffalo Sabres",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
-      },
-      "viewers": 0
-    },
-    {
-      "id": "new-york-rangers-vs-new-jersey-devils",
-      "name": "New York Rangers vs New Jersey Devils",
-      "category": "hockey",
-      "league": "NHL",
-      "stream_key": "new-york-rangers-vs-new-jersey-devils",
-      "match_timestamp": 1797379200,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/hockey_new-york-rangers-vs-new-jersey-devils_New_York_Rangers_vs_New_Jersey",
-      "iframe": "https://strmfree.st/embed/hockey/new-york-rangers-vs-new-jersey-devils1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "New York Rangers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
-      },
-      "team2": {
-        "name": "New Jersey Devils",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
-      },
-      "viewers": 0
-    },
-    {
-      "id": "tampa-bay-lightning-vs-pittsburgh-penguins",
-      "name": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "category": "hockey",
-      "league": "NHL",
-      "stream_key": "tampa-bay-lightning-vs-pittsburgh-penguins",
-      "match_timestamp": 1797379200,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/hockey_tampa-bay-lightning-vs-pittsburgh-penguins_Tampa_Bay_Lightning_vs_Pittsbu",
-      "iframe": "https://strmfree.st/embed/hockey/tampa-bay-lightning-vs-pittsburgh-penguins1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Tampa Bay Lightning",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
-      },
-      "team2": {
-        "name": "Pittsburgh Penguins",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
-      },
-      "viewers": 0
-    },
-    {
-      "id": "carolina-hurricanes-vs-columbus-blue-jackets",
-      "name": "Carolina Hurricanes vs Columbus Blue Jackets",
-      "category": "hockey",
-      "league": "NHL",
-      "stream_key": "carolina-hurricanes-vs-columbus-blue-jackets",
-      "match_timestamp": 1797379200,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/hockey_carolina-hurricanes-vs-columbus-blue-jackets_Carolina_Hurricanes_vs_Columbu",
-      "iframe": "https://strmfree.st/embed/hockey/carolina-hurricanes-vs-columbus-blue-jackets1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Carolina Hurricanes",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
-      },
-      "team2": {
-        "name": "Columbus Blue Jackets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
-      },
-      "viewers": 0
-    },
-    {
-      "id": "los-angeles-kings-vs-detroit-red-wings",
-      "name": "Los Angeles Kings vs Detroit Red Wings",
-      "category": "hockey",
-      "league": "NHL",
-      "stream_key": "los-angeles-kings-vs-detroit-red-wings",
-      "match_timestamp": 1797381000,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/hockey_los-angeles-kings-vs-detroit-red-wings_Los_Angeles_Kings_vs_Detroit_R",
-      "iframe": "https://strmfree.st/embed/hockey/los-angeles-kings-vs-detroit-red-wings1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Los Angeles Kings",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
-      },
-      "team2": {
-        "name": "Detroit Red Wings",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
-      },
-      "viewers": 0
+      "viewers": 42
     },
     {
       "id": "winnipeg-jets-vs-st-louis-blues",
@@ -428,7 +83,7 @@
         "name": "St. Louis Blues",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
       },
-      "viewers": 0
+      "viewers": 63
     },
     {
       "id": "seattle-kraken-vs-nashville-predators",
@@ -449,7 +104,7 @@
         "name": "Nashville Predators",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
       },
-      "viewers": 0
+      "viewers": 74
     },
     {
       "id": "toronto-maple-leafs-vs-minnesota-wild",
@@ -470,7 +125,7 @@
         "name": "Minnesota Wild",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
       },
-      "viewers": 0
+      "viewers": 1180
     },
     {
       "id": "new-york-islanders-vs-utah-mammoth",
@@ -491,7 +146,7 @@
         "name": "Utah Mammoth",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
       },
-      "viewers": 0
+      "viewers": 114
     },
     {
       "id": "washington-capitals-vs-dallas-stars",
@@ -512,7 +167,7 @@
         "name": "Dallas Stars",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
       },
-      "viewers": 0
+      "viewers": 42
     },
     {
       "id": "dac18f6b-2340-4b28-b4fe-5f4682753764",
@@ -525,28 +180,7 @@
       "thumbnail_url": "https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone",
       "iframe": "https://strmfree.st/embed/football/redzone1080p",
       "additional_sources": [],
-      "viewers": 5
-    },
-    {
-      "id": "kennesaw-state-owls-vs-tulsa-golden-hurricane",
-      "name": "Kennesaw State Owls vs Tulsa Golden Hurricane",
-      "category": "football",
-      "league": "NCAAF",
-      "stream_key": "kennesaw-state-owls-vs-tulsa-golden-hurricane",
-      "match_timestamp": 1797373800,
-      "is_external": false,
-      "thumbnail_url": "https://streamfree.top/thumbnails/football_kennesaw-state-owls-vs-tulsa-golden-hurricane_Kennesaw_State_Owls_vs_Tulsa_G",
-      "iframe": "https://strmfree.st/embed/football/kennesaw-state-owls-vs-tulsa-golden-hurricane1080p",
-      "additional_sources": [],
-      "team1": {
-        "name": "Kennesaw State Owls",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png"
-      },
-      "team2": {
-        "name": "Tulsa Golden Hurricane",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png"
-      },
-      "viewers": 0
+      "viewers": 4
     },
     {
       "id": "buffalo-bulls-vs-north-texas-mean-green",
@@ -567,7 +201,7 @@
         "name": "North Texas Mean Green",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png"
       },
-      "viewers": 0
+      "viewers": 282
     },
     {
       "id": "2e10eb11-1329-49b1-b671-c9f1c9a6785a",
@@ -580,7 +214,7 @@
       "thumbnail_url": "https://streamfree.top/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1",
       "iframe": "https://strmfree.st/embed/racing/skyf11080p",
       "additional_sources": [],
-      "viewers": 8
+      "viewers": 6
     },
     {
       "id": "4a2030e3-f635-4c34-883b-9039d0d7a9d1",
@@ -593,7 +227,7 @@
       "thumbnail_url": "https://streamfree.top/thumbnails/tennis_4a2030e3-f635-4c34-883b-9039d0d7a9d1_Sky_Sports_Tennis",
       "iframe": "https://strmfree.st/embed/tennis/skysportstennis1080p",
       "additional_sources": [],
-      "viewers": 4
+      "viewers": 3
     },
     {
       "id": "ac38ed2a-92dd-4b08-be0b-3cfaefb09b98",
@@ -606,7 +240,7 @@
       "thumbnail_url": "https://streamfree.top/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow",
       "iframe": "https://strmfree.st/embed/cricket/willow1080p",
       "additional_sources": [],
-      "viewers": 4
+      "viewers": 6
     },
     {
       "id": "227a620a-2548-499c-859d-d552d8c1efcf",
@@ -622,5 +256,5 @@
       "viewers": 5
     }
   ],
-  "timestamp": 1797360300.0
+  "timestamp": 1797392700.0
 }
