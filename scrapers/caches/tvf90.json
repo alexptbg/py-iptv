@@ -1,289 +1,149 @@
 {
-  "[EFL Cup] Liverpool vs AFC Bournemouth | ESPN (TVF90)": {
-    "source": "https://1.ftlly.com:443/espn/mono.m3u8?token=3999195f733c35e288aa7727ac15486019ceecc0-5b-1797445803-1797427803",
-    "logo": "https://files.catbox.moe/85fh3s.png",
-    "refer": "https://tvf90.com/canal.php?stream=espn",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[EFL Cup] Liverpool vs AFC Bournemouth | ESPN AR┃OP2 (TVF90)": {
-    "source": "https://14.ftlly.com:443/espn/mono.m3u8?token=cea2f9dad98450d7c51c90c7d648619108e93969-ad-1797445803-1797427803",
-    "logo": "https://files.catbox.moe/85fh3s.png",
-    "refer": "https://tvf90.com/2.php?stream=espn",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[EFL Cup] Liverpool vs AFC Bournemouth | ESPN AR┃OP3 (TVF90)": {
-    "source": "https://5.ftlly.com:443/espn/mono.m3u8?token=37f76bbf47ae0b3b71ed57897b48f5f6990b0f0d-93-1797445803-1797427803",
-    "logo": "https://files.catbox.moe/85fh3s.png",
-    "refer": "https://tvf90.com/3.php?stream=espn",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa de Portugal] Sporting CP vs Atlético CP | Fox Sports (TVF90)": {
-    "source": "https://3.ftlly.com:443/foxsports/mono.m3u8?token=fc44d50f20887d50798c8016f54d0c490ae17784-9b-1797445803-1797427803",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7b/Portugal_Cup_logo.svg/revision/latest/scale-to-width-down/500",
-    "refer": "https://tvf90.com/1.php?stream=foxsports",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa de Portugal] Sporting CP vs Atlético CP | Fox Sports | OP2 (TVF90)": {
-    "source": "https://12.ftlly.com:443/foxsports/mono.m3u8?token=7668557fd382addc5881dc7947ae5508a63e37fd-55-1797445803-1797427803",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7b/Portugal_Cup_logo.svg/revision/latest/scale-to-width-down/500",
-    "refer": "https://tvf90.com/2.php?stream=foxsports",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa del Rey] Arosa vs Atlético Madrid | ESPN 2 (TVF90)": {
-    "source": "https://8.ftlly.com:443/espn2/mono.m3u8?token=08bd6a54d9e9dd97c4e7ff18025493803ce76b68-ca-1797445803-1797427803",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/80.png",
-    "refer": "https://tvf90.com/1.php?stream=espn2",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa del Rey] Arosa vs Atlético Madrid | ESPN 2 | OP2 (TVF90)": {
-    "source": "https://8.ftlly.com:443/espn2/mono.m3u8?token=a88742125b51aa7d8f7dc7b6ab28d8758ef7d771-f0-1797445803-1797427803",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/80.png",
-    "refer": "https://tvf90.com/2.php?stream=espn2",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa del Rey] Arosa vs Atlético Madrid | ESPN 2 | OP3 (TVF90)": {
-    "source": "https://6.ftlly.com:443/espn2/mono.m3u8?token=5f72b75c80c14ebf0e33043bc480d0f9e33c2c58-3b-1797445803-1797427803",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/80.png",
-    "refer": "https://tvf90.com/3.php?stream=espn2",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa del Rey] Arosa vs Atlético Madrid | ESPN 2 | HD (TVF90)": {
-    "source": "https://7.ftlly.com:443/espn2/mono.m3u8?token=d91986acbc135c9657e211ba97ab0a4127478d0c-3e-1797445804-1797427804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/80.png",
-    "refer": "https://tvf90.com/hd.php?stream=espn2",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[UEFA Women's Champions League] Roma vs Real Madrid | ESPN 4 (TVF90)": {
-    "source": "https://8.ftlly.com:443/espn4/mono.m3u8?token=3f476cd63bd9b2a0b62fe20b7189f219f6150bb0-fd-1797445804-1797427804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2408.png",
-    "refer": "https://tvf90.com/1.php?stream=espn4",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[UEFA Women's Champions League] Roma vs Real Madrid | ESPN 4 | OP2 (TVF90)": {
-    "source": "https://6.ftlly.com:443/espn4/mono.m3u8?token=123c64f8a667f866ee217d5d668d141d51c4af86-be-1797445804-1797427804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2408.png",
-    "refer": "https://tvf90.com/2.php?stream=espn4",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[UEFA Women's Champions League] Roma vs Real Madrid | ESPN 4 | OP3 (TVF90)": {
-    "source": "https://12.ftlly.com:443/espn4/mono.m3u8?token=2c7d8044aeb53346db2301ab325b353b5f7ac868-8-1797445804-1797427804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2408.png",
-    "refer": "https://tvf90.com/3.php?stream=espn4",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[UEFA Women's Champions League] Roma vs Real Madrid | ESPN 4 | HD (TVF90)": {
-    "source": "https://9.ftlly.com:443/espn4/mono.m3u8?token=01fe4cefc4bc67bdd3a599ecb1e9743388cf2758-11-1797445804-1797427804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2408.png",
-    "refer": "https://tvf90.com/1.php?stream=espn4",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa KNVB] HSV Hoek vs AZ | ESPN 3 NL (TVF90)": {
-    "source": "https://8.ftlly.com:443/espn3_nl/mono.m3u8?token=a9886cbd2105639a4f6b01cb495c4482df6f7c0c-db-1797445804-1797427804",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/f/f1/KNVB_Cup_logo.png",
-    "refer": "https://tvf90.com/1.php?stream=espn3_nl",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[Live Event] SportsCenter Argentina Medianoche | Disney+ (TVF90)": {
+    "source": "https://10.ftlly.com:443/disney67/mono.m3u8?token=d39a201a2d80246c3049219c360415f3be46b764-7f-1797496203-1797478203",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/plus1.php?stream=disney67",
+    "timestamp": 1797479100.0,
+    "tvg-id": "Live.Event.us"
   },
   "[Primera División] Alajuelense vs Cartaginés | FUTV (TVF90)": {
-    "source": "https://8.ftlly.com:443/futv/mono.m3u8?token=acf452a80f96d748c57e0c9ef6be0ea6bbb03fb9-6-1797445804-1797427804",
+    "source": "https://1.ftlly.com:443/futv/mono.m3u8?token=f2a670ab1b3eaccd0fe6a9ebc476d44fbdbe1a19-71-1797496203-1797478203",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
     "refer": "https://tvf90.com/1.php?stream=futv",
-    "timestamp": 1797428700.0,
+    "timestamp": 1797479100.0,
     "tvg-id": "Soccer.Dummy.us"
   },
-  "[Pro League] Al-Fayha vs Al Nassr | Sportv 2 BR (TVF90)": {
-    "source": "https://8.ftlly.com:443/sportv2/mono.m3u8?token=efc02bb06fc86f0f228f73b9d7aa8c4ae062a06b-86-1797445804-1797427804",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/1.php?stream=sportv2",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NBA] Memphis Grizzlies vs Miami Heat | NBA (TVF90)": {
+    "source": "https://2.ftlly.com:443/nba08/mono.m3u8?token=c8fbb57e8401d3a422c050f1daf5ea0b3a208861-f3-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/canal.php?stream=nba08",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Pro League] Al-Fayha vs Al Nassr | FOX Deportes (TVF90)": {
-    "source": "https://10.ftlly.com:443/foxdeportes/mono.m3u8?token=11b94ad058e490fd371a8ad53984229cbee418b0-7d-1797445804-1797427804",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/1.php?stream=foxdeportes",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NBA] Oklahoma City Thunder vs Sacramento Kings | NBA (TVF90)": {
+    "source": "https://7.ftlly.com:443/nba10/mono.m3u8?token=113043d3cd0b8ca56c0209f11931844d707dd81a-9c-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba10",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Pro League] Al-Fayha vs Al Nassr | FOX Deportes | OP2 (TVF90)": {
-    "source": "https://8.ftlly.com:443/foxdeportes/mono.m3u8?token=9914ca9f30da1a5bf227390a65bdfe06281bb80d-a-1797445804-1797427804",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/2.php?stream=foxdeportes",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NBA] Houston Rockets vs Milwaukee Bucks | NBA (TVF90)": {
+    "source": "https://10.ftlly.com:443/nba12/mono.m3u8?token=d62e55b5f56f6132907d7b58a6d6bcbe48f9b466-65-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba12",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Pro League] Al-Fayha vs Al Nassr | FOX Deportes | OP3 (TVF90)": {
-    "source": "https://1.ftlly.com:443/foxdeportes/mono.m3u8?token=9d44abcd66d6ed6c564f33c45bd2f93b64c4ff42-aa-1797445804-1797427804",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/3.php?stream=foxdeportes",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NHL] Vegas Golden Knights vs San Jose Sharks | Disney+ (TVF90)": {
+    "source": "https://5.ftlly.com:443/disney26/mono.m3u8?token=ee6bbcdd6722e4d0aba45d8621ca27988b70e057-11-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
+    "refer": "https://tvf90.com/plus1.php?stream=disney26",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NHL.Hockey.Dummy.us"
   },
-  "[Pro League] Al-Fayha vs Al Nassr | FOX Deportes | HD (TVF90)": {
-    "source": "https://14.ftlly.com:443/foxdeportes/mono.m3u8?token=0d46c3ed921cc8b506f20d8c7a2ccf7ccbbf79b6-fe-1797445804-1797427804",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/hd.php?stream=foxdeportes",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NBA] Chicago Bulls vs Utah Jazz | NBA (TVF90)": {
+    "source": "https://12.ftlly.com:443/nba11/mono.m3u8?token=2f9c090b4b0f71ee57bba04b686ddbf9bc35e8cd-af-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba11",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Pro League] Al-Fayha vs Al Nassr | Fox Sports 2 USA (TVF90)": {
-    "source": "https://1.ftlly.com:443/foxsports2_usa/mono.m3u8?token=e99b3e6be29076fa77a99a6482f8279e4ef40778-84-1797445805-1797427805",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/1.php?stream=foxsports2_usa",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NBA] New Orleans Pelicans vs New York Knicks | NBA (TVF90)": {
+    "source": "https://5.ftlly.com:443/nba09/mono.m3u8?token=5d0dfbc7c72b117f2579c1740fec25495cd44b8e-4c-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba09",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Pro League] Al-Fayha vs Al Nassr | Fox Sports 2 USA | OP2 (TVF90)": {
-    "source": "https://7.ftlly.com:443/foxsports2_usa/mono.m3u8?token=d5a6994b4a3824a5cdbdb7b4084090af8d99d90c-69-1797445805-1797427805",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/2.php?stream=foxsports2_usa",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NHL] Anaheim Ducks vs Vancouver Canucks | Disney+ (TVF90)": {
+    "source": "https://8.ftlly.com:443/disney24/mono.m3u8?token=14dc2c1b5f56a667d5fb8917de8bbf14e48a0a26-6d-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
+    "refer": "https://tvf90.com/plus1.php?stream=disney24",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NHL.Hockey.Dummy.us"
   },
-  "[Copa Intercontinental de la FIFA] PSG vs Mamelodi Sundowns | Sportv BR (TVF90)": {
-    "source": "https://3.ftlly.com:443/sportv/mono.m3u8?token=a0ac8087d8107d5470c17e45661d815acf0f9485-b6-1797445805-1797427805",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/1.php?stream=sportv",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NHL] Colorado Avalanche vs New York Islanders | Disney+ (TVF90)": {
+    "source": "https://10.ftlly.com:443/disney23/mono.m3u8?token=4ac889c700585114b485d03cd7dbb8a4e12d4a01-df-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
+    "refer": "https://tvf90.com/plus1.php?stream=disney23",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NHL.Hockey.Dummy.us"
   },
-  "[Copa Intercontinental de la FIFA] PSG vs Mamelodi Sundowns | Sportv BR HD (TVF90)": {
-    "source": "https://12.ftlly.com:443/sportv/mono.m3u8?token=b33cd883a038a43321765ba8f822b7ee8620bf42-da-1797445805-1797427805",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/hd.php?stream=sportv",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | ESPN 2 (TVF90)": {
+    "source": "https://2.ftlly.com:443/espn2/mono.m3u8?token=f9de1bf17897e85dfa513a89164f28822400db3b-8d-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=espn2",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Copa Intercontinental de la FIFA] Vs Paris Saint Germain vs Tbd Paris Saint | BeIN Sports Ñ (TVF90)": {
-    "source": "https://12.ftlly.com:443/beinsportes/mono.m3u8?token=74a4aec9403675c50c926826c34168293e7f8e45-84-1797445805-1797427805",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/1.php?stream=beinsportes",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Live.Event.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | Disney+ (TVF90)": {
+    "source": "https://1.ftlly.com:443/disney25/mono.m3u8?token=1f9c851424cc63c643070b119a8295cbdce45d4b-15-1797496204-1797478204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/plus1.php?stream=disney25",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[EFL Cup] Crystal Palace vs Sunderland | ESPN 5 (TVF90)": {
-    "source": "https://8.ftlly.com:443/espn5/mono.m3u8?token=5bd63095651e68e484e2116cd53cbba6263aec28-73-1797445805-1797427805",
-    "logo": "https://files.catbox.moe/85fh3s.png",
-    "refer": "https://tvf90.com/1.php?stream=espn5",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | ESPN 2 | OP2 (TVF90)": {
+    "source": "https://12.ftlly.com:443/espn2/mono.m3u8?token=c922081af486d26dbc66d5816ed6d7db2f6aa448-53-1797496205-1797478205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/2.php?stream=espn2",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[EFL Cup] Crystal Palace vs Sunderland | ESPN 5 | OP2 (TVF90)": {
-    "source": "https://11.ftlly.com:443/espn5/mono.m3u8?token=7d50eaebb3d290623507a461f345c6472ea78ff7-ed-1797445805-1797427805",
-    "logo": "https://files.catbox.moe/85fh3s.png",
-    "refer": "https://tvf90.com/2.php?stream=espn5",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | ESPN 2 | OP3 (TVF90)": {
+    "source": "https://5.ftlly.com:443/espn2/mono.m3u8?token=50d2f0dac238d07194e1666e00f64eef62ce9502-ed-1797496205-1797478205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/3.php?stream=espn2",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[EFL Cup] Crystal Palace vs Sunderland | ESPN 5 | OP3 (TVF90)": {
-    "source": "https://13.ftlly.com:443/espn5/mono.m3u8?token=cb0e67a881e080d9843e24858acacb9a198acf3b-a1-1797445805-1797427805",
-    "logo": "https://files.catbox.moe/85fh3s.png",
-    "refer": "https://tvf90.com/3.php?stream=espn5",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | ESPN 2 | HD (TVF90)": {
+    "source": "https://5.ftlly.com:443/espn2/mono.m3u8?token=8a29157dc56b76126b9d5c5f6d28037a35bc1147-7b-1797496205-1797478205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn2",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[EFL Cup] Crystal Palace vs Sunderland | ESPN 5 | HD (TVF90)": {
-    "source": "https://12.ftlly.com:443/espn5/mono.m3u8?token=4beeb9dc65e3af6ef4a69d4dbe4f056438677f04-d-1797445805-1797427805",
-    "logo": "https://files.catbox.moe/85fh3s.png",
-    "refer": "https://tvf90.com/hd.php?stream=espn5",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | NBA (TVF90)": {
+    "source": "https://1.ftlly.com:443/nba13/mono.m3u8?token=18836c0f7df794b81f1054b090c79c7d32b914e7-9e-1797496205-1797478205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba13",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Copa de Portugal] Marítimo vs Lusitania FC Lourosa | Fox Sports 2 (TVF90)": {
-    "source": "https://2.ftlly.com:443/foxsports2/mono.m3u8?token=0a88a882e1229121676841b06f86e0acfc2fb88a-5e-1797445805-1797427805",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7b/Portugal_Cup_logo.svg/revision/latest/scale-to-width-down/500",
-    "refer": "https://tvf90.com/3.php?stream=foxsports2",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | ESPN USA (TVF90)": {
+    "source": "https://8.ftlly.com:443/espn_usa/mono.m3u8?token=47f0311313d440debb703ba695559b5ce304d74f-d6-1797496205-1797478205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=espn_usa",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Copa de Portugal] Marítimo vs Lusitania FC Lourosa | Fox Sports 2 | OP2 (TVF90)": {
-    "source": "https://2.ftlly.com:443/foxsports2/mono.m3u8?token=62b7ead5c548aad5eff06ce3402ca87e7cc957dc-30-1797445805-1797427805",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7b/Portugal_Cup_logo.svg/revision/latest/scale-to-width-down/500",
-    "refer": "https://tvf90.com/2.php?stream=foxsports2",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | ESPN MX (TVF90)": {
+    "source": "https://11.ftlly.com:443/espnmx/mono.m3u8?token=5a7a769203f4513e40aad197fd2f552844b19d14-be-1797496205-1797478205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=espnmx",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Copa de Italia] Napoli vs Fiorentina | Dsports Argentina (TVF90)": {
-    "source": null,
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Coppa_Italia_-_Logo_2019.svg/1920px-Coppa_Italia_-_Logo_2019.svg.png",
-    "refer": "https://tv-90.com/drm/dsports.php",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | ESPN MX | OP2 (TVF90)": {
+    "source": "https://14.ftlly.com:443/espnmx/mono.m3u8?token=ec54cc90528e05874d3dce8e43d9d10b31790abf-75-1797496205-1797478205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/2.php?stream=espnmx",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Copa de Italia] Napoli vs Fiorentina | Dsports | 1 hd. (TVF90)": {
-    "source": null,
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Coppa_Italia_-_Logo_2019.svg/1920px-Coppa_Italia_-_Logo_2019.svg.png",
-    "refer": "https://tv-90.com/drm/dsports.php",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | ESPN MX | OP3 (TVF90)": {
+    "source": "https://4.ftlly.com:443/espnmx/mono.m3u8?token=095a50adb7a0dc9adb2e7fd3bb07ce144505b858-4d-1797496205-1797478205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/3.php?stream=espnmx",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Copa de Italia] Napoli vs Fiorentina | DSports | HD (TVF90)": {
-    "source": null,
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Coppa_Italia_-_Logo_2019.svg/1920px-Coppa_Italia_-_Logo_2019.svg.png",
-    "refer": "https://tv-90.com/drm/dsports.php",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa de Italia] Napoli vs Fiorentina | DSports (TVF90)": {
-    "source": "https://14.ftlly.com:443/dsports/mono.m3u8?token=7d19c0425ea3af89b52312d43ef69bb2a98b34e8-91-1797445806-1797427806",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Coppa_Italia_-_Logo_2019.svg/1920px-Coppa_Italia_-_Logo_2019.svg.png",
-    "refer": "https://tvf90.com/plus1.php?stream=dsports",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Primera A] Atlético Bucaramanga vs Santa Fe | Win Sports + (TVF90)": {
-    "source": "https://8.ftlly.com:443/winsportsplus/mono.m3u8?token=c8100020e13397a051b5cba854de393beaefe419-16-1797445806-1797427806",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1543.png",
-    "refer": "https://tvf90.com/1.php?stream=winsportsplus",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Primera A] Atlético Bucaramanga vs Santa Fe | Win Sports + | OP2 (TVF90)": {
-    "source": "https://5.ftlly.com:443/winsportsplus/mono.m3u8?token=a5f0f4925309edfbfbb10757899224f7fe427e1a-3f-1797445806-1797427806",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1543.png",
-    "refer": "https://tvf90.com/2.php?stream=winsportsplus",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Primera A] Atlético Bucaramanga vs Santa Fe | Win Sports + | OP3 (TVF90)": {
-    "source": "https://1.ftlly.com:443/winsportsplus/mono.m3u8?token=20d1305a2a257b7c5df172e1aa939628f040a954-2-1797445806-1797427806",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1543.png",
-    "refer": "https://tvf90.com/3.php?stream=winsportsplus",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Primera A] Atlético Bucaramanga vs Santa Fe | Win Sports + | HD (TVF90)": {
-    "source": "https://6.ftlly.com:443/winsportsplus/mono.m3u8?token=bdc05e62c25d64fb2a56cdd46a3438090f3f7eaf-9c-1797445806-1797427806",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1543.png",
-    "refer": "https://tvf90.com/hd.php?stream=winsportsplus",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa KNVB] GVVV vs Feyenoord | Dsports 2 (TVF90)": {
-    "source": "https://6.ftlly.com:443/dsports2/mono.m3u8?token=7c6db4751aec9ae960456bc48c99f8d1698de760-f1-1797445806-1797427806",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/f/f1/KNVB_Cup_logo.png",
-    "refer": "https://tvf90.com/3.php?stream=dsports2",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Copa KNVB] PSV vs Vitesse | Dsports 2 (TVF90)": {
-    "source": "https://1.ftlly.com:443/dsports2/mono.m3u8?token=608faa029e53c11d1df60b158009158a017dd9c9-9f-1797445806-1797427806",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/f/f1/KNVB_Cup_logo.png",
-    "refer": "https://tvf90.com/3.php?stream=dsports2",
-    "timestamp": 1797428700.0,
-    "tvg-id": "Soccer.Dummy.us"
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | ESPN MX | HD (TVF90)": {
+    "source": "https://1.ftlly.com:443/espnmx/mono.m3u8?token=74243ee61f19dcbafd27fe6d5e1acb566f8524b8-c9-1797496205-1797478205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/canal.php?stream=espnmx",
+    "timestamp": 1797479100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   }
 }
