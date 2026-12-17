@@ -1,171 +1,75 @@
 [
   {
-    "id": "401910117",
-    "slug": "washington-wizards-vs-boston-celtics-401910117",
-    "legacy_slug": "washington-wizards-vs-boston-celtics",
+    "id": "401873124",
+    "slug": "san-francisco-49ers-vs-los-angeles-chargers-401873124",
+    "legacy_slug": "san-francisco-49ers-vs-los-angeles-chargers",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401910117",
+    "external_id": "401873124",
     "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
+    "sport": "nfl",
+    "sport_label": "NFL",
+    "league": "NFL",
+    "status": "upcoming",
     "raw_status": "scheduled",
-    "start_at": "2026-12-17T00:00:00+00:00",
-    "end_at": "2026-12-17T04:00:00+00:00",
-    "broadcast": "ESPN / MNMT",
+    "start_at": "2026-12-18T01:15:00+00:00",
+    "end_at": "2026-12-18T05:15:00+00:00",
+    "broadcast": "Prime Video",
     "home": {
-      "name": "Boston Celtics",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      "name": "Los Angeles Chargers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
     },
     "away": {
-      "name": "Washington Wizards",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+      "name": "San Francisco 49ers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
     },
     "venue": {
-      "name": "TD Garden",
-      "city": "Boston",
-      "state": "MA",
-      "country": "",
-      "summary": "Boston, MA"
+      "name": "SoFi Stadium",
+      "city": "Inglewood",
+      "state": "CA",
+      "country": "USA",
+      "summary": "Inglewood, CA, USA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401910117.php",
+        "player_url": "https://embedme.st/play/game-401873124.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910117.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910117.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401873124.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401873124.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401910117.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910117.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401873124.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401873124.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "401910118",
-    "slug": "la-clippers-vs-charlotte-hornets-401910118",
-    "legacy_slug": "la-clippers-vs-charlotte-hornets",
+    "id": "401910130",
+    "slug": "portland-trail-blazers-vs-indiana-pacers-401910130",
+    "legacy_slug": "portland-trail-blazers-vs-indiana-pacers",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401910118",
+    "external_id": "401910130",
     "remote_node": "usa",
     "sport": "nba",
     "sport_label": "NBA",
     "league": "NBA",
-    "status": "live",
+    "status": "upcoming",
     "raw_status": "scheduled",
-    "start_at": "2026-12-17T00:00:00+00:00",
-    "end_at": "2026-12-17T04:00:00+00:00",
-    "broadcast": "ClipperVision",
-    "home": {
-      "name": "Charlotte Hornets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
-    },
-    "away": {
-      "name": "LA Clippers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
-    },
-    "venue": {
-      "name": "Spectrum Center",
-      "city": "Charlotte",
-      "state": "NC",
-      "country": "",
-      "summary": "Charlotte, NC"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910118.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910118.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910118.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910118.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910118.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910119",
-    "slug": "phoenix-suns-vs-detroit-pistons-401910119",
-    "legacy_slug": "phoenix-suns-vs-detroit-pistons",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910119",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T00:00:00+00:00",
-    "end_at": "2026-12-17T04:00:00+00:00",
-    "broadcast": "Suns Live / Arizona's Family 3TV",
-    "home": {
-      "name": "Detroit Pistons",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-    },
-    "away": {
-      "name": "Phoenix Suns",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
-    },
-    "venue": {
-      "name": "Little Caesars Arena",
-      "city": "Detroit",
-      "state": "MI",
-      "country": "",
-      "summary": "Detroit, MI"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910119.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910119.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910119.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910119.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910119.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910120",
-    "slug": "golden-state-warriors-vs-indiana-pacers-401910120",
-    "legacy_slug": "golden-state-warriors-vs-indiana-pacers",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910120",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T00:00:00+00:00",
-    "end_at": "2026-12-17T04:00:00+00:00",
-    "broadcast": "DAZN IND",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "BlazerVision",
     "home": {
       "name": "Indiana Pacers",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
     },
     "away": {
-      "name": "Golden State Warriors",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+      "name": "Portland Trail Blazers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
     },
     "venue": {
       "name": "Gainbridge Fieldhouse",
@@ -176,781 +80,1679 @@
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401910120.php",
+        "player_url": "https://embedme.st/play/game-401910130.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910120.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910120.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401910130.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910130.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401910120.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910120.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401910130.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910130.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "401910121",
-    "slug": "cleveland-cavaliers-vs-orlando-magic-401910121",
-    "legacy_slug": "cleveland-cavaliers-vs-orlando-magic",
+    "id": "401910131",
+    "slug": "dallas-mavericks-vs-philadelphia-76ers-401910131",
+    "legacy_slug": "dallas-mavericks-vs-philadelphia-76ers",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401910121",
+    "external_id": "401910131",
     "remote_node": "usa",
     "sport": "nba",
     "sport_label": "NBA",
     "league": "NBA",
-    "status": "live",
+    "status": "upcoming",
     "raw_status": "scheduled",
-    "start_at": "2026-12-17T00:00:00+00:00",
-    "end_at": "2026-12-17T04:00:00+00:00",
-    "broadcast": "DAZN CLE",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "NBA TV / KFAA-TV / MavsTV",
     "home": {
-      "name": "Orlando Magic",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
-    },
-    "away": {
-      "name": "Cleveland Cavaliers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
-    },
-    "venue": {
-      "name": "Kia Center",
-      "city": "Orlando",
-      "state": "FL",
-      "country": "",
-      "summary": "Orlando, FL"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910121.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910121.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910121.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910121.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910121.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910122",
-    "slug": "dallas-mavericks-vs-brooklyn-nets-401910122",
-    "legacy_slug": "dallas-mavericks-vs-brooklyn-nets",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910122",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T00:30:00+00:00",
-    "end_at": "2026-12-17T04:30:00+00:00",
-    "broadcast": "DAZN (YES) / KFAA-TV / MavsTV",
-    "home": {
-      "name": "Brooklyn Nets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+      "name": "Philadelphia 76ers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
     },
     "away": {
       "name": "Dallas Mavericks",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
     },
     "venue": {
-      "name": "Barclays Center",
-      "city": "Brooklyn",
-      "state": "NY",
-      "country": "",
-      "summary": "Brooklyn, NY"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910122.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910122.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910122.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910122.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910122.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910123",
-    "slug": "san-antonio-spurs-vs-toronto-raptors-401910123",
-    "legacy_slug": "san-antonio-spurs-vs-toronto-raptors",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910123",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T00:30:00+00:00",
-    "end_at": "2026-12-17T04:30:00+00:00",
-    "broadcast": "DAZN SAS",
-    "home": {
-      "name": "Toronto Raptors",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
-    },
-    "away": {
-      "name": "San Antonio Spurs",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-    },
-    "venue": {
-      "name": "Scotiabank Arena",
-      "city": "Toronto",
-      "state": "ON",
-      "country": "",
-      "summary": "Toronto, ON"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910123.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910123.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910123.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910123.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910123.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910124",
-    "slug": "utah-jazz-vs-chicago-bulls-401910124",
-    "legacy_slug": "utah-jazz-vs-chicago-bulls",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910124",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T01:00:00+00:00",
-    "end_at": "2026-12-17T05:00:00+00:00",
-    "broadcast": "KJZZ-TV / Jazz+",
-    "home": {
-      "name": "Chicago Bulls",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
-    },
-    "away": {
-      "name": "Utah Jazz",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
-    },
-    "venue": {
-      "name": "United Center",
-      "city": "Chicago",
-      "state": "IL",
-      "country": "",
-      "summary": "Chicago, IL"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910124.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910124.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910124.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910124.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910124.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910125",
-    "slug": "miami-heat-vs-memphis-grizzlies-401910125",
-    "legacy_slug": "miami-heat-vs-memphis-grizzlies",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910125",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T01:00:00+00:00",
-    "end_at": "2026-12-17T05:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Memphis Grizzlies",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-    },
-    "away": {
-      "name": "Miami Heat",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
-    },
-    "venue": {
-      "name": "FedExForum",
-      "city": "Memphis",
-      "state": "TN",
-      "country": "",
-      "summary": "Memphis, TN"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910125.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910125.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910125.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910125.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910125.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910126",
-    "slug": "new-york-knicks-vs-new-orleans-pelicans-401910126",
-    "legacy_slug": "new-york-knicks-vs-new-orleans-pelicans",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910126",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T01:00:00+00:00",
-    "end_at": "2026-12-17T05:00:00+00:00",
-    "broadcast": "GCSEN / Pelicans.com",
-    "home": {
-      "name": "New Orleans Pelicans",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
-    },
-    "away": {
-      "name": "New York Knicks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
-    },
-    "venue": {
-      "name": "Smoothie King Center",
-      "city": "New Orleans",
-      "state": "LA",
-      "country": "",
-      "summary": "New Orleans, LA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910126.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910126.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910126.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910126.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910126.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910127",
-    "slug": "sacramento-kings-vs-oklahoma-city-thunder-401910127",
-    "legacy_slug": "sacramento-kings-vs-oklahoma-city-thunder",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910127",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T01:00:00+00:00",
-    "end_at": "2026-12-17T05:00:00+00:00",
-    "broadcast": "KSBI / Thunder App",
-    "home": {
-      "name": "Oklahoma City Thunder",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
-    },
-    "away": {
-      "name": "Sacramento Kings",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
-    },
-    "venue": {
-      "name": "Paycom Center",
-      "city": "Oklahoma City",
-      "state": "OK",
-      "country": "",
-      "summary": "Oklahoma City, OK"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910127.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910127.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910127.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910127.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910127.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910128",
-    "slug": "milwaukee-bucks-vs-houston-rockets-401910128",
-    "legacy_slug": "milwaukee-bucks-vs-houston-rockets",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910128",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T01:30:00+00:00",
-    "end_at": "2026-12-17T05:30:00+00:00",
-    "broadcast": "MyMi / Bucks App",
-    "home": {
-      "name": "Houston Rockets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
-    },
-    "away": {
-      "name": "Milwaukee Bucks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
-    },
-    "venue": {
-      "name": "Toyota Center (Houston)",
-      "city": "Houston",
-      "state": "TX",
-      "country": "",
-      "summary": "Houston, TX"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910128.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910128.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910128.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910128.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910128.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910129",
-    "slug": "los-angeles-lakers-vs-minnesota-timberwolves-401910129",
-    "legacy_slug": "los-angeles-lakers-vs-minnesota-timberwolves",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910129",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T02:30:00+00:00",
-    "end_at": "2026-12-17T06:30:00+00:00",
-    "broadcast": "ESPN / Spectrum Sports Net / Spectrum Sports Net + / DAZN MIN",
-    "home": {
-      "name": "Minnesota Timberwolves",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
-    },
-    "away": {
-      "name": "Los Angeles Lakers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
-    },
-    "venue": {
-      "name": "Target Center",
-      "city": "Minneapolis",
-      "state": "MN",
-      "country": "",
-      "summary": "Minneapolis, MN"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910129.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910129.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910129.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910129.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910129.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401892942",
-    "slug": "new-york-rangers-vs-philadelphia-flyers-401892942",
-    "legacy_slug": "new-york-rangers-vs-philadelphia-flyers",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401892942",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T00:30:00+00:00",
-    "end_at": "2026-12-17T04:30:00+00:00",
-    "broadcast": "TNT / truTV / TNT/truTV",
-    "home": {
-      "name": "Philadelphia Flyers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
-    },
-    "away": {
-      "name": "New York Rangers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
-    },
-    "venue": {
       "name": "Xfinity Mobile Arena",
       "city": "Philadelphia",
       "state": "PA",
-      "country": "USA",
-      "summary": "Philadelphia, PA, USA"
+      "country": "",
+      "summary": "Philadelphia, PA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401892942.php",
+        "player_url": "https://embedme.st/play/game-401910131.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892942.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892942.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401910131.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910131.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401892942.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892942.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401910131.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910131.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "401892943",
-    "slug": "new-york-islanders-vs-colorado-avalanche-401892943",
-    "legacy_slug": "new-york-islanders-vs-colorado-avalanche",
+    "id": "401910132",
+    "slug": "atlanta-hawks-vs-denver-nuggets-401910132",
+    "legacy_slug": "atlanta-hawks-vs-denver-nuggets",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401892943",
+    "external_id": "401910132",
     "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "upcoming",
     "raw_status": "scheduled",
-    "start_at": "2026-12-17T02:00:00+00:00",
-    "end_at": "2026-12-17T06:00:00+00:00",
-    "broadcast": "ESPN+ / MSGSN / Altitude Sports / KTVD-TV (My20) / KUSA-TV (9NEWS)",
+    "start_at": "2026-12-18T02:00:00+00:00",
+    "end_at": "2026-12-18T06:00:00+00:00",
+    "broadcast": "",
     "home": {
-      "name": "Colorado Avalanche",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+      "name": "Denver Nuggets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
     },
     "away": {
-      "name": "New York Islanders",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+      "name": "Atlanta Hawks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
     },
     "venue": {
       "name": "Ball Arena",
       "city": "Denver",
       "state": "CO",
-      "country": "USA",
-      "summary": "Denver, CO, USA"
+      "country": "",
+      "summary": "Denver, CO"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401892943.php",
+        "player_url": "https://embedme.st/play/game-401910132.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892943.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892943.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401910132.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910132.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401892943.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892943.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401910132.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910132.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "401892944",
-    "slug": "vancouver-canucks-vs-anaheim-ducks-401892944",
-    "legacy_slug": "vancouver-canucks-vs-anaheim-ducks",
+    "id": "401892946",
+    "slug": "st-louis-blues-vs-boston-bruins-401892946",
+    "legacy_slug": "st-louis-blues-vs-boston-bruins",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401892944",
+    "external_id": "401892946",
     "remote_node": "usa",
     "sport": "nhl",
     "sport_label": "NHL",
     "league": "NHL",
-    "status": "live",
+    "status": "upcoming",
     "raw_status": "scheduled",
-    "start_at": "2026-12-17T02:00:00+00:00",
-    "end_at": "2026-12-17T06:00:00+00:00",
-    "broadcast": "ESPN+ / KCOP / Prime Video (Local) / Fox 11 Plus",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / Blues App / BN+ / ABC32 / NESN",
     "home": {
-      "name": "Anaheim Ducks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+      "name": "Boston Bruins",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
     },
     "away": {
-      "name": "Vancouver Canucks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+      "name": "St. Louis Blues",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
     },
     "venue": {
-      "name": "Honda Center",
-      "city": "Anaheim",
-      "state": "CA",
+      "name": "TD Garden",
+      "city": "Boston",
+      "state": "MA",
       "country": "USA",
-      "summary": "Anaheim, CA, USA"
+      "summary": "Boston, MA, USA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401892944.php",
+        "player_url": "https://embedme.st/play/game-401892946.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892944.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892944.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401892946.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892946.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401892944.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892944.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401892946.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892946.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "401892945",
-    "slug": "san-jose-sharks-vs-vegas-golden-knights-401892945",
-    "legacy_slug": "san-jose-sharks-vs-vegas-golden-knights",
+    "id": "401892947",
+    "slug": "calgary-flames-vs-tampa-bay-lightning-401892947",
+    "legacy_slug": "calgary-flames-vs-tampa-bay-lightning",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401892945",
+    "external_id": "401892947",
     "remote_node": "usa",
     "sport": "nhl",
     "sport_label": "NHL",
     "league": "NHL",
-    "status": "live",
+    "status": "upcoming",
     "raw_status": "scheduled",
-    "start_at": "2026-12-17T03:00:00+00:00",
-    "end_at": "2026-12-17T07:00:00+00:00",
-    "broadcast": "TNT / truTV / TNT/truTV",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / The Spot - MTN",
     "home": {
-      "name": "Vegas Golden Knights",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+      "name": "Tampa Bay Lightning",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
     },
     "away": {
-      "name": "San Jose Sharks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+      "name": "Calgary Flames",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
     },
     "venue": {
-      "name": "T-Mobile Arena",
-      "city": "Las Vegas",
-      "state": "NV",
+      "name": "Benchmark International Arena",
+      "city": "Tampa",
+      "state": "FL",
       "country": "USA",
-      "summary": "Las Vegas, NV, USA"
+      "summary": "Tampa, FL, USA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401892945.php",
+        "player_url": "https://embedme.st/play/game-401892947.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892945.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892945.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401892947.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892947.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401892945.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892945.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401892947.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892947.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "soccer_401931836",
-    "slug": "mafra-vs-vianense-soccer-401931836",
-    "legacy_slug": "mafra-vs-vianense",
+    "id": "401892949",
+    "slug": "los-angeles-kings-vs-pittsburgh-penguins-401892949",
+    "legacy_slug": "los-angeles-kings-vs-pittsburgh-penguins",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401931836",
+    "external_id": "401892949",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / ABTV",
+    "home": {
+      "name": "Pittsburgh Penguins",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+    },
+    "away": {
+      "name": "Los Angeles Kings",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+    },
+    "venue": {
+      "name": "PPG Paints Arena",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "country": "USA",
+      "summary": "Pittsburgh, PA, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892949.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892949.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892949.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892949.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892949.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892950",
+    "slug": "detroit-red-wings-vs-washington-capitals-401892950",
+    "legacy_slug": "detroit-red-wings-vs-washington-capitals",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892950",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / DSN / MNMT",
+    "home": {
+      "name": "Washington Capitals",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+    },
+    "away": {
+      "name": "Detroit Red Wings",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+    },
+    "venue": {
+      "name": "Capital One Arena",
+      "city": "Washington",
+      "state": "DC",
+      "country": "USA",
+      "summary": "Washington, DC, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892950.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892950.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892950.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892950.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892950.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892951",
+    "slug": "seattle-kraken-vs-columbus-blue-jackets-401892951",
+    "legacy_slug": "seattle-kraken-vs-columbus-blue-jackets",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892951",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / CBJNHL / KONG / Prime Video (Local)",
+    "home": {
+      "name": "Columbus Blue Jackets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+    },
+    "away": {
+      "name": "Seattle Kraken",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+    },
+    "venue": {
+      "name": "Nationwide Arena",
+      "city": "Columbus",
+      "state": "OH",
+      "country": "USA",
+      "summary": "Columbus, OH, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892951.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892951.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892951.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892951.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892951.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892948",
+    "slug": "toronto-maple-leafs-vs-new-jersey-devils-401892948",
+    "legacy_slug": "toronto-maple-leafs-vs-new-jersey-devils",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892948",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T00:30:00+00:00",
+    "end_at": "2026-12-18T04:30:00+00:00",
+    "broadcast": "Disney+ / ESPN+ / Hulu / Disney+/ESPN+/Hulu",
+    "home": {
+      "name": "New Jersey Devils",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+    },
+    "away": {
+      "name": "Toronto Maple Leafs",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+    },
+    "venue": {
+      "name": "Prudential Center",
+      "city": "Newark",
+      "state": "NJ",
+      "country": "USA",
+      "summary": "Newark, NJ, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892948.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892948.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892948.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892948.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892948.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892952",
+    "slug": "dallas-stars-vs-edmonton-oilers-401892952",
+    "legacy_slug": "dallas-stars-vs-edmonton-oilers",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892952",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T01:00:00+00:00",
+    "end_at": "2026-12-18T05:00:00+00:00",
+    "broadcast": "ESPN+ / Prime Video (Local)",
+    "home": {
+      "name": "Edmonton Oilers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+    },
+    "away": {
+      "name": "Dallas Stars",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+    },
+    "venue": {
+      "name": "Rogers Place",
+      "city": "Edmonton",
+      "state": "AB",
+      "country": "Canada",
+      "summary": "Edmonton, AB, Canada"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892952.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892952.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892952.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892952.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892952.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892953",
+    "slug": "carolina-hurricanes-vs-utah-mammoth-401892953",
+    "legacy_slug": "carolina-hurricanes-vs-utah-mammoth",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892953",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T02:00:00+00:00",
+    "end_at": "2026-12-18T06:00:00+00:00",
+    "broadcast": "ESPN+ / CARNHL / Utah 16 / Mammoth+",
+    "home": {
+      "name": "Utah Mammoth",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+    },
+    "away": {
+      "name": "Carolina Hurricanes",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+    },
+    "venue": {
+      "name": "Delta Center",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "country": "USA",
+      "summary": "Salt Lake City, UT, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892953.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892953.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892953.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892953.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892953.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401933619",
+    "slug": "hamarkameratene-vs-kongsvinger-soccer-401933619",
+    "legacy_slug": "hamarkameratene-vs-kongsvinger",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401933619",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "NOR_1_PROMOTION_RELEGATION",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T17:00:00+00:00",
+    "end_at": "2026-12-17T21:00:00+00:00",
+    "broadcast": "",
+    "home": {
+      "name": "Kongsvinger",
+      "logo": ""
+    },
+    "away": {
+      "name": "Hamarkameratene",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21380.png"
+    },
+    "venue": {
+      "name": "Gjemselund Stadion",
+      "city": "Kongsvinger",
+      "state": "",
+      "country": "Norway",
+      "summary": "Kongsvinger, Norway"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401933619.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401933619.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401933619.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401933619.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401933619.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401932627",
+    "slug": "nec-nijmegen-vs-excelsior-31-soccer-401932627",
+    "legacy_slug": "nec-nijmegen-vs-excelsior-31",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401932627",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "NED_CUP",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T17:45:00+00:00",
+    "end_at": "2026-12-17T21:45:00+00:00",
+    "broadcast": "",
+    "home": {
+      "name": "Excelsior '31",
+      "logo": ""
+    },
+    "away": {
+      "name": "NEC Nijmegen",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png"
+    },
+    "venue": {
+      "name": "Sportpark De Koerbelt",
+      "city": "Rijssen",
+      "state": "",
+      "country": "Netherlands",
+      "summary": "Rijssen, Netherlands"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401932627.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401932627.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932627.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401932627.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932627.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401938068",
+    "slug": "sporting-gijon-vs-cadiz-soccer-401938068",
+    "legacy_slug": "sporting-gijon-vs-cadiz",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401938068",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "ESP_COPA_DEL_REY",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T18:00:00+00:00",
+    "end_at": "2026-12-17T22:00:00+00:00",
+    "broadcast": "ESPN+",
+    "home": {
+      "name": "Cádiz",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png"
+    },
+    "away": {
+      "name": "Sporting Gijón",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png"
+    },
+    "venue": {
+      "name": "Nuevo Mirandilla",
+      "city": "La Línea de la Concepción",
+      "state": "",
+      "country": "Spain",
+      "summary": "La Línea de la Concepción, Spain"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401938068.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401938068.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938068.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401938068.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938068.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401938073",
+    "slug": "tenerife-vs-fc-andorra-soccer-401938073",
+    "legacy_slug": "tenerife-vs-fc-andorra",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401938073",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "ESP_COPA_DEL_REY",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T18:00:00+00:00",
+    "end_at": "2026-12-17T22:00:00+00:00",
+    "broadcast": "ESPN+",
+    "home": {
+      "name": "FC Andorra",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png"
+    },
+    "away": {
+      "name": "Tenerife",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png"
+    },
+    "venue": {
+      "name": "Estadi Nacional d'Andorra",
+      "city": "Andorra la Vieja",
+      "state": "",
+      "country": "Andorra",
+      "summary": "Andorra la Vieja, Andorra"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401938073.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401938073.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938073.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401938073.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938073.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401931828",
+    "slug": "fc-porto-vs-uniao-leiria-soccer-401931828",
+    "legacy_slug": "fc-porto-vs-uniao-leiria",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401931828",
     "remote_node": "soccer",
     "sport": "soccer",
     "sport_label": "Soccer",
     "league": "POR_TACA_PORTUGAL",
-    "status": "finished",
-    "raw_status": "running",
-    "start_at": "2026-12-16T14:00:00+00:00",
-    "end_at": "2026-12-16T18:00:00+00:00",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T19:00:00+00:00",
+    "end_at": "2026-12-17T23:00:00+00:00",
     "broadcast": "",
     "home": {
-      "name": "Vianense",
+      "name": "Uniao Leiria",
       "logo": ""
     },
     "away": {
-      "name": "Mafra",
-      "logo": ""
+      "name": "FC Porto",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
     },
     "venue": {
-      "name": "Estádio Dr. José de Matos",
-      "city": "Viana do Castelo",
+      "name": "Estádio Dr. Magalhaes Pessoa",
+      "city": "Leiria",
       "state": "",
       "country": "Portugal",
-      "summary": "Viana do Castelo, Portugal"
+      "summary": "Leiria, Portugal"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401931836.php",
+        "player_url": "https://embedme.st/play/game-soccer_401931828.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401931836.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931836.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-soccer_401931828.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931828.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401931836.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931836.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-soccer_401931828.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931828.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "soccer_401931554",
-    "slug": "mamelodi-sundowns-vs-paris-saint-germain-soccer-401931554",
-    "legacy_slug": "mamelodi-sundowns-vs-paris-saint-germain",
+    "id": "soccer_401932186",
+    "slug": "everton-vs-fleetwood-town-soccer-401932186",
+    "legacy_slug": "everton-vs-fleetwood-town",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401931554",
+    "external_id": "401932186",
     "remote_node": "soccer",
     "sport": "soccer",
     "sport_label": "Soccer",
-    "league": "FIFA_INTERCONTINENTAL_CUP",
-    "status": "finished",
-    "raw_status": "running",
-    "start_at": "2026-12-16T16:00:00+00:00",
-    "end_at": "2026-12-16T20:00:00+00:00",
-    "broadcast": "beIn Sports",
+    "league": "ENG_LEAGUE_CUP",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
     "home": {
-      "name": "Paris Saint-Germain",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+      "name": "Fleetwood Town",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png"
     },
     "away": {
-      "name": "Mamelodi Sundowns",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
+      "name": "Everton",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
     },
     "venue": {
-      "name": "Ahmad bin Ali Stadium",
-      "city": "Doha",
+      "name": "Highbury Stadium",
+      "city": "Fleetwood",
       "state": "",
-      "country": "Qatar",
-      "summary": "Doha, Qatar"
+      "country": "England",
+      "summary": "Fleetwood, England"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401931554.php",
+        "player_url": "https://embedme.st/play/game-soccer_401932186.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401931554.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931554.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      },
-      {
-        "player_url": "https://embedme.st/play/game-transcoder_soccer_4936.php",
-        "language": "FR",
-        "label": "M6",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-transcoder_soccer_4936.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-transcoder_soccer_4936.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-soccer_401932186.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932186.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401931554.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931554.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-soccer_401932186.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932186.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
-    "aliases": [
-      {
-        "id": "transcoder_soccer_4936",
-        "slug": "mamelodi-sundowns-vs-paris-saint-germain-transcoder-soccer-4936",
-        "legacy_slug": "mamelodi-sundowns-vs-paris-saint-germain"
-      }
-    ]
+    "aliases": []
   },
   {
-    "id": "soccer_401896749",
-    "slug": "aek-athens-vs-atromitos-soccer-401896749",
-    "legacy_slug": "aek-athens-vs-atromitos",
+    "id": "soccer_401881214",
+    "slug": "salford-city-vs-crewe-alexandra-soccer-401881214",
+    "legacy_slug": "salford-city-vs-crewe-alexandra",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401896749",
+    "external_id": "401881214",
     "remote_node": "soccer",
     "sport": "soccer",
     "sport_label": "Soccer",
-    "league": "GRE_1",
-    "status": "finished",
+    "league": "ENG_4",
+    "status": "upcoming",
     "raw_status": "scheduled",
-    "start_at": "2026-12-16T17:00:00+00:00",
-    "end_at": "2026-12-16T21:00:00+00:00",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
     "broadcast": "",
     "home": {
-      "name": "Atromitos",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png"
+      "name": "Crewe Alexandra",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png"
     },
     "away": {
-      "name": "AEK Athens",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png"
+      "name": "Salford City",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png"
     },
     "venue": {
-      "name": "Peristeri Stadium",
+      "name": "Mornflake Stadium",
+      "city": "Crewe",
+      "state": "",
+      "country": "England",
+      "summary": "Crewe, England"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401881214.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401881214.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401881214.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401881214.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401881214.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401938070",
+    "slug": "athletic-club-vs-granada-soccer-401938070",
+    "legacy_slug": "athletic-club-vs-granada",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401938070",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "ESP_COPA_DEL_REY",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "ESPN+",
+    "home": {
+      "name": "Granada",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png"
+    },
+    "away": {
+      "name": "Athletic Club",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+    },
+    "venue": {
+      "name": "Nuevo Estadio de Los Cármenes",
+      "city": "Granada",
+      "state": "",
+      "country": "Spain",
+      "summary": "Granada, Spain"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401938070.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401938070.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938070.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401938070.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938070.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401938083",
+    "slug": "real-madrid-vs-real-avila-soccer-401938083",
+    "legacy_slug": "real-madrid-vs-real-avila",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401938083",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "ESP_COPA_DEL_REY",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "ESPN Deportes / ESPN+",
+    "home": {
+      "name": "Real Ávila",
+      "logo": ""
+    },
+    "away": {
+      "name": "Real Madrid",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+    },
+    "venue": {
+      "name": "Municipal Adolfo Suárez",
+      "city": "Ávila",
+      "state": "",
+      "country": "Spain",
+      "summary": "Ávila, Spain"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401938083.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401938083.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938083.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401938083.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938083.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915731",
+    "slug": "getafe-vs-ajax-amsterdam-soccer-401915731",
+    "legacy_slug": "getafe-vs-ajax-amsterdam",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915731",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "Ajax Amsterdam",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png"
+    },
+    "away": {
+      "name": "Getafe",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+    },
+    "venue": {
+      "name": "Johan Cruijff Arena",
+      "city": "Amsterdam",
+      "state": "",
+      "country": "Netherlands",
+      "summary": "Amsterdam, Netherlands"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915731.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915731.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915731.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915731.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915731.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915627",
+    "slug": "lincoln-red-imps-vs-as-monaco-soccer-401915627",
+    "legacy_slug": "lincoln-red-imps-vs-as-monaco",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915627",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "AS Monaco",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+    },
+    "away": {
+      "name": "Lincoln Red Imps",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png"
+    },
+    "venue": {
+      "name": "Stade Louis II",
+      "city": "Monaco",
+      "state": "",
+      "country": "France",
+      "summary": "Monaco, France"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915627.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915627.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915627.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915627.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915627.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915626",
+    "slug": "mjallby-aif-vs-atalanta-soccer-401915626",
+    "legacy_slug": "mjallby-aif-vs-atalanta",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915626",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "Atalanta",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+    },
+    "away": {
+      "name": "Mjällby AIF",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png"
+    },
+    "venue": {
+      "name": "New Balance Arena",
+      "city": "Bergamo",
+      "state": "",
+      "country": "Italy",
+      "summary": "Bergamo, Italy"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915626.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915626.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915626.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915626.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915626.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915623",
+    "slug": "riga-fc-vs-borac-banja-luka-soccer-401915623",
+    "legacy_slug": "riga-fc-vs-borac-banja-luka",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915623",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "Borac Banja Luka",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png"
+    },
+    "away": {
+      "name": "Riga FC",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png"
+    },
+    "venue": {
+      "name": "Gradski Stadion Banja Luka",
+      "city": "Banja Luka",
+      "state": "",
+      "country": "Bosnia and Herzegovina",
+      "summary": "Banja Luka, Bosnia and Herzegovina"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915623.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915623.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915623.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915623.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915623.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915614",
+    "slug": "egnatia-vs-braga-soccer-401915614",
+    "legacy_slug": "egnatia-vs-braga",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915614",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "Braga",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
+    },
+    "away": {
+      "name": "Egnatia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png"
+    },
+    "venue": {
+      "name": "Estádio Municipal de Braga",
+      "city": "Braga",
+      "state": "",
+      "country": "Portugal",
+      "summary": "Braga, Portugal"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915614.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915614.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915614.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915614.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915614.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915615",
+    "slug": "fc-thun-vs-cska-sofia-soccer-401915615",
+    "legacy_slug": "fc-thun-vs-cska-sofia",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915615",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "CSKA Sofia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png"
+    },
+    "away": {
+      "name": "FC Thun",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png"
+    },
+    "venue": {
+      "name": "Balgarska Armia Stadium",
+      "city": "Sofia",
+      "state": "",
+      "country": "Bulgaria",
+      "summary": "Sofia, Bulgaria"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915615.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915615.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915615.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915615.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915615.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915625",
+    "slug": "sint-truidense-vs-fc-lugano-soccer-401915625",
+    "legacy_slug": "sint-truidense-vs-fc-lugano",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915625",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "FC Lugano",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png"
+    },
+    "away": {
+      "name": "Sint-Truidense",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png"
+    },
+    "venue": {
+      "name": "AIL Arena",
+      "city": "Lugano",
+      "state": "",
+      "country": "Switzerland",
+      "summary": "Lugano, Switzerland"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915625.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915625.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915625.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915625.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915625.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915730",
+    "slug": "hajduk-split-vs-fc-midtjylland-soccer-401915730",
+    "legacy_slug": "hajduk-split-vs-fc-midtjylland",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915730",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "FC Midtjylland",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png"
+    },
+    "away": {
+      "name": "Hajduk Split",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png"
+    },
+    "venue": {
+      "name": "MCH Arena",
+      "city": "Herning",
+      "state": "",
+      "country": "Denmark",
+      "summary": "Herning, Denmark"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915730.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915730.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915730.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915730.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915730.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915729",
+    "slug": "kups-kuopio-vs-fc-nordsjaelland-soccer-401915729",
+    "legacy_slug": "kups-kuopio-vs-fc-nordsjaelland",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915729",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "FC Nordsjælland",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png"
+    },
+    "away": {
+      "name": "KuPS Kuopio",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png"
+    },
+    "venue": {
+      "name": "Right to Dream Park",
+      "city": "Farum",
+      "state": "",
+      "country": "Denmark",
+      "summary": "Farum, Denmark"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915729.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915729.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915729.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915729.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915729.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915624",
+    "slug": "kairat-almaty-vs-fc-twente-soccer-401915624",
+    "legacy_slug": "kairat-almaty-vs-fc-twente",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915624",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "FC Twente",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png"
+    },
+    "away": {
+      "name": "Kairat Almaty",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png"
+    },
+    "venue": {
+      "name": "De Grolsch Veste",
+      "city": "Enschede",
+      "state": "",
+      "country": "Netherlands",
+      "summary": "Enschede, Netherlands"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915624.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915624.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915624.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915624.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915624.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915619",
+    "slug": "agf-vs-inter-d-escaldes-soccer-401915619",
+    "legacy_slug": "agf-vs-inter-d-escaldes",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915619",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "Inter D'Escaldes",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png"
+    },
+    "away": {
+      "name": "AGF",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png"
+    },
+    "venue": {
+      "name": "Estadi de la FAF d'Encamp",
+      "city": "Encamp",
+      "state": "",
+      "country": "Andorra",
+      "summary": "Encamp, Andorra"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915619.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915619.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915619.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915619.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915619.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915621",
+    "slug": "iberia-1999-vs-jablonec-soccer-401915621",
+    "legacy_slug": "iberia-1999-vs-jablonec",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915621",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "Jablonec",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png"
+    },
+    "away": {
+      "name": "Iberia 1999",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png"
+    },
+    "venue": {
+      "name": "Stadion Strelnice",
+      "city": "Jablonec",
+      "state": "",
+      "country": "Czechia",
+      "summary": "Jablonec, Czechia"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915621.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915621.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915621.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915621.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915621.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915618",
+    "slug": "sk-brann-vs-kaa-gent-soccer-401915618",
+    "legacy_slug": "sk-brann-vs-kaa-gent",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915618",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "KAA Gent",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png"
+    },
+    "away": {
+      "name": "SK Brann",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png"
+    },
+    "venue": {
+      "name": "Ghelamco Arena",
+      "city": "Ghent",
+      "state": "",
+      "country": "Belgium",
+      "summary": "Ghent, Belgium"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915618.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915618.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915618.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915618.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915618.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915620",
+    "slug": "sc-freiburg-vs-kauno-zalgiris-soccer-401915620",
+    "legacy_slug": "sc-freiburg-vs-kauno-zalgiris",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915620",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "Kauno Zalgiris",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png"
+    },
+    "away": {
+      "name": "SC Freiburg",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+    },
+    "venue": {
+      "name": "S. Darius and S. Gireno Stadium",
+      "city": "Kaunas",
+      "state": "",
+      "country": "Lithuania",
+      "summary": "Kaunas, Lithuania"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915620.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915620.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915620.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915620.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915620.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915617",
+    "slug": "heart-of-midlothian-vs-pafos-soccer-401915617",
+    "legacy_slug": "heart-of-midlothian-vs-pafos",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915617",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "Pafos",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png"
+    },
+    "away": {
+      "name": "Heart of Midlothian",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png"
+    },
+    "venue": {
+      "name": "Alphamega Stadium",
+      "city": "Kolossi",
+      "state": "",
+      "country": "Cyprus",
+      "summary": "Kolossi, Cyprus"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915617.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915617.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915617.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915617.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915617.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401915616",
+    "slug": "brighton-hove-albion-vs-panathinaikos-soccer-401915616",
+    "legacy_slug": "brighton-hove-albion-vs-panathinaikos",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401915616",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "CBSSN / Paramount+",
+    "home": {
+      "name": "Panathinaikos",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png"
+    },
+    "away": {
+      "name": "Brighton & Hove Albion",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+    },
+    "venue": {
+      "name": "Athens Olympic Stadium",
       "city": "Athens",
       "state": "",
       "country": "Greece",
@@ -958,1789 +1760,143 @@
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401896749.php",
+        "player_url": "https://embedme.st/play/game-soccer_401915616.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401896749.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401896749.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-soccer_401915616.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915616.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401896749.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401896749.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-soccer_401915616.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915616.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "soccer_401932626",
-    "slug": "feyenoord-rotterdam-vs-gvvv-soccer-401932626",
-    "legacy_slug": "feyenoord-rotterdam-vs-gvvv",
+    "id": "soccer_401915622",
+    "slug": "trabzonspor-vs-red-star-belgrade-soccer-401915622",
+    "legacy_slug": "trabzonspor-vs-red-star-belgrade",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401932626",
+    "external_id": "401915622",
     "remote_node": "soccer",
     "sport": "soccer",
     "sport_label": "Soccer",
-    "league": "NED_CUP",
-    "status": "finished",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
     "raw_status": "scheduled",
-    "start_at": "2026-12-16T17:45:00+00:00",
-    "end_at": "2026-12-16T21:45:00+00:00",
-    "broadcast": "ESPN+",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
     "home": {
-      "name": "GVVV",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9987.png"
+      "name": "Red Star Belgrade",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png"
     },
     "away": {
-      "name": "Feyenoord Rotterdam",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png"
+      "name": "Trabzonspor",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png"
     },
     "venue": {
-      "name": "Sportpark Panhuis",
-      "city": "Veenendaal",
+      "name": "Rajko Mitic Stadium",
+      "city": "Belgrade",
       "state": "",
-      "country": "Netherlands",
-      "summary": "Veenendaal, Netherlands"
+      "country": "Serbia",
+      "summary": "Belgrade, Serbia"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401932626.php",
+        "player_url": "https://embedme.st/play/game-soccer_401915622.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401932626.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932626.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-soccer_401915622.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915622.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401932626.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932626.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-soccer_401915622.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915622.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "soccer_401931838",
-    "slug": "lusitania-vs-maritimo-soccer-401931838",
-    "legacy_slug": "lusitania-vs-maritimo",
+    "id": "soccer_401915613",
+    "slug": "f-c-kobenhavn-vs-universitatea-craiova-soccer-401915613",
+    "legacy_slug": "f-c-kobenhavn-vs-universitatea-craiova",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401931838",
+    "external_id": "401915613",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "UEFA_EUROPA_CONF",
+    "status": "upcoming",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-17T20:00:00+00:00",
+    "end_at": "2026-12-18T00:00:00+00:00",
+    "broadcast": "Paramount+",
+    "home": {
+      "name": "Universitatea Craiova",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png"
+    },
+    "away": {
+      "name": "F.C. København",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png"
+    },
+    "venue": {
+      "name": "Stadionul Ion Oblemenco",
+      "city": "Craiova",
+      "state": "",
+      "country": "Romania",
+      "summary": "Craiova, Romania"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401915613.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401915613.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915613.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401915613.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915613.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401931837",
+    "slug": "tondela-vs-benfica-soccer-401931837",
+    "legacy_slug": "tondela-vs-benfica",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401931837",
     "remote_node": "soccer",
     "sport": "soccer",
     "sport_label": "Soccer",
     "league": "POR_TACA_PORTUGAL",
-    "status": "finished",
+    "status": "upcoming",
     "raw_status": "scheduled",
-    "start_at": "2026-12-16T18:00:00+00:00",
-    "end_at": "2026-12-16T22:00:00+00:00",
+    "start_at": "2026-12-17T20:45:00+00:00",
+    "end_at": "2026-12-18T00:45:00+00:00",
     "broadcast": "",
     "home": {
-      "name": "Maritimo",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png"
-    },
-    "away": {
-      "name": "Lusitania",
-      "logo": ""
-    },
-    "venue": {
-      "name": "Estádio do Marítimo",
-      "city": "Funchal",
-      "state": "",
-      "country": "Portugal",
-      "summary": "Funchal, Portugal"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401931838.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401931838.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931838.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401931838.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931838.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401938088",
-    "slug": "albacete-vs-castellon-soccer-401938088",
-    "legacy_slug": "albacete-vs-castellon",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401938088",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ESP_COPA_DEL_REY",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T18:00:00+00:00",
-    "end_at": "2026-12-16T22:00:00+00:00",
-    "broadcast": "ESPN+",
-    "home": {
-      "name": "Castellón",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png"
-    },
-    "away": {
-      "name": "Albacete",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png"
-    },
-    "venue": {
-      "name": "Nou Estadi Castalia",
-      "city": "Castellón",
-      "state": "",
-      "country": "Spain",
-      "summary": "Castellón, Spain"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401938088.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401938088.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938088.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401938088.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938088.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401938085",
-    "slug": "alaves-vs-girona-soccer-401938085",
-    "legacy_slug": "alaves-vs-girona",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401938085",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ESP_COPA_DEL_REY",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T18:00:00+00:00",
-    "end_at": "2026-12-16T22:00:00+00:00",
-    "broadcast": "ESPN+",
-    "home": {
-      "name": "Girona",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png"
-    },
-    "away": {
-      "name": "Alavés",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
-    },
-    "venue": {
-      "name": "Estadi Montilivi",
-      "city": "Girona",
-      "state": "",
-      "country": "Spain",
-      "summary": "Girona, Spain"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401938085.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401938085.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938085.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401938085.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938085.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401938082",
-    "slug": "real-sociedad-vs-reus-fc-reddis-soccer-401938082",
-    "legacy_slug": "real-sociedad-vs-reus-fc-reddis",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401938082",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ESP_COPA_DEL_REY",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T18:00:00+00:00",
-    "end_at": "2026-12-16T22:00:00+00:00",
-    "broadcast": "ESPN+",
-    "home": {
-      "name": "Reus FC Reddis",
-      "logo": ""
-    },
-    "away": {
-      "name": "Real Sociedad",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
-    },
-    "venue": {
-      "name": "Camp Nou Municipal",
-      "city": "Reus",
-      "state": "",
-      "country": "Spain",
-      "summary": "Reus, Spain"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401938082.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401938082.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938082.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401938082.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938082.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923257",
-    "slug": "sheffield-united-vs-aston-villa-soccer-401923257",
-    "legacy_slug": "sheffield-united-vs-aston-villa",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923257",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Aston Villa",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png"
-    },
-    "away": {
-      "name": "Sheffield United",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21038.png"
-    },
-    "venue": {
-      "name": "Keys Park",
-      "city": "Hednesford",
-      "state": "",
-      "country": "England",
-      "summary": "Hednesford, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923257.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923257.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923257.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923257.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923257.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923386",
-    "slug": "nottingham-forest-vs-birmingham-city-soccer-401923386",
-    "legacy_slug": "nottingham-forest-vs-birmingham-city",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923386",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Birmingham City",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png"
-    },
-    "away": {
-      "name": "Nottingham Forest",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21070.png"
-    },
-    "venue": {
-      "name": "St. Andrew's Stadium",
-      "city": "Birmingham",
-      "state": "",
-      "country": "England",
-      "summary": "Birmingham, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923386.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923386.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923386.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923386.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923386.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923293",
-    "slug": "liverpool-vs-burnley-soccer-401923293",
-    "legacy_slug": "liverpool-vs-burnley",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923293",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Burnley",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21048.png"
-    },
-    "away": {
-      "name": "Liverpool",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png"
-    },
-    "venue": {
-      "name": "Turf Moor",
-      "city": "Burnley",
-      "state": "",
-      "country": "England",
-      "summary": "Burnley, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923293.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923293.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923293.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923293.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923293.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923376",
-    "slug": "wolverhampton-vs-crystal-palace-soccer-401923376",
-    "legacy_slug": "wolverhampton-vs-crystal-palace",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923376",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Crystal Palace",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png"
-    },
-    "away": {
-      "name": "Wolverhampton",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21042.png"
-    },
-    "venue": {
-      "name": "VBS Community Stadium",
-      "city": "Sutton Coldfield",
-      "state": "",
-      "country": "England",
-      "summary": "Sutton Coldfield, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923376.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923376.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923376.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923376.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923376.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923384",
-    "slug": "tottenham-hotspur-vs-ipswich-town-soccer-401923384",
-    "legacy_slug": "tottenham-hotspur-vs-ipswich-town",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923384",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Ipswich Town",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21068.png"
-    },
-    "away": {
-      "name": "Tottenham Hotspur",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20062.png"
-    },
-    "venue": {
-      "name": "JobServe Community Stadium",
-      "city": "Colchester",
-      "state": "",
-      "country": "England",
-      "summary": "Colchester, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923384.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923384.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923384.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923384.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923384.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923299",
-    "slug": "charlton-athletic-vs-leicester-city-soccer-401923299",
-    "legacy_slug": "charlton-athletic-vs-leicester-city",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923299",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Leicester City",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21036.png"
-    },
-    "away": {
-      "name": "Charlton Athletic",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21035.png"
-    },
-    "venue": {
-      "name": "Meadow Lane",
-      "city": "Nottingham",
-      "state": "",
-      "country": "England",
-      "summary": "Nottingham, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923299.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923299.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923299.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923299.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923299.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923283",
-    "slug": "bristol-city-vs-london-city-lionesses-soccer-401923283",
-    "legacy_slug": "bristol-city-vs-london-city-lionesses",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923283",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "London City Lionesses",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png"
-    },
-    "away": {
-      "name": "Bristol City",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19974.png"
-    },
-    "venue": {
-      "name": "RELOC8 EM Community Stadium",
-      "city": "Bromley",
-      "state": "",
-      "country": "England",
-      "summary": "Bromley, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923283.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923283.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923283.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923283.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923283.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923382",
-    "slug": "manchester-united-vs-newcastle-united-soccer-401923382",
-    "legacy_slug": "manchester-united-vs-newcastle-united",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923382",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Newcastle United",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21076.png"
-    },
-    "away": {
-      "name": "Manchester United",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png"
-    },
-    "venue": {
-      "name": "St. James' Park",
-      "city": "Newcastle-upon-Tyne",
-      "state": "",
-      "country": "England",
-      "summary": "Newcastle-upon-Tyne, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923382.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923382.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923382.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923382.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923382.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923302",
-    "slug": "brighton-hove-albion-vs-southampton-soccer-401923302",
-    "legacy_slug": "brighton-hove-albion-vs-southampton",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923302",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Southampton",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21039.png"
-    },
-    "away": {
-      "name": "Brighton & Hove Albion",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png"
-    },
-    "venue": {
-      "name": "Silverlake Stadium",
-      "city": "Eastleigh",
-      "state": "",
-      "country": "England",
-      "summary": "Eastleigh, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923302.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923302.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923302.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923302.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923302.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923277",
-    "slug": "everton-vs-sunderland-soccer-401923277",
-    "legacy_slug": "everton-vs-sunderland",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923277",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Sunderland",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21060.png"
-    },
-    "away": {
-      "name": "Everton",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19972.png"
-    },
-    "venue": {
-      "name": "Eppleton Colliery Welfare Ground",
-      "city": "Sunderland",
-      "state": "",
-      "country": "England",
-      "summary": "Sunderland, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923277.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923277.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923277.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923277.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923277.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401923388",
-    "slug": "west-ham-united-vs-watford-soccer-401923388",
-    "legacy_slug": "west-ham-united-vs-watford",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401923388",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_W_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Watford",
-      "logo": ""
-    },
-    "away": {
-      "name": "West Ham United",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png"
-    },
-    "venue": {
-      "name": "The Hive Stadium",
-      "city": "Barnet",
-      "state": "",
-      "country": "England",
-      "summary": "Barnet, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401923388.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401923388.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923388.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401923388.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401923388.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401932556",
-    "slug": "az-alkmaar-vs-hsv-hoek-soccer-401932556",
-    "legacy_slug": "az-alkmaar-vs-hsv-hoek",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401932556",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "NED_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "HSV Hoek",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18836.png"
-    },
-    "away": {
-      "name": "AZ Alkmaar",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png"
-    },
-    "venue": {
-      "name": "Sportpark Denoek",
-      "city": "Hoek",
-      "state": "",
-      "country": "Netherlands",
-      "summary": "Hoek, Netherlands"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401932556.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401932556.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932556.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401932556.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932556.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401882466",
-    "slug": "alaves-vs-tenerife-soccer-401882466",
-    "legacy_slug": "alaves-vs-tenerife",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401882466",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ESP_W_1",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:00:00+00:00",
-    "end_at": "2026-12-16T23:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Tenerife",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131393.png"
-    },
-    "away": {
-      "name": "Alavés",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21378.png"
-    },
-    "venue": {
-      "name": "Estadio Heliodoro Rodríguez López",
-      "city": "Santa Cruz de Tenerife",
-      "state": "",
-      "country": "Spain",
-      "summary": "Santa Cruz de Tenerife, Spain"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401882466.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401882466.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401882466.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      },
-      {
-        "player_url": "https://embedme.st/play/game-transcoder_soccer_4935.php",
-        "language": "FR",
-        "label": "M6",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-transcoder_soccer_4935.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-transcoder_soccer_4935.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401882466.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401882466.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": [
-      {
-        "id": "transcoder_soccer_4935",
-        "slug": "alaves-vs-tenerife-transcoder-soccer-4935",
-        "legacy_slug": "alaves-vs-tenerife"
-      }
-    ]
-  },
-  {
-    "id": "soccer_401932163",
-    "slug": "sunderland-vs-crystal-palace-soccer-401932163",
-    "legacy_slug": "sunderland-vs-crystal-palace",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401932163",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T19:30:00+00:00",
-    "end_at": "2026-12-16T23:30:00+00:00",
-    "broadcast": "Paramount+",
-    "home": {
-      "name": "Crystal Palace",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
-    },
-    "away": {
-      "name": "Sunderland",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-    },
-    "venue": {
-      "name": "Selhurst Park",
-      "city": "London",
-      "state": "",
-      "country": "England",
-      "summary": "London, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401932163.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401932163.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932163.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401932163.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932163.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401932187",
-    "slug": "afc-bournemouth-vs-liverpool-soccer-401932187",
-    "legacy_slug": "afc-bournemouth-vs-liverpool",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401932187",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ENG_LEAGUE_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "Paramount+",
-    "home": {
-      "name": "Liverpool",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
-    },
-    "away": {
-      "name": "AFC Bournemouth",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-    },
-    "venue": {
-      "name": "Anfield",
-      "city": "Liverpool",
-      "state": "",
-      "country": "England",
-      "summary": "Liverpool, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401932187.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401932187.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932187.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401932187.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932187.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401942558",
-    "slug": "atlante-vs-atletico-de-san-luis-soccer-401942558",
-    "legacy_slug": "atlante-vs-atletico-de-san-luis",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401942558",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "CLUB_FRIENDLY",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Atlético de San Luis",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png"
-    },
-    "away": {
-      "name": "Atlante",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png"
-    },
-    "venue": {
-      "name": "Estadio Libertad Financiera",
-      "city": "San Luis Potosi",
-      "state": "",
-      "country": "Mexico",
-      "summary": "San Luis Potosi, Mexico"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401942558.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401942558.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942558.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401942558.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942558.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401912251",
-    "slug": "fiorentina-vs-napoli-soccer-401912251",
-    "legacy_slug": "fiorentina-vs-napoli",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401912251",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ITA_COPPA_ITALIA",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "Paramount+",
-    "home": {
-      "name": "Napoli",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
-    },
-    "away": {
-      "name": "Fiorentina",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
-    },
-    "venue": {
-      "name": "Stadio Diego Armando Maradona",
-      "city": "Napoli",
-      "state": "",
-      "country": "Italy",
-      "summary": "Napoli, Italy"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401912251.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401912251.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401912251.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401912251.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401912251.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401932557",
-    "slug": "vitesse-vs-psv-eindhoven-soccer-401932557",
-    "legacy_slug": "vitesse-vs-psv-eindhoven",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401932557",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "NED_CUP",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+",
-    "home": {
-      "name": "PSV Eindhoven",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png"
-    },
-    "away": {
-      "name": "Vitesse",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/154.png"
-    },
-    "venue": {
-      "name": "Philips Stadion",
-      "city": "Eindhoven",
-      "state": "",
-      "country": "Netherlands",
-      "summary": "Eindhoven, Netherlands"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401932557.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401932557.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932557.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401932557.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401932557.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401938081",
-    "slug": "atletico-madrid-vs-arosa-soccer-401938081",
-    "legacy_slug": "atletico-madrid-vs-arosa",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401938081",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ESP_COPA_DEL_REY",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+",
-    "home": {
-      "name": "Arosa",
-      "logo": ""
-    },
-    "away": {
-      "name": "Atlético Madrid",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
-    },
-    "venue": {
-      "name": "Estadio de A Lomba",
-      "city": "Villagarcía de Arosa",
-      "state": "",
-      "country": "Spain",
-      "summary": "Villagarcía de Arosa, Spain"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401938081.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401938081.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938081.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401938081.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938081.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401938084",
-    "slug": "deportivo-vs-mirandes-soccer-401938084",
-    "legacy_slug": "deportivo-vs-mirandes",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401938084",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ESP_COPA_DEL_REY",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+",
-    "home": {
-      "name": "Mirandés",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4515.png"
-    },
-    "away": {
-      "name": "Deportivo",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
-    },
-    "venue": {
-      "name": "Estadio Municipal de Anduva",
-      "city": "Miranda de Ebro",
-      "state": "",
-      "country": "Spain",
-      "summary": "Miranda de Ebro, Spain"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401938084.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401938084.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938084.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401938084.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938084.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401938067",
-    "slug": "osasuna-vs-rayo-majadahonda-soccer-401938067",
-    "legacy_slug": "osasuna-vs-rayo-majadahonda",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401938067",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ESP_COPA_DEL_REY",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+",
-    "home": {
-      "name": "Rayo Majadahonda",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png"
-    },
-    "away": {
-      "name": "Osasuna",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
-    },
-    "venue": {
-      "name": "Cerro del Espino",
-      "city": "Madrid",
-      "state": "",
-      "country": "Spain",
-      "summary": "Madrid, Spain"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401938067.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401938067.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938067.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401938067.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938067.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401938069",
-    "slug": "valencia-vs-sant-andreu-soccer-401938069",
-    "legacy_slug": "valencia-vs-sant-andreu",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401938069",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "ESP_COPA_DEL_REY",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+",
-    "home": {
-      "name": "Sant Andreu",
-      "logo": ""
-    },
-    "away": {
-      "name": "Valencia",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
-    },
-    "venue": {
-      "name": "Narcís Sala",
-      "city": "Barcelona",
-      "state": "",
-      "country": "Spain",
-      "summary": "Barcelona, Spain"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401938069.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401938069.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938069.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401938069.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401938069.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401916972",
-    "slug": "barcelona-vs-bayern-munich-soccer-401916972",
-    "legacy_slug": "barcelona-vs-bayern-munich",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401916972",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "UEFA_WCHAMPIONS",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN Deportes / CBSSN / Paramount+",
-    "home": {
-      "name": "Bayern Munich",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20103.png"
-    },
-    "away": {
-      "name": "Barcelona",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20091.png"
-    },
-    "venue": {
-      "name": "Uhlsport Park",
-      "city": "Unterhaching",
-      "state": "",
-      "country": "Germany",
-      "summary": "Unterhaching, Germany"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401916972.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401916972.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916972.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401916972.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916972.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401916970",
-    "slug": "benfica-vs-hb-koge-soccer-401916970",
-    "legacy_slug": "benfica-vs-hb-koge",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401916970",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "UEFA_WCHAMPIONS",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "Paramount+",
-    "home": {
-      "name": "HB Køge",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21127.png"
-    },
-    "away": {
       "name": "Benfica",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20830.png"
-    },
-    "venue": {
-      "name": "Capelli Sport Stadion",
-      "city": "Køge",
-      "state": "",
-      "country": "Denmark",
-      "summary": "Køge, Denmark"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401916970.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401916970.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916970.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401916970.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916970.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401916971",
-    "slug": "arsenal-vs-internazionale-soccer-401916971",
-    "legacy_slug": "arsenal-vs-internazionale",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401916971",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "UEFA_WCHAMPIONS",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+ / Paramount+",
-    "home": {
-      "name": "Internazionale",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131635.png"
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
     },
     "away": {
-      "name": "Arsenal",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png"
+      "name": "Tondela",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12706.png"
     },
     "venue": {
-      "name": "U-Power Stadium",
-      "city": "Monza",
-      "state": "",
-      "country": "Italy",
-      "summary": "Monza, Italy"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401916971.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401916971.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916971.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401916971.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916971.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401916969",
-    "slug": "austria-vienna-vs-manchester-city-soccer-401916969",
-    "legacy_slug": "austria-vienna-vs-manchester-city",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401916969",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "UEFA_WCHAMPIONS",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "Paramount+",
-    "home": {
-      "name": "Manchester City",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png"
-    },
-    "away": {
-      "name": "Austria Vienna",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131643.png"
-    },
-    "venue": {
-      "name": "Joie Stadium",
-      "city": "Manchester",
-      "state": "",
-      "country": "England",
-      "summary": "Manchester, England"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401916969.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401916969.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916969.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401916969.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916969.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401916967",
-    "slug": "bk-hacken-vs-ol-lyonnes-soccer-401916967",
-    "legacy_slug": "bk-hacken-vs-ol-lyonnes",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401916967",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "UEFA_WCHAMPIONS",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+ / Paramount+",
-    "home": {
-      "name": "OL Lyonnes",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19256.png"
-    },
-    "away": {
-      "name": "BK Häcken",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21124.png"
-    },
-    "venue": {
-      "name": "Groupama Stadium",
-      "city": "Lyon",
-      "state": "",
-      "country": "France",
-      "summary": "Lyon, France"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401916967.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401916967.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916967.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401916967.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916967.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401916968",
-    "slug": "chelsea-vs-oh-leuven-soccer-401916968",
-    "legacy_slug": "chelsea-vs-oh-leuven",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401916968",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "UEFA_WCHAMPIONS",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+ / Paramount+",
-    "home": {
-      "name": "OH Leuven",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131423.png"
-    },
-    "away": {
-      "name": "Chelsea",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png"
-    },
-    "venue": {
-      "name": "King Power at Den Dreef Stadion",
-      "city": "Leuven",
-      "state": "",
-      "country": "Belgium",
-      "summary": "Leuven, Belgium"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401916968.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401916968.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916968.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401916968.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916968.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401916966",
-    "slug": "juventus-vs-paris-saint-germain-soccer-401916966",
-    "legacy_slug": "juventus-vs-paris-saint-germain",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401916966",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "UEFA_WCHAMPIONS",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+ / Paramount+",
-    "home": {
-      "name": "Paris Saint-Germain",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19258.png"
-    },
-    "away": {
-      "name": "Juventus",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20092.png"
-    },
-    "venue": {
-      "name": "Parc des Princes",
-      "city": "Paris",
-      "state": "",
-      "country": "France",
-      "summary": "Paris, France"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401916966.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401916966.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916966.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401916966.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916966.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401916973",
-    "slug": "real-madrid-vs-roma-soccer-401916973",
-    "legacy_slug": "real-madrid-vs-roma",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401916973",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "UEFA_WCHAMPIONS",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "ESPN+ / Paramount+",
-    "home": {
-      "name": "Roma",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21685.png"
-    },
-    "away": {
-      "name": "Real Madrid",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21128.png"
-    },
-    "venue": {
-      "name": "Stadio Tre Fontane",
-      "city": "Rome",
-      "state": "",
-      "country": "Italy",
-      "summary": "Rome, Italy"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401916973.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401916973.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916973.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401916973.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916973.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401916965",
-    "slug": "paris-fc-vs-servette-soccer-401916965",
-    "legacy_slug": "paris-fc-vs-servette",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401916965",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "UEFA_WCHAMPIONS",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:00:00+00:00",
-    "end_at": "2026-12-17T00:00:00+00:00",
-    "broadcast": "Paramount+",
-    "home": {
-      "name": "Servette",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20835.png"
-    },
-    "away": {
-      "name": "Paris FC",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21640.png"
-    },
-    "venue": {
-      "name": "Stade de Genève",
-      "city": "Geneva",
-      "state": "",
-      "country": "Switzerland",
-      "summary": "Geneva, Switzerland"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401916965.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401916965.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916965.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401916965.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401916965.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401931839",
-    "slug": "atletico-cp-vs-sporting-cp-soccer-401931839",
-    "legacy_slug": "atletico-cp-vs-sporting-cp",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401931839",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "POR_TACA_PORTUGAL",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-16T20:45:00+00:00",
-    "end_at": "2026-12-17T00:45:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Sporting CP",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
-    },
-    "away": {
-      "name": "Atlético CP",
-      "logo": ""
-    },
-    "venue": {
-      "name": "Estádio José Alvalade",
+      "name": "Estádio da Luz",
       "city": "Lisbon",
       "state": "",
       "country": "Portugal",
@@ -2748,116 +1904,20 @@
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401931839.php",
+        "player_url": "https://embedme.st/play/game-soccer_401931837.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401931839.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931839.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-soccer_401931837.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931837.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401931839.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931839.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401940757",
-    "slug": "independiente-santa-fe-vs-atletico-bucaramanga-soccer-401940757",
-    "legacy_slug": "independiente-santa-fe-vs-atletico-bucaramanga",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401940757",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "COL_1",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T00:30:00+00:00",
-    "end_at": "2026-12-17T04:30:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Atlético Bucaramanga",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png"
-    },
-    "away": {
-      "name": "Independiente Santa Fe",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png"
-    },
-    "venue": {
-      "name": "Estadio Alfonso López",
-      "city": "Bucaramanga",
-      "state": "",
-      "country": "Colombia",
-      "summary": "Bucaramanga, Colombia"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401940757.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401940757.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401940757.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401940757.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401940757.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "soccer_401915250",
-    "slug": "cartagines-vs-alajuelense-soccer-401915250",
-    "legacy_slug": "cartagines-vs-alajuelense",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401915250",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "CRC_1",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-17T02:00:00+00:00",
-    "end_at": "2026-12-17T06:00:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Alajuelense",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png"
-    },
-    "away": {
-      "name": "Cartaginés",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png"
-    },
-    "venue": {
-      "name": "Alejandro Morera Soto",
-      "city": "Alajuela",
-      "state": "",
-      "country": "Costa Rica",
-      "summary": "Alajuela, Costa Rica"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-soccer_401915250.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401915250.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915250.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-soccer_401915250.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401915250.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-soccer_401931837.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931837.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": [],
-    "timestamp": 1797479100.0
+    "timestamp": 1797515100.0
   }
 ]
