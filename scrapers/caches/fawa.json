@@ -1,73 +1,25 @@
 {
-  "[NFL American Football] Los Angeles Chargers vs San Francisco 49ers 1 (FAWA)": {
-    "source": null,
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+  "[Australia A-League] Sydney FC vs Perth Glory (FAWA)": {
+    "source": "http://193.47.62.44/hls/GCCCA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NFL.Dummy.us",
-    "link": "http://www.fawanews.sc/NFL_Los%20Angeles%20Chargers%20vs%20San%20Francisco%2049ers.html"
+    "timestamp": 1797583500.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Sydney%20FC%20vs%20Perth%20Glory.html"
   },
-  "[NFL American Football] Los Angeles Chargers vs San Francisco 49ers 2 (FAWA)": {
-    "source": null,
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+  "[Cricket BBL] Melbourne Renegades W vs Sydney Sixers W (FAWA)": {
+    "source": "http://193.47.62.44/hls/GCCC.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NFL.Dummy.us",
-    "link": "http://www.fawanews.sc/NFL_Los%20Angeles%20Chargers%20vs%20San%20Francisco%2049ers_2.html"
-  },
-  "[NBA Basketball] Denver Nuggets vs Atlanta Hawks 1 (FAWA)": {
-    "source": "http://193.47.62.59/hls/LFFFAA.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NBA.Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Denver%20Nuggets%20vs%20Atlanta%20Hawks.html"
-  },
-  "[NBA Basketball] Denver Nuggets vs Atlanta Hawks 2 (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb39dc9-8369-46d7-b551-b67557024ea5/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NBA.Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Denver%20Nuggets%20vs%20Atlanta%20Hawks%20---%20CH%202.html"
-  },
-  "[NBA Basketball] Philadelphia 76ers vs Dallas Mavericks 1 (FAWA)": {
-    "source": "http://193.47.62.59/hls/LFFFA.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NBA.Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Philadelphia%2076ers%20vs%20Dallas%20Mavericks.html"
-  },
-  "[NBA Basketball] Philadelphia 76ers vs Dallas Mavericks 2 (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/24c383b6-ac85-4081-887f-7a4822c2d490/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NBA.Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Philadelphia%2076ers%20vs%20Dallas%20Mavericks%20---%20CH%202.html"
-  },
-  "[NBA Basketball] Indiana Pacers vs Portland Trail Blazers 1 (FAWA)": {
-    "source": "http://193.47.62.44/hls/LFFF.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NBA.Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Indiana%20Pacers%20vs%20Portland%20Trail%20Blazers.html"
-  },
-  "[NBA Basketball] Indiana Pacers vs Portland Trail Blazers 2 (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/00924fd5-17f1-408d-a39a-823bb9c1b107/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NBA.Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Indiana%20Pacers%20vs%20Portland%20Trail%20Blazers%20---%20CH%202.html"
+    "timestamp": 1797583500.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Melbourne%20Stars%20vs%20Adelaide%20Strikers.html"
   },
   "[Cricket] South Africa vs England (FAWA)": {
     "source": "http://193.47.62.44/hls/KKKKA.m3u8",
     "logo": "https://files.catbox.moe/rwd8mv.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
+    "timestamp": 1797583500.0,
     "tvg-id": "Cricket.Dummy.us",
     "link": "http://www.fawanews.sc/South%20Africa%20vs%20England.html"
   },
@@ -75,72 +27,8 @@
     "source": "http://193.47.62.55/hls/55GGG.m3u8",
     "logo": "https://files.catbox.moe/rwd8mv.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
+    "timestamp": 1797583500.0,
     "tvg-id": "Cricket.Dummy.us",
     "link": "http://www.fawanews.sc/Australia%20vs%20New%20Zealand.html"
-  },
-  "[NHL Hockey] Utah Mammoth vs Carolina Hurricanes (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3ca92314-44ea-4cc1-b827-0ebd7a93a7fc/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NHL.Hockey.Dummy.us",
-    "link": "http://www.fawanews.sc/Utah%20Mammoth%20vs%20Carolina%20Hurricanes.html"
-  },
-  "[NHL Hockey] Edmonton Oilers vs Dallas Stars (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b5dd66d5-187f-4540-8257-04d880785d80/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NHL.Hockey.Dummy.us",
-    "link": "http://www.fawanews.sc/Edmonton%20Oilers%20vs%20Dallas%20Stars.html"
-  },
-  "[NHL Hockey] New Jersey Devils vs Toronto Maple Leafs (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b12b7b94-a4c2-4f02-8e25-b74814f52ab3/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NHL.Hockey.Dummy.us",
-    "link": "http://www.fawanews.sc/New%20Jersey%20Devils%20vs%20Toronto%20Maple%20Leafs.html"
-  },
-  "[NHL Hockey] Washington Capitals vs Detroit Red Wings (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/680cdff4-4671-47c4-9ffa-5de56501627f/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NHL.Hockey.Dummy.us",
-    "link": "http://www.fawanews.sc/Washington%20Capitals%20vs%20Detroit%20Red%20Wings.html"
-  },
-  "[NHL Hockey] Tampa Bay Lightning vs Calgary Flames (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/8353299f-ffa8-4ffe-804b-3ee5a2750cdb/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NHL.Hockey.Dummy.us",
-    "link": "http://www.fawanews.sc/Tampa%20Bay%20Lightning%20vs%20Calgary%20Flames.html"
-  },
-  "[NHL Hockey] Pittsburgh Penguins vs Los Angeles Kings (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5030d067-8769-4d1d-97c6-df99cc7200a5/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NHL.Hockey.Dummy.us",
-    "link": "http://www.fawanews.sc/Pittsburgh%20Penguins%20vs%20Los%20Angeles%20Kings.html"
-  },
-  "[NHL Hockey] Columbus Blue Jackets vs Seattle Kraken (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/742ef223-03e5-4512-81ac-0980d5a75fe6/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NHL.Hockey.Dummy.us",
-    "link": "http://www.fawanews.sc/Columbus%20Blue%20Jackets%20vs%20Seattle%20Kraken.html"
-  },
-  "[NHL Hockey] Boston Bruins vs St Louis Blues (FAWA)": {
-    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/31356017-9831-451a-b4b6-439f968011ca/master.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NHL.Hockey.Dummy.us",
-    "link": "http://www.fawanews.sc/Boston%20Bruins%20vs%20St%20Louis%20Blues.html"
   }
 }
