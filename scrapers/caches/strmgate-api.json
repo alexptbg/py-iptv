@@ -1,385 +1,49 @@
 [
   {
-    "id": "401892946",
-    "slug": "st-louis-blues-vs-boston-bruins-401892946",
-    "legacy_slug": "st-louis-blues-vs-boston-bruins",
+    "id": "401873124",
+    "slug": "san-francisco-49ers-vs-los-angeles-chargers-401873124",
+    "legacy_slug": "san-francisco-49ers-vs-los-angeles-chargers",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401892946",
+    "external_id": "401873124",
     "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
+    "sport": "nfl",
+    "sport_label": "NFL",
+    "league": "NFL",
+    "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-18T00:00:00+00:00",
-    "end_at": "2026-12-18T04:00:00+00:00",
-    "broadcast": "ESPN+ / Blues App / BN+ / ABC32 / NESN",
+    "start_at": "2026-12-18T01:15:00+00:00",
+    "end_at": "2026-12-18T05:15:00+00:00",
+    "broadcast": "Prime Video",
     "home": {
-      "name": "Boston Bruins",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+      "name": "Los Angeles Chargers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
     },
     "away": {
-      "name": "St. Louis Blues",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+      "name": "San Francisco 49ers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
     },
     "venue": {
-      "name": "TD Garden",
-      "city": "Boston",
-      "state": "MA",
+      "name": "SoFi Stadium",
+      "city": "Inglewood",
+      "state": "CA",
       "country": "USA",
-      "summary": "Boston, MA, USA"
+      "summary": "Inglewood, CA, USA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401892946.php",
+        "player_url": "https://embedme.st/play/game-401873124.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892946.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892946.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401873124.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401873124.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401892946.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892946.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401892947",
-    "slug": "calgary-flames-vs-tampa-bay-lightning-401892947",
-    "legacy_slug": "calgary-flames-vs-tampa-bay-lightning",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401892947",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-18T00:00:00+00:00",
-    "end_at": "2026-12-18T04:00:00+00:00",
-    "broadcast": "ESPN+ / The Spot - MTN",
-    "home": {
-      "name": "Tampa Bay Lightning",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
-    },
-    "away": {
-      "name": "Calgary Flames",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
-    },
-    "venue": {
-      "name": "Benchmark International Arena",
-      "city": "Tampa",
-      "state": "FL",
-      "country": "USA",
-      "summary": "Tampa, FL, USA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401892947.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892947.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892947.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401892947.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892947.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401892949",
-    "slug": "los-angeles-kings-vs-pittsburgh-penguins-401892949",
-    "legacy_slug": "los-angeles-kings-vs-pittsburgh-penguins",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401892949",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-18T00:00:00+00:00",
-    "end_at": "2026-12-18T04:00:00+00:00",
-    "broadcast": "ESPN+ / ABTV",
-    "home": {
-      "name": "Pittsburgh Penguins",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
-    },
-    "away": {
-      "name": "Los Angeles Kings",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
-    },
-    "venue": {
-      "name": "PPG Paints Arena",
-      "city": "Pittsburgh",
-      "state": "PA",
-      "country": "USA",
-      "summary": "Pittsburgh, PA, USA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401892949.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892949.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892949.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401892949.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892949.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401892950",
-    "slug": "detroit-red-wings-vs-washington-capitals-401892950",
-    "legacy_slug": "detroit-red-wings-vs-washington-capitals",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401892950",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-18T00:00:00+00:00",
-    "end_at": "2026-12-18T04:00:00+00:00",
-    "broadcast": "ESPN+ / DSN / MNMT",
-    "home": {
-      "name": "Washington Capitals",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
-    },
-    "away": {
-      "name": "Detroit Red Wings",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
-    },
-    "venue": {
-      "name": "Capital One Arena",
-      "city": "Washington",
-      "state": "DC",
-      "country": "USA",
-      "summary": "Washington, DC, USA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401892950.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892950.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892950.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401892950.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892950.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401892951",
-    "slug": "seattle-kraken-vs-columbus-blue-jackets-401892951",
-    "legacy_slug": "seattle-kraken-vs-columbus-blue-jackets",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401892951",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-18T00:00:00+00:00",
-    "end_at": "2026-12-18T04:00:00+00:00",
-    "broadcast": "ESPN+ / CBJNHL / KONG / Prime Video (Local)",
-    "home": {
-      "name": "Columbus Blue Jackets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
-    },
-    "away": {
-      "name": "Seattle Kraken",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
-    },
-    "venue": {
-      "name": "Nationwide Arena",
-      "city": "Columbus",
-      "state": "OH",
-      "country": "USA",
-      "summary": "Columbus, OH, USA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401892951.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892951.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892951.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401892951.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892951.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401892948",
-    "slug": "toronto-maple-leafs-vs-new-jersey-devils-401892948",
-    "legacy_slug": "toronto-maple-leafs-vs-new-jersey-devils",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401892948",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-18T00:30:00+00:00",
-    "end_at": "2026-12-18T04:30:00+00:00",
-    "broadcast": "Disney+ / ESPN+ / Hulu / Disney+/ESPN+/Hulu",
-    "home": {
-      "name": "New Jersey Devils",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
-    },
-    "away": {
-      "name": "Toronto Maple Leafs",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
-    },
-    "venue": {
-      "name": "Prudential Center",
-      "city": "Newark",
-      "state": "NJ",
-      "country": "USA",
-      "summary": "Newark, NJ, USA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401892948.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892948.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892948.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401892948.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892948.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401892952",
-    "slug": "dallas-stars-vs-edmonton-oilers-401892952",
-    "legacy_slug": "dallas-stars-vs-edmonton-oilers",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401892952",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-18T01:00:00+00:00",
-    "end_at": "2026-12-18T05:00:00+00:00",
-    "broadcast": "ESPN+ / Prime Video (Local)",
-    "home": {
-      "name": "Edmonton Oilers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
-    },
-    "away": {
-      "name": "Dallas Stars",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
-    },
-    "venue": {
-      "name": "Rogers Place",
-      "city": "Edmonton",
-      "state": "AB",
-      "country": "Canada",
-      "summary": "Edmonton, AB, Canada"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401892952.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892952.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892952.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401892952.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892952.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401892953",
-    "slug": "carolina-hurricanes-vs-utah-mammoth-401892953",
-    "legacy_slug": "carolina-hurricanes-vs-utah-mammoth",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401892953",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-18T02:00:00+00:00",
-    "end_at": "2026-12-18T06:00:00+00:00",
-    "broadcast": "ESPN+ / CARNHL / Utah 16 / Mammoth+",
-    "home": {
-      "name": "Utah Mammoth",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
-    },
-    "away": {
-      "name": "Carolina Hurricanes",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
-    },
-    "venue": {
-      "name": "Delta Center",
-      "city": "Salt Lake City",
-      "state": "UT",
-      "country": "USA",
-      "summary": "Salt Lake City, UT, USA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401892953.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401892953.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892953.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401892953.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892953.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401873124.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401873124.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
@@ -394,7 +58,7 @@
     "sport": "nba",
     "sport_label": "NBA",
     "league": "NBA",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-18T00:00:00+00:00",
     "end_at": "2026-12-18T04:00:00+00:00",
@@ -442,7 +106,7 @@
     "sport": "nba",
     "sport_label": "NBA",
     "league": "NBA",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-18T00:00:00+00:00",
     "end_at": "2026-12-18T04:00:00+00:00",
@@ -490,7 +154,7 @@
     "sport": "nba",
     "sport_label": "NBA",
     "league": "NBA",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-18T02:00:00+00:00",
     "end_at": "2026-12-18T06:00:00+00:00",
@@ -1886,52 +1550,388 @@
     "aliases": []
   },
   {
-    "id": "401873124",
-    "slug": "san-francisco-49ers-vs-los-angeles-chargers-401873124",
-    "legacy_slug": "san-francisco-49ers-vs-los-angeles-chargers",
+    "id": "401892946",
+    "slug": "st-louis-blues-vs-boston-bruins-401892946",
+    "legacy_slug": "st-louis-blues-vs-boston-bruins",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401873124",
+    "external_id": "401892946",
     "remote_node": "usa",
-    "sport": "nfl",
-    "sport_label": "NFL",
-    "league": "NFL",
-    "status": "live",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-18T01:15:00+00:00",
-    "end_at": "2026-12-18T05:15:00+00:00",
-    "broadcast": "Prime Video",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / Blues App / BN+ / ABC32 / NESN",
     "home": {
-      "name": "Los Angeles Chargers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+      "name": "Boston Bruins",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
     },
     "away": {
-      "name": "San Francisco 49ers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+      "name": "St. Louis Blues",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
     },
     "venue": {
-      "name": "SoFi Stadium",
-      "city": "Inglewood",
-      "state": "CA",
+      "name": "TD Garden",
+      "city": "Boston",
+      "state": "MA",
       "country": "USA",
-      "summary": "Inglewood, CA, USA"
+      "summary": "Boston, MA, USA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401873124.php",
+        "player_url": "https://embedme.st/play/game-401892946.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401873124.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401873124.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401892946.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892946.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401873124.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401873124.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401892946.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892946.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892947",
+    "slug": "calgary-flames-vs-tampa-bay-lightning-401892947",
+    "legacy_slug": "calgary-flames-vs-tampa-bay-lightning",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892947",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / The Spot - MTN",
+    "home": {
+      "name": "Tampa Bay Lightning",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+    },
+    "away": {
+      "name": "Calgary Flames",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+    },
+    "venue": {
+      "name": "Benchmark International Arena",
+      "city": "Tampa",
+      "state": "FL",
+      "country": "USA",
+      "summary": "Tampa, FL, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892947.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892947.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892947.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892947.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892947.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892949",
+    "slug": "los-angeles-kings-vs-pittsburgh-penguins-401892949",
+    "legacy_slug": "los-angeles-kings-vs-pittsburgh-penguins",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892949",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / ABTV",
+    "home": {
+      "name": "Pittsburgh Penguins",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+    },
+    "away": {
+      "name": "Los Angeles Kings",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+    },
+    "venue": {
+      "name": "PPG Paints Arena",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "country": "USA",
+      "summary": "Pittsburgh, PA, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892949.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892949.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892949.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892949.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892949.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892950",
+    "slug": "detroit-red-wings-vs-washington-capitals-401892950",
+    "legacy_slug": "detroit-red-wings-vs-washington-capitals",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892950",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / DSN / MNMT",
+    "home": {
+      "name": "Washington Capitals",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+    },
+    "away": {
+      "name": "Detroit Red Wings",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+    },
+    "venue": {
+      "name": "Capital One Arena",
+      "city": "Washington",
+      "state": "DC",
+      "country": "USA",
+      "summary": "Washington, DC, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892950.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892950.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892950.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892950.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892950.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892951",
+    "slug": "seattle-kraken-vs-columbus-blue-jackets-401892951",
+    "legacy_slug": "seattle-kraken-vs-columbus-blue-jackets",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892951",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T00:00:00+00:00",
+    "end_at": "2026-12-18T04:00:00+00:00",
+    "broadcast": "ESPN+ / CBJNHL / KONG / Prime Video (Local)",
+    "home": {
+      "name": "Columbus Blue Jackets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+    },
+    "away": {
+      "name": "Seattle Kraken",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+    },
+    "venue": {
+      "name": "Nationwide Arena",
+      "city": "Columbus",
+      "state": "OH",
+      "country": "USA",
+      "summary": "Columbus, OH, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892951.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892951.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892951.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892951.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892951.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892948",
+    "slug": "toronto-maple-leafs-vs-new-jersey-devils-401892948",
+    "legacy_slug": "toronto-maple-leafs-vs-new-jersey-devils",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892948",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T00:30:00+00:00",
+    "end_at": "2026-12-18T04:30:00+00:00",
+    "broadcast": "Disney+ / ESPN+ / Hulu / Disney+/ESPN+/Hulu",
+    "home": {
+      "name": "New Jersey Devils",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+    },
+    "away": {
+      "name": "Toronto Maple Leafs",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+    },
+    "venue": {
+      "name": "Prudential Center",
+      "city": "Newark",
+      "state": "NJ",
+      "country": "USA",
+      "summary": "Newark, NJ, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892948.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892948.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892948.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892948.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892948.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892952",
+    "slug": "dallas-stars-vs-edmonton-oilers-401892952",
+    "legacy_slug": "dallas-stars-vs-edmonton-oilers",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892952",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T01:00:00+00:00",
+    "end_at": "2026-12-18T05:00:00+00:00",
+    "broadcast": "ESPN+ / Prime Video (Local)",
+    "home": {
+      "name": "Edmonton Oilers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+    },
+    "away": {
+      "name": "Dallas Stars",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+    },
+    "venue": {
+      "name": "Rogers Place",
+      "city": "Edmonton",
+      "state": "AB",
+      "country": "Canada",
+      "summary": "Edmonton, AB, Canada"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892952.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892952.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892952.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892952.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892952.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401892953",
+    "slug": "carolina-hurricanes-vs-utah-mammoth-401892953",
+    "legacy_slug": "carolina-hurricanes-vs-utah-mammoth",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401892953",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-18T02:00:00+00:00",
+    "end_at": "2026-12-18T06:00:00+00:00",
+    "broadcast": "ESPN+ / CARNHL / Utah 16 / Mammoth+",
+    "home": {
+      "name": "Utah Mammoth",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+    },
+    "away": {
+      "name": "Carolina Hurricanes",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+    },
+    "venue": {
+      "name": "Delta Center",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "country": "USA",
+      "summary": "Salt Lake City, UT, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401892953.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401892953.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892953.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401892953.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892953.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": [],
-    "timestamp": 1797565500.0
+    "timestamp": 1797601500.0
   }
 ]

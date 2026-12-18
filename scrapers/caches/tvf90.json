@@ -1,65 +1,394 @@
 {
-  "[Beisbol Colombiano] Vaqueros de Montería vs. Leones BBC | Disney+ (TVF90)": {
-    "source": "https://14.ftlly.com:443/disney61/mono.m3u8?token=9236fa197f02864180088175ab847293529a4161-ed-1797582603-1797564603",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/plus1.php?stream=disney61",
-    "timestamp": 1797565500.0,
-    "tvg-id": "Live.Event.us"
-  },
-  "[NBA] Denver Nuggets vs Atlanta Hawks | NBA (TVF90)": {
-    "source": "https://10.ftlly.com:443/nba03/mono.m3u8?token=97bfee70cd27afa5f19acabf8a00ffcefd8bb1ee-b3-1797582603-1797564603",
+  "[NBA] Brooklyn Nets vs Orlando Magic | NBA (TVF90)": {
+    "source": "https://14.ftlly.com:443/nba05/mono.m3u8?token=252d6bed0f0999971c0c75a698ececc500b3652d-4f-1797618603-1797600603",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://tvf90.com/1.php?stream=nba03",
-    "timestamp": 1797565500.0,
+    "refer": "https://tvf90.com/1.php?stream=nba05",
+    "timestamp": 1797601500.0,
     "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[NHL] Edmonton Oilers vs Dallas Stars | Disney+ (TVF90)": {
-    "source": "https://6.ftlly.com:443/disney31/mono.m3u8?token=af407065dafbc247786ea93c376ff0bfa1325683-22-1797582603-1797564603",
+  "[NBA] Toronto Raptors vs Golden State Warriors | NBA (TVF90)": {
+    "source": "https://10.ftlly.com:443/nba01/mono.m3u8?token=39d9ac0db2882957f06ae11c423c3bf14eb82602-17-1797618603-1797600603",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba01",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Milwaukee Bucks vs Phoenix Suns | NBA (TVF90)": {
+    "source": "https://1.ftlly.com:443/nba11/mono.m3u8?token=734dfe359bcc3951889917a3636a7580d3525bd6-c4-1797618603-1797600603",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba11",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | Disney+ (TVF90)": {
+    "source": "https://9.ftlly.com:443/disney14/mono.m3u8?token=301976a1d0ea056a2f1a787b0d0cb60d24818ced-82-1797618603-1797600603",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=disney14",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | NBA (TVF90)": {
+    "source": "https://13.ftlly.com:443/nba10/mono.m3u8?token=9e6e113ab8072987f810a6a84828ccac9600bb9c-10-1797618603-1797600603",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba10",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[Copa de Francia] Nice vs Toulouse | Win Sports (TVF90)": {
+    "source": "https://3.ftlly.com:443/winsports/mono.m3u8?token=a7fa1ba0113fa9ed5f2b04c72041aec5825ea41c-37-1797618603-1797600603",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/3.php?stream=winsports",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa de Francia] Nice vs Toulouse | Win Sports | OP2 (TVF90)": {
+    "source": "https://1.ftlly.com:443/winsports/mono.m3u8?token=327c31a7a1720fbc2bf90eae0f8de377ffcc5281-61-1797618603-1797600603",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/1.php?stream=winsports",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa de Francia] Nice vs Toulouse | Win Sports ┃OP3 (TVF90)": {
+    "source": "https://3.ftlly.com:443/winsports/mono.m3u8?token=24a2836f32965c5cabc6ac4a7924ae6afb88a8c6-43-1797618603-1797600603",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/2.php?stream=winsports",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa de Francia] Nice vs Toulouse | Win Sports | HD (TVF90)": {
+    "source": "https://9.ftlly.com:443/winsports/mono.m3u8?token=58f5be93d0d07ce457d3289972f54c7951ac7776-6b-1797618604-1797600604",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/hd.php?stream=winsports",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Eerste Divisie] De Graafschap vs Heracles | ESPN 3 NL (TVF90)": {
+    "source": "https://9.ftlly.com:443/espn3_nl/mono.m3u8?token=f04d99075c68f9958dcd9a72b680ef2fc1e102c4-a8-1797618604-1797600604",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/105.png",
+    "refer": "https://tvf90.com/1.php?stream=espn3_nl",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Live Event] Festive Friday | Disney+ (TVF90)": {
+    "source": "https://11.ftlly.com:443/disney61/mono.m3u8?token=99245470a03aef6cb47da6efa7f721aba0c48c0b-ba-1797618604-1797600604",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tvf90.com/plus1.php?stream=disney61",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Live Event] SCOTTISH OPEN 2026 | WORLD SNOOKER TOUR | CUARTOS DE FINAL | TNT Sports | hd. (TVF90)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tv-90.com/drm/tntsports1.php",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[NHL] Ottawa Senators vs Chicago Blackhawks | Disney+ (TVF90)": {
+    "source": "https://3.ftlly.com:443/disney15/mono.m3u8?token=f126cb5c29fedfc28f95ff33a5de6ea3422c55d6-bf-1797618604-1797600604",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "https://tvf90.com/plus1.php?stream=disney31",
-    "timestamp": 1797565500.0,
+    "refer": "https://tvf90.com/1.php?stream=disney15",
+    "timestamp": 1797601500.0,
     "tvg-id": "NHL.Hockey.Dummy.us"
   },
-  "[NFL] Los Angeles Chargers vs San Francisco 49ers | ESPN 5 (TVF90)": {
-    "source": "https://5.ftlly.com:443/espn5/mono.m3u8?token=5ee5948e0518c4fe1362c56abc4d119026601748-8e-1797582603-1797564603",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+  "[Copa del Mundo de Combinada Nórdica (FIS Nordic Combined World Cup)] Ramsau am Dachstein, Austria. | TNT Sports | 3 HD (TVF90)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tv-90.com/drm/tntsports3.php",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[2. Bundesliga] Nürnberg vs Osnabrück | Fox Sports 2 (TVF90)": {
+    "source": "https://6.ftlly.com:443/foxsports2/mono.m3u8?token=6738a11846976ae36bbb1413c86e46ef623949cc-ac-1797618604-1797600604",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",
+    "refer": "https://tvf90.com/3.php?stream=foxsports2",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[2. Bundesliga] Nürnberg vs Osnabrück | Disney+ (TVF90)": {
+    "source": "https://4.ftlly.com:443/disney2/mono.m3u8?token=83bc7b15df0191e5d84de1084229a6163a867027-a5-1797618604-1797600604",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",
+    "refer": "https://tvf90.com/1.php?stream=disney2",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[2. Bundesliga] Nürnberg vs Osnabrück | Fox Sports 2 | OP2 (TVF90)": {
+    "source": "https://4.ftlly.com:443/foxsports2/mono.m3u8?token=cfc817d33aaae49b52a45b4893d9bd6acd10f81b-2-1797618604-1797600604",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",
+    "refer": "https://tvf90.com/2.php?stream=foxsports2",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Lecce vs Internazionale | TNT Sports | 3 HD (TVF90)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tv-90.com/drm/tntsports3.php",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Lecce vs Internazionale | Disney+ (TVF90)": {
+    "source": "https://9.ftlly.com:443/disney7/mono.m3u8?token=e1b0d048aa97f65ee6b2a6c49310a56a28f9fb38-c3-1797618604-1797600604",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/1.php?stream=disney7",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Lecce vs Internazionale | ESPN 2 MX (TVF90)": {
+    "source": "https://11.ftlly.com:443/espn2mx/mono.m3u8?token=b2f18495a20a251058d9b38163bbcbe1943336cc-33-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/1.php?stream=espn2mx",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Championship] West Bromwich Albion vs Sheffield United | ESPN 5 (TVF90)": {
+    "source": "https://8.ftlly.com:443/espn5/mono.m3u8?token=ce6c1c94170c46edde95b353d5944173aec6b84b-e7-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
     "refer": "https://tvf90.com/1.php?stream=espn5",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NFL.Dummy.us"
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
   },
-  "[NFL] Los Angeles Chargers vs San Francisco 49ers | Disney+ (TVF90)": {
-    "source": "https://13.ftlly.com:443/disney33/mono.m3u8?token=5efef83e926fdf957c29146e0c6b1f8a5671f64c-4-1797582603-1797564603",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
-    "refer": "https://tvf90.com/plus1.php?stream=disney33",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NFL.Dummy.us"
-  },
-  "[NFL] Los Angeles Chargers vs San Francisco 49ers | ESPN 5 | OP2 (TVF90)": {
-    "source": "https://11.ftlly.com:443/espn5/mono.m3u8?token=d64a395cd73c0dc0eab160b804fd33b10b422311-b0-1797582603-1797564603",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+  "[Championship] West Bromwich Albion vs Sheffield United | ESPN 5 | OP2 (TVF90)": {
+    "source": "https://1.ftlly.com:443/espn5/mono.m3u8?token=6db12eeaa4bd23292704ecaa35e5fa6af6a094ad-ac-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
     "refer": "https://tvf90.com/2.php?stream=espn5",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NFL.Dummy.us"
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
   },
-  "[NFL] Los Angeles Chargers vs San Francisco 49ers | ESPN 5 | OP3 (TVF90)": {
-    "source": "https://7.ftlly.com:443/espn5/mono.m3u8?token=4f1b24f9d7c33d91f18a080c244c6de6980ca9fc-fb-1797582603-1797564603",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+  "[Championship] West Bromwich Albion vs Sheffield United | ESPN 5 | OP3 (TVF90)": {
+    "source": "https://1.ftlly.com:443/espn5/mono.m3u8?token=2c70aa02247189ff2069ee438fbf2e204d78b137-17-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
     "refer": "https://tvf90.com/3.php?stream=espn5",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NFL.Dummy.us"
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
   },
-  "[NFL] Los Angeles Chargers vs San Francisco 49ers | ESPN 5 | HD (TVF90)": {
-    "source": "https://13.ftlly.com:443/espn5/mono.m3u8?token=26760c47de5244b94b16159aba469a54f1b7714d-4c-1797582603-1797564603",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+  "[Championship] West Bromwich Albion vs Sheffield United | ESPN 5 | HD (TVF90)": {
+    "source": "https://4.ftlly.com:443/espn5/mono.m3u8?token=0ca7eb33055057f57fef1570b76f8437bad4d2f8-91-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
     "refer": "https://tvf90.com/hd.php?stream=espn5",
-    "timestamp": 1797565500.0,
-    "tvg-id": "NFL.Dummy.us"
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
   },
-  "[NHL] Utah Mammoth vs Carolina Hurricanes | Disney+ (TVF90)": {
-    "source": "https://6.ftlly.com:443/disney34/mono.m3u8?token=e1992b4e2eeb236cb848f211e7d9c9d887246b3f-2c-1797582603-1797564603",
+  "[Championship] West Bromwich Albion vs Sheffield United | Disney+ (TVF90)": {
+    "source": "https://3.ftlly.com:443/disney8/mono.m3u8?token=bf5f43a933dd1b02f5f333c1b8e81dfef15826a9-8f-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "https://tvf90.com/1.php?stream=disney8",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Championship] West Bromwich Albion vs Sheffield United | ESPN 4 MX (TVF90)": {
+    "source": "https://13.ftlly.com:443/espn4mx/mono.m3u8?token=ff4cf567504b3af07757fca9177965880195345f-7d-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "https://tvf90.com/1.php?stream=espn4mx",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[NBA] Washington Wizards vs New York Knicks | NBA (TVF90)": {
+    "source": "https://11.ftlly.com:443/nba02/mono.m3u8?token=0992c99ab03690150ccc38a39470a5ac623c8dd0-a4-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba02",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Detroit Pistons vs Cleveland Cavaliers | NBA (TVF90)": {
+    "source": "https://13.ftlly.com:443/nba04/mono.m3u8?token=14d3408acc09a10c544b84e0db202b99e9298f17-66-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba04",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Memphis Grizzlies vs Houston Rockets | NBA (TVF90)": {
+    "source": "https://10.ftlly.com:443/nba08/mono.m3u8?token=c78fb548bcf1b2359ad675177ee8192d47321c4f-2c-1797618605-1797600605",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/canal.php?stream=nba08",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] New Orleans Pelicans vs Sacramento Kings | NBA (TVF90)": {
+    "source": "https://9.ftlly.com:443/nba12/mono.m3u8?token=f9d9476769bf800a639a7868f2882c0f61044c0f-ce-1797618606-1797600606",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba12",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] San Antonio Spurs vs Chicago Bulls | NBA (TVF90)": {
+    "source": "https://11.ftlly.com:443/nba07/mono.m3u8?token=c65d57ec0aab24fc53b0fa2dffbb71a9d7a2de52-47-1797618606-1797600606",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba07",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[Eredivisie] Telstar vs Willem II | ESPN 2 NL (TVF90)": {
+    "source": "https://1.ftlly.com:443/espn2_nl/mono.m3u8?token=9a43d9cb0ca5f4cb32b2b2039b3c579740b23512-47-1797618606-1797600606",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://tvf90.com/canal.php?stream=espn2_nl",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[NHL] New York Rangers vs Nashville Predators | Disney+ (TVF90)": {
+    "source": "https://6.ftlly.com:443/disney12/mono.m3u8?token=da0a1041dd41bbd4b30628ba974d0c4ef2c7f6a3-4f-1797618606-1797600606",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "https://tvf90.com/plus1.php?stream=disney34",
-    "timestamp": 1797565500.0,
+    "refer": "https://tvf90.com/1.php?stream=disney12",
+    "timestamp": 1797601500.0,
     "tvg-id": "NHL.Hockey.Dummy.us"
+  },
+  "[IBSF WORLD CUP 2026 | BOBSLEIGH] MONOBOB FEMENINO | CORTINA, ITALIA | TNT Sports | 2HD (TVF90)": {
+    "source": null,
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://tv-90.com/drm/tntsports2.php",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Super Lig] Kasımpaşa vs Fenerbahçe | BeIN Sports Ñ (TVF90)": {
+    "source": "https://7.ftlly.com:443/beinsportes/mono.m3u8?token=c5fad6bc467a73f990b4ccc988540d281d727f68-ff-1797618606-1797600606",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
+    "refer": "https://tvf90.com/1.php?stream=beinsportes",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Super Lig] Kasımpaşa vs Fenerbahçe | Disney+ (TVF90)": {
+    "source": "https://10.ftlly.com:443/disney1/mono.m3u8?token=57279939c34299be0461f0c61fd1f3898b5b1d6b-2f-1797618606-1797600606",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
+    "refer": "https://tvf90.com/1.php?stream=disney1",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[2. Bundesliga] Energie Cottbus vs Holstein Kiel | Disney+ (TVF90)": {
+    "source": "https://5.ftlly.com:443/disney3/mono.m3u8?token=64ae4e6dd7259624973bc45162a2fa19d55e4fa0-e1-1797618606-1797600606",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",
+    "refer": "https://tvf90.com/1.php?stream=disney3",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Frosinone vs Lazio | ESPN 2 (TVF90)": {
+    "source": "https://10.ftlly.com:443/espn2/mono.m3u8?token=41ee251dd30486ad1b6f16cdd8ae2a0e83564279-79-1797618606-1797600606",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/1.php?stream=espn2",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Frosinone vs Lazio | ESPN 2 | OP2 (TVF90)": {
+    "source": "https://10.ftlly.com:443/espn2/mono.m3u8?token=73573ab6b73b6f8d0a6ce9cd3866f373fc5dba32-3b-1797618606-1797600606",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/2.php?stream=espn2",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Frosinone vs Lazio | ESPN 2 | OP3 (TVF90)": {
+    "source": "https://4.ftlly.com:443/espn2/mono.m3u8?token=634aa5da278eca5e163b4e8e19027203766e3368-95-1797618606-1797600606",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/3.php?stream=espn2",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Frosinone vs Lazio | ESPN 2 | HD (TVF90)": {
+    "source": "https://13.ftlly.com:443/espn2/mono.m3u8?token=2cb03711487251f30dbd192fc8f8a322af73b4fd-84-1797618606-1797600606",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn2",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Frosinone vs Lazio | Disney+ (TVF90)": {
+    "source": "https://5.ftlly.com:443/disney4/mono.m3u8?token=c36bf3fb42d9b0f2dc5ee1cae1d9ee6d90aca3b4-7b-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/1.php?stream=disney4",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Frosinone vs Lazio | ESPN 2 MX (TVF90)": {
+    "source": "https://8.ftlly.com:443/espn2mx/mono.m3u8?token=2cd2aba9d5ab3f7fda5cafa54682414805519583-fd-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/1.php?stream=espn2mx",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Frosinone vs Lazio | Universo (TVF90)": {
+    "source": "https://9.ftlly.com:443/universo/mono.m3u8?token=43d15b87d78c44c47c8577a3d5d4b29e85099683-d5-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/1.php?stream=universo",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Frosinone vs Lazio | Universo | HD (TVF90)": {
+    "source": "https://5.ftlly.com:443/universo/mono.m3u8?token=fbae100a7ca4457584ea354caf1a8814eb44f312-4b-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://tvf90.com/hd.php?stream=universo",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Bayern München vs Werder Bremen | ESPN (TVF90)": {
+    "source": "https://3.ftlly.com:443/espn/mono.m3u8?token=eaaa313fc17bb6fd5338eb53e3b7631acfbeaf97-8c-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://tvf90.com/canal.php?stream=espn",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Bayern München vs Werder Bremen | ESPN AR┃OP2 (TVF90)": {
+    "source": "https://6.ftlly.com:443/espn/mono.m3u8?token=c0856dfd18a10199da0bcf4c0954b238e7255c28-ec-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://tvf90.com/2.php?stream=espn",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Bayern München vs Werder Bremen | ESPN AR┃OP3 (TVF90)": {
+    "source": "https://11.ftlly.com:443/espn/mono.m3u8?token=502d9ba4bc23e208591a45e26625e5a872282954-d9-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://tvf90.com/3.php?stream=espn",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Bayern München vs Werder Bremen | Disney+ (TVF90)": {
+    "source": "https://5.ftlly.com:443/disney6/mono.m3u8?token=d1b6ef1a3d571830f7311cbf7bc8f6df929134f0-50-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://tvf90.com/1.php?stream=disney6",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Bayern München vs Werder Bremen | Sportv BR (TVF90)": {
+    "source": "https://7.ftlly.com:443/sportv/mono.m3u8?token=aaf228fbfdb92944395da31306a4d740e21343b8-56-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://tvf90.com/1.php?stream=sportv",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Bayern München vs Werder Bremen | Sportv BR HD (TVF90)": {
+    "source": "https://11.ftlly.com:443/sportv/mono.m3u8?token=8b32b4315ee51d148dbfdcb3db6eb540a4b93b23-13-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://tvf90.com/hd.php?stream=sportv",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Bayern München vs Werder Bremen | Universo (TVF90)": {
+    "source": "https://1.ftlly.com:443/universo/mono.m3u8?token=1efc944231bdad81b7907e4323a7c6fc091f13da-92-1797618607-1797600607",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://tvf90.com/1.php?stream=universo",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Bayern München vs Werder Bremen | Universo | HD (TVF90)": {
+    "source": "https://8.ftlly.com:443/universo/mono.m3u8?token=16be80e358200be74e7d7017fc1f2d41fae9fd70-6e-1797618608-1797600608",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://tvf90.com/hd.php?stream=universo",
+    "timestamp": 1797601500.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[NBA] Charlotte Hornets vs Oklahoma City Thunder | NBA (TVF90)": {
+    "source": "https://8.ftlly.com:443/nba03/mono.m3u8?token=94923fc73cc901a9d0e9c09475c956a84e2cbbd0-a6-1797618608-1797600608",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba03",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Miami Heat vs LA Clippers | NBA (TVF90)": {
+    "source": "https://11.ftlly.com:443/nba09/mono.m3u8?token=0741737190b301bc7277af2e43310ff9c53185bd-60-1797618608-1797600608",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba09",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Boston Celtics vs Utah Jazz | NBA (TVF90)": {
+    "source": "https://10.ftlly.com:443/nba06/mono.m3u8?token=a1daa1d5d141f89eac7fe9bf5ee34ee77b6c542e-41-1797618608-1797600608",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba06",
+    "timestamp": 1797601500.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   }
 }
