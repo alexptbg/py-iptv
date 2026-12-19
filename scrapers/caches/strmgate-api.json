@@ -58,7 +58,7 @@
     "sport": "nhl",
     "sport_label": "NHL",
     "league": "NHL",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T00:00:00+00:00",
     "end_at": "2026-12-19T04:00:00+00:00",
@@ -106,7 +106,7 @@
     "sport": "nhl",
     "sport_label": "NHL",
     "league": "NHL",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T00:00:00+00:00",
     "end_at": "2026-12-19T04:00:00+00:00",
@@ -154,7 +154,7 @@
     "sport": "nhl",
     "sport_label": "NHL",
     "league": "NHL",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T00:00:00+00:00",
     "end_at": "2026-12-19T04:00:00+00:00",
@@ -202,7 +202,7 @@
     "sport": "nhl",
     "sport_label": "NHL",
     "league": "NHL",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T00:30:00+00:00",
     "end_at": "2026-12-19T04:30:00+00:00",
@@ -250,7 +250,7 @@
     "sport": "nhl",
     "sport_label": "NHL",
     "league": "NHL",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T01:00:00+00:00",
     "end_at": "2026-12-19T05:00:00+00:00",
@@ -298,7 +298,7 @@
     "sport": "nhl",
     "sport_label": "NHL",
     "league": "NHL",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T02:00:00+00:00",
     "end_at": "2026-12-19T06:00:00+00:00",
@@ -346,7 +346,7 @@
     "sport": "nhl",
     "sport_label": "NHL",
     "league": "NHL",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T03:00:00+00:00",
     "end_at": "2026-12-19T07:00:00+00:00",
@@ -380,6 +380,582 @@
       "available": true,
       "url": "https://embedme.st/play/game-401892960.php",
       "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401892960.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910133",
+    "slug": "oklahoma-city-thunder-vs-charlotte-hornets-401910133",
+    "legacy_slug": "oklahoma-city-thunder-vs-charlotte-hornets",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910133",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T00:00:00+00:00",
+    "end_at": "2026-12-19T04:00:00+00:00",
+    "broadcast": "KSBI / Thunder App",
+    "home": {
+      "name": "Charlotte Hornets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+    },
+    "away": {
+      "name": "Oklahoma City Thunder",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+    },
+    "venue": {
+      "name": "Spectrum Center",
+      "city": "Charlotte",
+      "state": "NC",
+      "country": "",
+      "summary": "Charlotte, NC"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910133.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910133.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910133.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910133.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910133.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910135",
+    "slug": "new-york-knicks-vs-washington-wizards-401910135",
+    "legacy_slug": "new-york-knicks-vs-washington-wizards",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910135",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T00:00:00+00:00",
+    "end_at": "2026-12-19T04:00:00+00:00",
+    "broadcast": "MNMT",
+    "home": {
+      "name": "Washington Wizards",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+    },
+    "away": {
+      "name": "New York Knicks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+    },
+    "venue": {
+      "name": "Capital One Arena",
+      "city": "Washington",
+      "state": "DC",
+      "country": "",
+      "summary": "Washington, DC"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910135.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910135.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910135.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910135.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910135.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910139",
+    "slug": "golden-state-warriors-vs-toronto-raptors-401910139",
+    "legacy_slug": "golden-state-warriors-vs-toronto-raptors",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910139",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T00:00:00+00:00",
+    "end_at": "2026-12-19T04:00:00+00:00",
+    "broadcast": "Prime Video",
+    "home": {
+      "name": "Toronto Raptors",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+    },
+    "away": {
+      "name": "Golden State Warriors",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+    },
+    "venue": {
+      "name": "Scotiabank Arena",
+      "city": "Toronto",
+      "state": "ON",
+      "country": "",
+      "summary": "Toronto, ON"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910139.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910139.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910139.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910139.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910139.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910136",
+    "slug": "utah-jazz-vs-boston-celtics-401910136",
+    "legacy_slug": "utah-jazz-vs-boston-celtics",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910136",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T00:30:00+00:00",
+    "end_at": "2026-12-19T04:30:00+00:00",
+    "broadcast": "KJZZ-TV / Jazz+",
+    "home": {
+      "name": "Boston Celtics",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+    },
+    "away": {
+      "name": "Utah Jazz",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+    },
+    "venue": {
+      "name": "TD Garden",
+      "city": "Boston",
+      "state": "MA",
+      "country": "",
+      "summary": "Boston, MA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910136.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910136.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910136.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910136.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910136.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910137",
+    "slug": "orlando-magic-vs-brooklyn-nets-401910137",
+    "legacy_slug": "orlando-magic-vs-brooklyn-nets",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910137",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T00:30:00+00:00",
+    "end_at": "2026-12-19T04:30:00+00:00",
+    "broadcast": "DAZN (YES)",
+    "home": {
+      "name": "Brooklyn Nets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+    },
+    "away": {
+      "name": "Orlando Magic",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+    },
+    "venue": {
+      "name": "Barclays Center",
+      "city": "Brooklyn",
+      "state": "NY",
+      "country": "",
+      "summary": "Brooklyn, NY"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910137.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910137.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910137.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910137.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910137.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910138",
+    "slug": "cleveland-cavaliers-vs-detroit-pistons-401910138",
+    "legacy_slug": "cleveland-cavaliers-vs-detroit-pistons",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910138",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T00:30:00+00:00",
+    "end_at": "2026-12-19T04:30:00+00:00",
+    "broadcast": "",
+    "home": {
+      "name": "Detroit Pistons",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+    },
+    "away": {
+      "name": "Cleveland Cavaliers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+    },
+    "venue": {
+      "name": "Little Caesars Arena",
+      "city": "Detroit",
+      "state": "MI",
+      "country": "",
+      "summary": "Detroit, MI"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910138.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910138.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910138.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910138.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910138.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910134",
+    "slug": "la-clippers-vs-miami-heat-401910134",
+    "legacy_slug": "la-clippers-vs-miami-heat",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910134",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T01:00:00+00:00",
+    "end_at": "2026-12-19T05:00:00+00:00",
+    "broadcast": "ClipperVision",
+    "home": {
+      "name": "Miami Heat",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+    },
+    "away": {
+      "name": "LA Clippers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+    },
+    "venue": {
+      "name": "Kaseya Center",
+      "city": "Miami",
+      "state": "FL",
+      "country": "",
+      "summary": "Miami, FL"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910134.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910134.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910134.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910134.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910134.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910140",
+    "slug": "houston-rockets-vs-memphis-grizzlies-401910140",
+    "legacy_slug": "houston-rockets-vs-memphis-grizzlies",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910140",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T01:00:00+00:00",
+    "end_at": "2026-12-19T05:00:00+00:00",
+    "broadcast": "DAZN MEM",
+    "home": {
+      "name": "Memphis Grizzlies",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+    },
+    "away": {
+      "name": "Houston Rockets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+    },
+    "venue": {
+      "name": "FedExForum",
+      "city": "Memphis",
+      "state": "TN",
+      "country": "",
+      "summary": "Memphis, TN"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910140.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910140.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910140.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910140.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910140.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910141",
+    "slug": "phoenix-suns-vs-milwaukee-bucks-401910141",
+    "legacy_slug": "phoenix-suns-vs-milwaukee-bucks",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910141",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T01:00:00+00:00",
+    "end_at": "2026-12-19T05:00:00+00:00",
+    "broadcast": "Suns Live / Arizona's Family 3TV / MyMi / Bucks App",
+    "home": {
+      "name": "Milwaukee Bucks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+    },
+    "away": {
+      "name": "Phoenix Suns",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+    },
+    "venue": {
+      "name": "Fiserv Forum",
+      "city": "Milwaukee",
+      "state": "WI",
+      "country": "",
+      "summary": "Milwaukee, WI"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910141.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910141.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910141.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910141.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910141.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910142",
+    "slug": "los-angeles-lakers-vs-minnesota-timberwolves-401910142",
+    "legacy_slug": "los-angeles-lakers-vs-minnesota-timberwolves",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910142",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T01:00:00+00:00",
+    "end_at": "2026-12-19T05:00:00+00:00",
+    "broadcast": "Spectrum Sports Net / Spectrum Sports Net +",
+    "home": {
+      "name": "Minnesota Timberwolves",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+    },
+    "away": {
+      "name": "Los Angeles Lakers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+    },
+    "venue": {
+      "name": "Target Center",
+      "city": "Minneapolis",
+      "state": "MN",
+      "country": "",
+      "summary": "Minneapolis, MN"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910142.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910142.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910142.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910142.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910142.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910143",
+    "slug": "sacramento-kings-vs-new-orleans-pelicans-401910143",
+    "legacy_slug": "sacramento-kings-vs-new-orleans-pelicans",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910143",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T01:00:00+00:00",
+    "end_at": "2026-12-19T05:00:00+00:00",
+    "broadcast": "GCSEN / Pelicans.com",
+    "home": {
+      "name": "New Orleans Pelicans",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+    },
+    "away": {
+      "name": "Sacramento Kings",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+    },
+    "venue": {
+      "name": "Smoothie King Center",
+      "city": "New Orleans",
+      "state": "LA",
+      "country": "",
+      "summary": "New Orleans, LA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910143.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910143.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910143.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910143.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910143.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401910144",
+    "slug": "chicago-bulls-vs-san-antonio-spurs-401910144",
+    "legacy_slug": "chicago-bulls-vs-san-antonio-spurs",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401910144",
+    "remote_node": "usa",
+    "sport": "nba",
+    "sport_label": "NBA",
+    "league": "NBA",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-19T01:00:00+00:00",
+    "end_at": "2026-12-19T05:00:00+00:00",
+    "broadcast": "DAZN SAS",
+    "home": {
+      "name": "San Antonio Spurs",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+    },
+    "away": {
+      "name": "Chicago Bulls",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+    },
+    "venue": {
+      "name": "Frost Bank Center",
+      "city": "San Antonio",
+      "state": "TX",
+      "country": "",
+      "summary": "San Antonio, TX"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401910144.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401910144.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910144.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401910144.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910144.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
@@ -2266,7 +2842,7 @@
     "sport": "soccer",
     "sport_label": "Soccer",
     "league": "MLS",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T02:00:00+00:00",
     "end_at": "2026-12-19T06:00:00+00:00",
@@ -2314,7 +2890,7 @@
     "sport": "soccer",
     "sport_label": "Soccer",
     "league": "FRA_COUPE_DE_FRANCE",
-    "status": "upcoming",
+    "status": "live",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T12:00:00+00:00",
     "end_at": "2026-12-19T16:00:00+00:00",
@@ -2362,7 +2938,7 @@
     "sport": "soccer",
     "sport_label": "Soccer",
     "league": "Premier League",
-    "status": "upcoming",
+    "status": "live",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T12:30:00+00:00",
     "end_at": "2026-12-19T16:30:00+00:00",
@@ -2410,7 +2986,7 @@
     "sport": "soccer",
     "sport_label": "Soccer",
     "league": "La Liga",
-    "status": "upcoming",
+    "status": "live",
     "raw_status": "scheduled",
     "start_at": "2026-12-19T13:00:00+00:00",
     "end_at": "2026-12-19T17:00:00+00:00",
@@ -5037,583 +5613,7 @@
       "url": "https://embedme.st/play/game-soccer_401937580.php",
       "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401937580.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
-    "aliases": []
-  },
-  {
-    "id": "401910133",
-    "slug": "oklahoma-city-thunder-vs-charlotte-hornets-401910133",
-    "legacy_slug": "oklahoma-city-thunder-vs-charlotte-hornets",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910133",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T00:00:00+00:00",
-    "end_at": "2026-12-19T04:00:00+00:00",
-    "broadcast": "KSBI / Thunder App",
-    "home": {
-      "name": "Charlotte Hornets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
-    },
-    "away": {
-      "name": "Oklahoma City Thunder",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
-    },
-    "venue": {
-      "name": "Spectrum Center",
-      "city": "Charlotte",
-      "state": "NC",
-      "country": "",
-      "summary": "Charlotte, NC"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910133.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910133.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910133.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910133.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910133.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910135",
-    "slug": "new-york-knicks-vs-washington-wizards-401910135",
-    "legacy_slug": "new-york-knicks-vs-washington-wizards",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910135",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T00:00:00+00:00",
-    "end_at": "2026-12-19T04:00:00+00:00",
-    "broadcast": "MNMT",
-    "home": {
-      "name": "Washington Wizards",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
-    },
-    "away": {
-      "name": "New York Knicks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
-    },
-    "venue": {
-      "name": "Capital One Arena",
-      "city": "Washington",
-      "state": "DC",
-      "country": "",
-      "summary": "Washington, DC"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910135.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910135.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910135.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910135.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910135.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910139",
-    "slug": "golden-state-warriors-vs-toronto-raptors-401910139",
-    "legacy_slug": "golden-state-warriors-vs-toronto-raptors",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910139",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T00:00:00+00:00",
-    "end_at": "2026-12-19T04:00:00+00:00",
-    "broadcast": "Prime Video",
-    "home": {
-      "name": "Toronto Raptors",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
-    },
-    "away": {
-      "name": "Golden State Warriors",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
-    },
-    "venue": {
-      "name": "Scotiabank Arena",
-      "city": "Toronto",
-      "state": "ON",
-      "country": "",
-      "summary": "Toronto, ON"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910139.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910139.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910139.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910139.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910139.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910136",
-    "slug": "utah-jazz-vs-boston-celtics-401910136",
-    "legacy_slug": "utah-jazz-vs-boston-celtics",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910136",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T00:30:00+00:00",
-    "end_at": "2026-12-19T04:30:00+00:00",
-    "broadcast": "KJZZ-TV / Jazz+",
-    "home": {
-      "name": "Boston Celtics",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
-    },
-    "away": {
-      "name": "Utah Jazz",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
-    },
-    "venue": {
-      "name": "TD Garden",
-      "city": "Boston",
-      "state": "MA",
-      "country": "",
-      "summary": "Boston, MA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910136.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910136.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910136.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910136.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910136.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910137",
-    "slug": "orlando-magic-vs-brooklyn-nets-401910137",
-    "legacy_slug": "orlando-magic-vs-brooklyn-nets",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910137",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T00:30:00+00:00",
-    "end_at": "2026-12-19T04:30:00+00:00",
-    "broadcast": "DAZN (YES)",
-    "home": {
-      "name": "Brooklyn Nets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
-    },
-    "away": {
-      "name": "Orlando Magic",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
-    },
-    "venue": {
-      "name": "Barclays Center",
-      "city": "Brooklyn",
-      "state": "NY",
-      "country": "",
-      "summary": "Brooklyn, NY"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910137.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910137.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910137.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910137.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910137.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910138",
-    "slug": "cleveland-cavaliers-vs-detroit-pistons-401910138",
-    "legacy_slug": "cleveland-cavaliers-vs-detroit-pistons",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910138",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T00:30:00+00:00",
-    "end_at": "2026-12-19T04:30:00+00:00",
-    "broadcast": "",
-    "home": {
-      "name": "Detroit Pistons",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-    },
-    "away": {
-      "name": "Cleveland Cavaliers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
-    },
-    "venue": {
-      "name": "Little Caesars Arena",
-      "city": "Detroit",
-      "state": "MI",
-      "country": "",
-      "summary": "Detroit, MI"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910138.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910138.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910138.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910138.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910138.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910134",
-    "slug": "la-clippers-vs-miami-heat-401910134",
-    "legacy_slug": "la-clippers-vs-miami-heat",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910134",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T01:00:00+00:00",
-    "end_at": "2026-12-19T05:00:00+00:00",
-    "broadcast": "ClipperVision",
-    "home": {
-      "name": "Miami Heat",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
-    },
-    "away": {
-      "name": "LA Clippers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
-    },
-    "venue": {
-      "name": "Kaseya Center",
-      "city": "Miami",
-      "state": "FL",
-      "country": "",
-      "summary": "Miami, FL"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910134.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910134.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910134.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910134.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910134.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910140",
-    "slug": "houston-rockets-vs-memphis-grizzlies-401910140",
-    "legacy_slug": "houston-rockets-vs-memphis-grizzlies",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910140",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T01:00:00+00:00",
-    "end_at": "2026-12-19T05:00:00+00:00",
-    "broadcast": "DAZN MEM",
-    "home": {
-      "name": "Memphis Grizzlies",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-    },
-    "away": {
-      "name": "Houston Rockets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
-    },
-    "venue": {
-      "name": "FedExForum",
-      "city": "Memphis",
-      "state": "TN",
-      "country": "",
-      "summary": "Memphis, TN"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910140.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910140.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910140.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910140.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910140.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910141",
-    "slug": "phoenix-suns-vs-milwaukee-bucks-401910141",
-    "legacy_slug": "phoenix-suns-vs-milwaukee-bucks",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910141",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T01:00:00+00:00",
-    "end_at": "2026-12-19T05:00:00+00:00",
-    "broadcast": "Suns Live / Arizona's Family 3TV / MyMi / Bucks App",
-    "home": {
-      "name": "Milwaukee Bucks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
-    },
-    "away": {
-      "name": "Phoenix Suns",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
-    },
-    "venue": {
-      "name": "Fiserv Forum",
-      "city": "Milwaukee",
-      "state": "WI",
-      "country": "",
-      "summary": "Milwaukee, WI"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910141.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910141.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910141.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910141.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910141.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910142",
-    "slug": "los-angeles-lakers-vs-minnesota-timberwolves-401910142",
-    "legacy_slug": "los-angeles-lakers-vs-minnesota-timberwolves",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910142",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T01:00:00+00:00",
-    "end_at": "2026-12-19T05:00:00+00:00",
-    "broadcast": "Spectrum Sports Net / Spectrum Sports Net +",
-    "home": {
-      "name": "Minnesota Timberwolves",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
-    },
-    "away": {
-      "name": "Los Angeles Lakers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
-    },
-    "venue": {
-      "name": "Target Center",
-      "city": "Minneapolis",
-      "state": "MN",
-      "country": "",
-      "summary": "Minneapolis, MN"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910142.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910142.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910142.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910142.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910142.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910143",
-    "slug": "sacramento-kings-vs-new-orleans-pelicans-401910143",
-    "legacy_slug": "sacramento-kings-vs-new-orleans-pelicans",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910143",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T01:00:00+00:00",
-    "end_at": "2026-12-19T05:00:00+00:00",
-    "broadcast": "GCSEN / Pelicans.com",
-    "home": {
-      "name": "New Orleans Pelicans",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
-    },
-    "away": {
-      "name": "Sacramento Kings",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
-    },
-    "venue": {
-      "name": "Smoothie King Center",
-      "city": "New Orleans",
-      "state": "LA",
-      "country": "",
-      "summary": "New Orleans, LA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910143.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910143.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910143.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910143.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910143.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401910144",
-    "slug": "chicago-bulls-vs-san-antonio-spurs-401910144",
-    "legacy_slug": "chicago-bulls-vs-san-antonio-spurs",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401910144",
-    "remote_node": "usa",
-    "sport": "nba",
-    "sport_label": "NBA",
-    "league": "NBA",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-19T01:00:00+00:00",
-    "end_at": "2026-12-19T05:00:00+00:00",
-    "broadcast": "DAZN SAS",
-    "home": {
-      "name": "San Antonio Spurs",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-    },
-    "away": {
-      "name": "Chicago Bulls",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
-    },
-    "venue": {
-      "name": "Frost Bank Center",
-      "city": "San Antonio",
-      "state": "TX",
-      "country": "",
-      "summary": "San Antonio, TX"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401910144.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401910144.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910144.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401910144.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401910144.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
     "aliases": [],
-    "timestamp": 1797651900.0
+    "timestamp": 1797687900.0
   }
 ]
