@@ -1110,12 +1110,6 @@
     "logo": "https://logos.json.schedulesdirect.org/stationLogos/s30017_dark_360w_270h.png"
   },
   {
-    "name": "[2. Bundesliga] Darmstadt 98 vs Greuther Fürth | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=6074cf220b0c180a0cb0a482098fb86e5e7ae531-b9-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png"
-  },
-  {
     "name": "[2. Bundesliga] Hannover 96 vs 1. FC Kaiserslautern | Disney+ (TVF90)",
     "url": "https://13.ftlly.com:443/disney3/mono.m3u8?token=6c7cc9d752ea9f5e6122adb283b057a62738b4df-4a-1797791407-1797773407",
     "group": "Live Events",
@@ -1130,18 +1124,6 @@
   {
     "name": "[2. Bundesliga] Hannover 96 vs 1. FC Kaiserslautern | Fox Sports | OP2 (TVF90)",
     "url": "https://13.ftlly.com:443/foxsports/mono.m3u8?token=4c90f5c4b9422e8d889f02e6f1db9633513bd193-10-1797791407-1797773407",
-    "group": "Live Events",
-    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png"
-  },
-  {
-    "name": "[2. Bundesliga] Hannover 96 vs Kaiserslautern | FOX Sports AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=b53e1740d05a98eb456f1985ea3867a2d0ec579f-2d-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png"
-  },
-  {
-    "name": "[2. Bundesliga] Heidenheim vs Eintracht Braunschweig | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=a021d329effa3b9cc8adabcc376cd992cdae61ad-22-1797801304-1797747304",
     "group": "Live Events",
     "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png"
   },
@@ -1183,55 +1165,61 @@
   },
   {
     "name": "[Adiós Apache] Despedida de Carlos Tévez | ESPN (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn/index.m3u8?token=a9bd4c472cfb7f6959275250cfb6fa5b87b3bdb3-a7-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/espn/index.m3u8?token=2ade3a94c18ae755d99686377aba1845021ca742-e5-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
     "name": "[Adiós Apache] Despedida de Carlos Tévez | ESPN AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?token=0df8d15f2439f1c6e72a2421bf86a13f6f3e708c-13-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?token=94723c036f6b76e22cb08a62f0008ce1c403337b-ef-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[Alpine Skiing] Alpine Skiing World Cup (FAWA)",
-    "url": "http://193.47.62.50/hls/LLLLAAAAAQ.m3u8",
+    "name": "[Basketball Greece League] Panathinaikos vs Doxa Lefkadas (FAWA)",
+    "url": "http://193.47.62.50/hls/I666.m3u8",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[Alpine Skiing] Ski Classic World Cup (FAWA)",
-    "url": "http://193.47.62.50/hls/LLLLAAAAAQQ.m3u8",
+    "name": "[Belgium Challenger Pro League] Lierse vs Genk U23 (FAWA)",
+    "url": "http://193.47.62.50/hls/I666QQQQ.m3u8",
     "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
+    "logo": "https://contentful-asset-proxy.sd.indazn.com/vhp9jnid12wf/2zjU9OgUHSaFEE48DfzaQS/301815d826b3b3b3ffbe48edfbd1be6b/Challenger_Pro_League-modified.png"
   },
   {
-    "name": "[Azerbaijan Premier League] Neftci Baku vs Gabala (FAWA)",
-    "url": "http://193.47.62.50/hls/ZIII.m3u8",
-    "group": "Live Events",
-    "logo": "https://gfr1.b-cdn.net/GFR%20League%20Logos/Azerbaijan%20Premier%20League.png"
-  },
-  {
-    "name": "[Belgium Pro League] Standard Liege vs RSC Anderlecht 1 (FAWA)",
-    "url": "http://193.47.62.50/hls/EBBB.m3u8",
+    "name": "[Belgium Pro League] Royale Union SG vs Club Brugge 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AAAAQQQQA.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/6.png"
   },
   {
-    "name": "[Belgium Pro League] Standard Liege vs RSC Anderlecht 2 (FAWA)",
-    "url": "https://pullal-ibo.njyg56.com/live/sd-6MwdqQkWGMQmccLTPU.m3u8?auth_key=1798115418-0-0-a74e71b4a6c4bb473af8ca92ab85d539",
+    "name": "[Belgium Pro League] Royale Union SG vs Club Brugge 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MwdqQkWFnSZZQwi62.m3u8?auth_key=1798133537-0-0-19dccce1d1f5aed7bd426b984f909203",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/6.png"
   },
   {
-    "name": "[Bosnia and Herzegovina Premier League] Velez Mostar vs Borac Banja Luka (FAWA)",
-    "url": "http://193.47.62.41/hls/QYYYAA.m3u8",
+    "name": "[Belgium Pro League] Westerlo vs Gent 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/I666QQQQQ.m3u8",
     "group": "Live Events",
-    "logo": "https://files.catbox.moe/y1cmex.png"
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/6.png"
   },
   {
-    "name": "[Boxeo] Adrián Curiel vs Pedro Guevara | ESPN 2 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=0524cafa42239ed72636666834d6b26c336d4160-d7-1797801308-1797747308",
+    "name": "[Belgium Pro League] Westerlo vs Gent 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MwdqQkWGKDHk8WYEa.m3u8?auth_key=1798136281-0-0-c7624d34b80ed4738a3509f0636fcdba",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/6.png"
+  },
+  {
+    "name": "[Boxing] Boxing : Miller vs Yoka (FAWA)",
+    "url": "http://193.47.62.50/hls/LOLOLOLOLO.m3u8",
+    "group": "Live Events",
+    "logo": "https://files.catbox.moe/jd3pxq.png"
+  },
+  {
+    "name": "[Boxing] Miller vs Yoka (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63069/load-playlist",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
@@ -1278,18 +1266,6 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
   },
   {
-    "name": "[Bundesliga] Freiburg vs Stuttgart | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney11/index.m3u8?token=d8661aa7b7584d8e2fd1d96a35eb476ac01f2500-89-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
-  },
-  {
-    "name": "[Bundesliga] Freiburg vs Stuttgart | ESPN 5 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=dd5a1f61e1503861ed72d1323b8b7aa07b65365f-ce-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
-  },
-  {
     "name": "[Bundesliga] Friburgo vs Stuttgart | Disney+ (TVF90)",
     "url": "https://1.ftlly.com:443/disney13/mono.m3u8?token=21665415bb955a7c58e7f79e75dd2b74ee17092b-fe-1797791405-1797773405",
     "group": "Live Events",
@@ -1327,7 +1303,7 @@
   },
   {
     "name": "[Bundesliga] Schalke 04 vs Borussia Mönchengladbach | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney19/index.m3u8?token=7c1b1f7578bc24483434ab07bfef4b46077584ba-69-1797801304-1797747304",
+    "url": "https://khala.futvivosk.com/global/disney19/index.m3u8?token=be132bd35fe8f84eff0ece0928cfe9ce855828ad-ff-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
   },
@@ -1351,7 +1327,7 @@
   },
   {
     "name": "[Bundesliga] Union Berlin vs Hoffenheim | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney16/index.m3u8?token=dd70f2f038ceab83bedff9b58cf2d310dc02f499-b5-1797801304-1797747304",
+    "url": "https://khala.futvivosk.com/global/disney16/index.m3u8?token=b5c33c375ff6e614b5d89729f56f63ff1a511745-0c-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
   },
@@ -1374,14 +1350,32 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
   },
   {
-    "name": "[Copa de Francia] Castanet vs Olympique Marseille 1 (STRM85X)",
-    "url": "https://99.envivos85x.beer/winsports/mono.m3u8?token=2868eea79c6b6a03e7067c56104ee0b05db42d7a-17-1797791428-1797773428",
+    "name": "[CAF Champions League] Wiliete vs Nouadhibou (FAWA)",
+    "url": "http://193.47.62.50/hls/K444AAAAAQ.m3u8",
     "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2391.png"
   },
   {
-    "name": "[Copa de Francia] Castanet vs Olympique Marsella | Win Sports (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/winsports/index.m3u8?token=14975165aafb59448c05e9633f975d1c3b14ff37-ec-1797801306-1797747306",
+    "name": "[CAF Confederation Cup] Al Ahly vs Raja Casablanca (FAWA)",
+    "url": "http://193.47.62.50/hls/K444AAA.m3u8",
+    "group": "Live Events",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/9/97/CAFCCOr.png/revision/latest"
+  },
+  {
+    "name": "[CAF Confederation Cup] Real Bamako vs Black Bulls (FAWA)",
+    "url": "http://193.47.62.50/hls/K444AAAA.m3u8",
+    "group": "Live Events",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/9/97/CAFCCOr.png/revision/latest"
+  },
+  {
+    "name": "[CAF Confederation Cup] USM Alger vs CS Sfaxien (FAWA)",
+    "url": "http://193.47.62.50/hls/I666QQQQQAAA.m3u8",
+    "group": "Live Events",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/9/97/CAFCCOr.png/revision/latest"
+  },
+  {
+    "name": "[Copa de Francia] Castanet vs Olympique Marseille 1 (STRM85X)",
+    "url": "https://99.envivos85x.beer/winsports/mono.m3u8?token=2868eea79c6b6a03e7067c56104ee0b05db42d7a-17-1797791428-1797773428",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
@@ -1411,13 +1405,13 @@
   },
   {
     "name": "[Copa de Francia] RC Lens vs Reipertswiller | Win Sports + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?token=e2e379a31f8a8a0251a43f5f5286df2df614fcbe-9a-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?token=b6e98ebec443b1ebc11e5f454239ef191057f160-c2-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
     "name": "[Copa de Francia] Riviera FC vs AS Monaco | Win Sports + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?token=91e90f789fc800b5658d17bbd1de6b969344619f-72-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?token=4f9d9237a2022a7e6877736694e70813828111d2-3e-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
@@ -1435,67 +1429,19 @@
   },
   {
     "name": "[Copa de la Reina] Logroño United vs FC Barcelona | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney21/index.m3u8?token=d921698f32d5335b9b5c8a70a03e8fb2dc13f915-1e-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/disney21/index.m3u8?token=f5828736ee64b45ad1d630745aa59bf07fbe944d-57-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/1/14/Logo_Copa_de_la_Reina_2021.png"
   },
   {
-    "name": "[Coupe de France] Lyon vs Nancy (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFF.m3u8",
+    "name": "[Coupe de France] Riviera vs AS Monaco (FAWA)",
+    "url": "http://193.47.62.50/hls/K444AAAAAQQQQ.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/182.png"
   },
   {
-    "name": "[Coupe de France] Lyon vs Nancy | Main Feed (FUTBOLX)",
-    "url": "https://ji.futbolx.ryzn.pro/lyon/index.m3u8?token=f6d3300135000a773cdd3795fb864fb0378efaee-b90e2e106fd5c8cb09d35d10deae68aa-1797788705-1797774005&remote=77.77.42.18",
-    "group": "Live Events",
-    "logo": "https://imgsharehub.com/i/2fjqf6ru.webp"
-  },
-  {
-    "name": "[Coupe de France] Paris FC vs Sochaux (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFA.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/182.png"
-  },
-  {
-    "name": "[Coupe de France] Sable vs Rennes (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFAA.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/182.png"
-  },
-  {
-    "name": "[Coupe de France] US Castanet vs Marseille (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFAAA.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/182.png"
-  },
-  {
-    "name": "[Coupe de France] US Castanet vs Marseille | Main Feed (FUTBOLX)",
-    "url": "https://ji.futbolx.ryzn.pro/mar/index.m3u8?token=6be3dc7f227c7847ae108670b524e5132fadbf47-33fdd1d84de807fc7a061bd87f4dd947-1797788705-1797774005&remote=77.77.42.18",
-    "group": "Live Events",
-    "logo": "https://imgsharehub.com/i/krq02b4n.webp"
-  },
-  {
-    "name": "[Coupe de France] Valenciennes vs Lille (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFAAAA.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/182.png"
-  },
-  {
-    "name": "[Cricket] South Africa vs England (FAWA)",
-    "url": "http://193.47.62.44/hls/KKKKA.m3u8",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/rwd8mv.png"
-  },
-  {
-    "name": "[Croatia 1 HNL] Dinamo Zagreb vs Hajduk Split (FAWA)",
-    "url": "http://193.47.62.50/hls/RPPP.m3u8",
-    "group": "Live Events",
-    "logo": "https://1000logos.net/wp-content/uploads/2022/01/Prva-Hrvatska-Nogometna-Liga-logo-1992.png"
-  },
-  {
-    "name": "[Cyprus League] AEK Larnaca vs Nea Salamis (FAWA)",
-    "url": "http://193.47.62.50/hls/EBBBAAAAQQ.m3u8",
+    "name": "[Cyprus League] AEL Limassol vs APOEL (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AAAX.m3u8",
     "group": "Live Events",
     "logo": "https://assets.football-logos.cc/logos/cyprus/1500x1500/cypriot-first-division.5509f999.png"
   },
@@ -1506,92 +1452,50 @@
     "logo": "https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png"
   },
   {
-    "name": "[Dutch Eredivisie] Feyenoord vs FC Twente 1 (FAWA)",
-    "url": "http://193.47.62.50/hls/ZIIIAAAA.m3u8",
+    "name": "[Dutch Eredivisie] GA Eagles vs Ajax 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/VYYYAAAAQQQQX.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
   },
   {
-    "name": "[Dutch Eredivisie] Feyenoord vs FC Twente 2 (FAWA)",
-    "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4552293_gqzm.m3u8?auth_key=1797776937-0-0-bd0cacb97de69c172759e0bfd0ef9d07&token=1f4360f1c132fef4&device=4&platform=rrty",
+    "name": "[Dutch Eredivisie] GA Eagles vs Ajax 2 (FAWA)",
+    "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4552294_gqzm.m3u8?auth_key=1797788598-0-0-920c3160bf0070149ce6af87ebae2df8&token=a110ce58f80f42cb&device=4&platform=rrty",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
   },
   {
-    "name": "[Dutch Eredivisie] SC Cambuur vs FC Groningen (FAWA)",
-    "url": "http://193.47.62.50/hls/ZIIIAAA.m3u8",
+    "name": "[Dutch Eredivisie] PSV vs PEC Zwolle (FAWA)",
+    "url": "http://193.47.62.50/hls/I666QQQQQAAAA.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
   },
   {
-    "name": "[English League Two] Colchester United vs Fleetwood (FAWA)",
-    "url": "http://193.47.62.50/hls/EBBBAAAAQQQ.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png"
-  },
-  {
-    "name": "[English National League] FC Halifax vs Solihull Moors (FAWA)",
-    "url": "http://193.47.62.41/hls/QYYYAAA.m3u8",
+    "name": "[English National League] Carlisle vs Aldershot (FAWA)",
+    "url": "http://193.47.62.50/hls/K444AAAAA.m3u8",
     "group": "Live Events",
     "logo": "https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png"
   },
   {
-    "name": "[English National League] Wealdstone vs Barrow (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFAAAQQQQQQA.m3u8",
+    "name": "[English Premier League] Arsenal vs Manchester United 2 (FAWA)",
+    "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797791600-0-0-b3b7b4f1d73d5877a1343c179077ec01&token=0861b16c14a86fab&device=4&platform=rrty",
     "group": "Live Events",
-    "logo": "https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png"
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
   {
-    "name": "[English Women Super League] Charlton W vs Arsenal W (FAWA)",
-    "url": "http://193.47.62.41/hls/QYYYAAAQ.m3u8",
+    "name": "[English Premier League] Arsenal vs Manchester United 3 (FAWA)",
+    "url": "https://play.78n6ae.com/live/5705140.m3u8",
     "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2314.png"
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
   {
-    "name": "[English Women Super League] Liverpool W vs Crystal Palace W (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFAAAQQQQA.m3u8",
+    "name": "[English Premier League] Arsenal vs Manchester United 4 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MwdqQiHJebZNoDixn.m3u8?auth_key=1798129516-0-0-963c9e0ea963f833fb6800ca01864fa9",
     "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2314.png"
-  },
-  {
-    "name": "[English Women Super League] Manchester City W vs Everton W (FAWA)",
-    "url": "http://193.47.62.41/hls/QYYYAAAQQQ.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2314.png"
-  },
-  {
-    "name": "[English Women Super League] Manchester Utd W vs Tottenham W (FAWA)",
-    "url": "http://193.47.62.50/hls/RPPPAAAAA.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2314.png"
-  },
-  {
-    "name": "[English Women Super League] West Ham W vs Birmingham W (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFAAAQQQQQA.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2314.png"
-  },
-  {
-    "name": "[Eredivisie Femenina] Ajax vs FC Utrecht | DSports + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=40d1d0fda45e63ff5c02c359d3fd1a2e7fdcf91b-26-1797801307-1797747307",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
   {
     "name": "[Eredivisie] Cambuur vs Groningen | ESPN 3 NL (TVF90)",
     "url": "https://10.ftlly.com:443/espn3_nl/mono.m3u8?token=074f617fbb24192eb5245715ba06af83203fbd4d-8a-1797791409-1797773409",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
-  },
-  {
-    "name": "[Eredivisie] Feyenoord vs FC Twente | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=0382e530697787b90f7c88037f5c94ff76ba1d3e-4d-1797801306-1797747306",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
-  },
-  {
-    "name": "[Eredivisie] Feyenoord vs FC Twente | ESPN 4 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn4/index.m3u8?token=67748a78f41d6b364daaa66a6367d9954b0ab05c-06-1797801306-1797747306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
   },
@@ -1716,18 +1620,6 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
   },
   {
-    "name": "[Eredivisie] Go Ahead Eagles vs Ajax | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney13/index.m3u8?token=1c64687e57810f05600ddfdd05fc2f5cbb59e573-df-1797801306-1797747306",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
-  },
-  {
-    "name": "[Eredivisie] Go Ahead Eagles vs Ajax | ESPN 4 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn4/index.m3u8?token=f92ba040ca4e2025aff475fc2d2aa97f6c61f152-7c-1797801306-1797747306",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
-  },
-  {
     "name": "[Eredivisie] NEC Nijmegen vs ADO Den Haag | ESPN 2 NL (TVF90)",
     "url": "https://14.ftlly.com:443/espn2_nl/mono.m3u8?token=7d527c5394968f731ec25bb048bcc83e3c1f3bb5-59-1797791412-1797773412",
     "group": "Live Events",
@@ -1771,153 +1663,129 @@
   },
   {
     "name": "[Eredivisie] PSV vs PEC Zwolle | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney20/index.m3u8?token=e02dfc8298475e09ece59aa0a0c0d3b47317fa7d-d3-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/disney20/index.m3u8?token=418b70ca27da48a32862cc7b1366daa5fafe4725-4e-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png"
   },
   {
-    "name": "[Football] Brighton & Hove Albion vs. Ipswich Town 1 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-b51dcb508b57051523b4.m3u8?cdn=1",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/r05ma0.png"
-  },
-  {
-    "name": "[Football] Brighton & Hove Albion vs. Ipswich Town 2 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-f44f67643150c980f3be.m3u8?cdn=1",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/r05ma0.png"
-  },
-  {
-    "name": "[Football] Nottingham Forest vs. Everton 1 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-ddd90bce42fb3c89bfae.m3u8?cdn=1",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/r05ma0.png"
-  },
-  {
-    "name": "[Football] Sunderland vs. Crystal Palace 1 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-6f5640d8aaa90ed1ff1a.m3u8?cdn=1",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/r05ma0.png"
-  },
-  {
-    "name": "[Football] Torino vs. Cagliari 1 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-6352fbd0562dd8e7bff7.m3u8?cdn=1",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/r05ma0.png"
-  },
-  {
-    "name": "[Football] Torino vs. Cagliari 2 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-358275e461b40ffc0830.m3u8?cdn=1",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/r05ma0.png"
-  },
-  {
-    "name": "[Football] Venezia vs. Monza 1 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-2cbf298c8f117f85b904.m3u8?cdn=1",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/r05ma0.png"
-  },
-  {
-    "name": "[Football] Venezia vs. Monza 2 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-675630816c43d8576cd1.m3u8?cdn=1",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/r05ma0.png"
-  },
-  {
-    "name": "[German 2 Bundesliga] Darmstadt vs Greuther Furth (FAWA)",
-    "url": "http://193.47.62.50/hls/QYYYAAAQQQQA.m3u8",
-    "group": "Live Events",
-    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png"
-  },
-  {
-    "name": "[German 2 Bundesliga] Hannover vs FC Kaiserslautern (FAWA)",
-    "url": "http://193.47.62.50/hls/QYYYAAAQQQQAA.m3u8",
-    "group": "Live Events",
-    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png"
-  },
-  {
-    "name": "[German 2 Bundesliga] Heidenheim vs Braunschweig (FAWA)",
-    "url": "http://193.47.62.50/hls/QYYYAAAQQQQAAA.m3u8",
-    "group": "Live Events",
-    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png"
-  },
-  {
-    "name": "[German 3 liga] Stuttgart II vs Saarbrucken (FAWA)",
-    "url": "http://193.47.62.50/hls/QYYYAAAQQQQ.m3u8",
+    "name": "[German 3 liga] Fortuna Dusseldorf vs RW Essen (FAWA)",
+    "url": "http://193.47.62.50/hls/I666QQQQQA.m3u8",
     "group": "Live Events",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/7/73/3liga.png/revision/latest"
   },
   {
-    "name": "[German Bundesliga] Freiburg vs Stuttgart (FAWA)",
-    "url": "http://193.47.62.50/hls/RPPPAAAA.m3u8",
+    "name": "[German 3 liga] Verl vs TSV Havelse (FAWA)",
+    "url": "http://193.47.62.50/hls/VYYYAAAAQQQ.m3u8",
+    "group": "Live Events",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/7/73/3liga.png/revision/latest"
+  },
+  {
+    "name": "[German Bundesliga] Schalke vs Monchengladbach 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/I666QQQQQAA.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
   },
   {
-    "name": "[German Women Bundesliga] RB Leipzig W vs Hoffenheim W (FAWA)",
-    "url": "http://193.47.62.50/hls/EBBBAAAAQQQQ.m3u8",
+    "name": "[German Bundesliga] Schalke vs Monchengladbach 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MweaDgkUJRFa41Umt.m3u8?auth_key=1798136583-0-0-c61aac106cb139285b7d524fc60e0838",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
+  },
+  {
+    "name": "[German Bundesliga] Union Berlin vs Hoffenheim 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/K444AAAAAQQQ.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
+  },
+  {
+    "name": "[German Bundesliga] Union Berlin vs Hoffenheim 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MweaDgkUE2Hq6MeU6.m3u8?auth_key=1798129516-0-0-caa923eae62ee080ac719dbd29daa3e0",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png"
+  },
+  {
+    "name": "[German Women Bundesliga] Mainz W vs Bayer Leverkusen W (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AAAAQQQQ.m3u8",
     "group": "Live Events",
     "logo": "https://thumb.wikimedia.org/wikipedia/fr/thumb/e/e4/2._Frauen-Bundesliga_Logo.svg/960px-2._Frauen-Bundesliga_Logo.svg.png"
   },
   {
-    "name": "[Handball EHF Euro Women] Norway W vs Hungary W (FAWA)",
-    "url": "http://193.47.62.50/hls/RPPPAA.m3u8",
+    "name": "[Greece Super League] Aris vs AEK Athens (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AAAAQQQX.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png"
+  },
+  {
+    "name": "[Greece Super League] OFI Crete vs Kalamata (FAWA)",
+    "url": "http://193.47.62.50/hls/L777.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png"
+  },
+  {
+    "name": "[Greece Super League] Panathinaikos vs Iraklis 1908 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/VYYYAAAAQQX.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png"
+  },
+  {
+    "name": "[Greece Super League] Panathinaikos vs Iraklis 1908 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MwarNPkm2ekp35Snr.m3u8?auth_key=1798126147-0-0-6c0b01f55341975e37cc80db0f17e07a",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png"
+  },
+  {
+    "name": "[Handball EHF Euro Women] France W vs Germany W (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AA.m3u8",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[Hungary NB 1 Liga] Honved vs Gyor (FAWA)",
-    "url": "http://193.47.62.41/hls/QYYYAAAQQ.m3u8",
+    "name": "[Hungary NB 1 Liga] Puskas Academy vs Zalaegerszegi (FAWA)",
+    "url": "http://193.47.62.50/hls/L777A.m3u8",
     "group": "Live Events",
     "logo": "https://assets.football-logos.cc/logos/hungary/1500x1500/nemzeti-bajnoksag.bd684103.png"
   },
   {
-    "name": "[Hungary NB 1 Liga] Kisvarda vs MTK Budapest (FAWA)",
-    "url": "http://193.47.62.50/hls/RPPPAAA.m3u8",
+    "name": "[Israel Ligat ha'Al] H Beer Sheva vs Hap Ramat Gan (FAWA)",
+    "url": "http://193.47.62.50/hls/I666QQQ.m3u8",
     "group": "Live Events",
-    "logo": "https://assets.football-logos.cc/logos/hungary/1500x1500/nemzeti-bajnoksag.bd684103.png"
+    "logo": "https://assets.footylogos.com/previews/israeli-premier-league/israeli-premier-league-logo-footylogos-1200.webp"
   },
   {
-    "name": "[India ISL League] Odisha FC vs Kerala Blasters (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFAAAQQQA.m3u8",
-    "group": "Live Events",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3a/Indian_Super_League_white_logo_sponsorless.png/revision/latest"
-  },
-  {
-    "name": "[India ISL League] SC Delhi vs Churchill Brothers (FAWA)",
-    "url": "http://193.47.62.50/hls/QNNNAAQQQQQAAAA.m3u8",
-    "group": "Live Events",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3a/Indian_Super_League_white_logo_sponsorless.png/revision/latest"
-  },
-  {
-    "name": "[Italy Serie A] Fiorentina vs Bologna 1 (FAWA)",
-    "url": "http://193.47.62.50/hls/QNNNAAQQQQQAAA.m3u8",
+    "name": "[Italy Serie A] Atalanta vs Napoli (FAWA)",
+    "url": "http://193.47.62.50/hls/UYYY.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
   {
-    "name": "[Italy Serie A] Fiorentina vs Bologna 2 (FAWA)",
-    "url": "https://pullal-ibo.njyg56.com/live/sd-6Mwe5jaU3jEx5MasTt.m3u8?auth_key=1798111401-0-0-bd6ec1ce83dc39003c40c281f73ef2c6",
+    "name": "[Italy Serie A] Genoa vs Udinese 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AAAA.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
   {
-    "name": "[Italy Serie A] Torino vs Cagliari (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFAAAQQA.m3u8",
+    "name": "[Italy Serie A] Genoa vs Udinese 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6Mwe5jbEYDyAvgxhUa.m3u8?auth_key=1798131068-0-0-38124edee37f527cc349cb7aa6ed3c7b",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
   {
-    "name": "[Italy Serie A] Venezia vs Monza (FAWA)",
-    "url": "http://193.47.62.50/hls/RPPPA.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
-  },
-  {
-    "name": "[Italy Serie B] Catanzaro vs Arezzo (FAWA)",
-    "url": "http://193.47.62.50/hls/YFFFAAAQA.m3u8",
+    "name": "[Italy Serie B] Palermo vs Entella (FAWA)",
+    "url": "http://193.47.62.50/hls/K444AAAAAQQ.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/99.png"
+  },
+  {
+    "name": "[La Liga] Levante vs Getafe (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/levante-vs-getafe1080p/index.m3u8?_e=1797821104&_s=C_5wp-sniMLayJim6Kq_Vw&_sa=0apSChynxJtXt64GcbPAUA&_t=7s1H5E2CTTKMRSAaDqzlsA&_ta=tVIYPz-RTuY3gOaub6H0sQ",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/soccer_levante-vs-getafe_Levante_vs_Getafe"
+  },
+  {
+    "name": "[La Liga] Levante vs Getafe (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/levante-vs-getafe1080p/index.m3u8?_e=1797821104&_s=C_5wp-sniMLayJim6Kq_Vw&_sa=0apSChynxJtXt64GcbPAUA&_t=7s1H5E2CTTKMRSAaDqzlsA&_ta=tVIYPz-RTuY3gOaub6H0sQ",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/soccer_levante-vs-getafe_Levante_vs_Getafe"
   },
   {
     "name": "[LaLiga 2] Albacete vs Mallorca 1 (STRM85X)",
@@ -1950,50 +1818,38 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png"
   },
   {
-    "name": "[LaLiga Hypermotion] Albacete vs Mallorca | LaLiga Hypermotion (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=866befa5d72bf954249e18d3df158856d3dd19ac-9b-1797801306-1797747306",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png"
-  },
-  {
     "name": "[LaLiga Hypermotion] Castellón vs Granada | LaLiga Hypermotion (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=73cfdeb166416d70cbdcd179e17577a7b165c627-5e-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=51db9eb5e2d1719e04062a5c8ece0666e1d455d2-bd-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png"
   },
   {
     "name": "[LaLiga Hypermotion] FC Andorra vs Cádiz | LaLiga Hypermotion 2 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/laligahypermotion2/index.m3u8?token=11ce681e1ab4351ba9f18d8d6db369e7e685bdf6-f2-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/laligahypermotion2/index.m3u8?token=1169ffa09db97da190c04fb88fdeb106fce9a92d-6a-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png"
   },
   {
     "name": "[LaLiga Hypermotion] Sporting Gijón vs Leganés | LaLiga Hypermotion (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=be25d5b058af67e55f54a57bfa3c810defd69102-79-1797801306-1797747306",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png"
-  },
-  {
-    "name": "[LaLiga Hypermotion] Tenerife vs Real Oviedo | LaLiga Hypermotion (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=4430073b1816222591777ecff80f071cc3a7471b-08-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=e48bbab2d721882cc3bcfb599e576efe99f8930f-24-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png"
   },
   {
     "name": "[LaLiga] Alavés vs Elche | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney18/index.m3u8?token=4cd39f445bf02f94fb6eeb53e4de28239b1e689e-27-1797801305-1797747305",
+    "url": "https://khala.futvivosk.com/global/disney18/index.m3u8?token=9105c58611d6bdd7ef9ef4924e741e905296f2e7-11-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
   {
     "name": "[LaLiga] Alavés vs Elche | ESPN 3 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=eacce085d2ba5ad76350d6b3eb0f646d5fa90e6a-3a-1797801305-1797747305",
+    "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=8bfeeb07003f7ba1565fa88d827d98274bf99eab-18-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
   {
     "name": "[LaLiga] Alavés vs Elche | ESPN Deportes (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=39d9adecfdb4678e75af4d31f3df3d6fa20a0a7b-d7-1797801305-1797747305",
+    "url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=2c7b9f7218caf3fd9e183cf8e25add522915c5dc-3e-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2082,32 +1938,8 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
   {
-    "name": "[LaLiga] Celta de Vigo vs Atlético de Madrid | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney12/index.m3u8?token=3b6ca972bb27509aa61d99a74fee8dcb75aaf1bf-0d-1797801305-1797747305",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
-  },
-  {
-    "name": "[LaLiga] Celta de Vigo vs Atlético de Madrid | ESPN + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espnplus1/index.m3u8?token=1cdad4d1157fa9cae9ba5e5ea55554f15b45dbb6-17-1797801305-1797747305",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
-  },
-  {
-    "name": "[LaLiga] Celta de Vigo vs Atlético de Madrid | ESPN 2 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=85571f46d2f4017f66d9f89684506bf01407ccf8-d0-1797801305-1797747305",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
-  },
-  {
-    "name": "[LaLiga] Celta de Vigo vs Atlético de Madrid | ESPN 2 AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=36fcd36b1734463fbfcc71c1d08faaaea5e59ebc-cf-1797801305-1797747305",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
-  },
-  {
-    "name": "[LaLiga] Celta de Vigo vs Atlético de Madrid | ESPN Deportes (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=1126e10f9923347bcb349f1a2d4d2e1a63ac269d-02-1797801305-1797747305",
+    "name": "[LaLiga] Deportivo Alavés vs Elche (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63060/load-playlist-multi",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2215,7 +2047,7 @@
   },
   {
     "name": "[LaLiga] Deportivo La Coruña vs Real Madrid | DSports (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/dsports/index.m3u8?token=c38df7771cae36d9373ebfad4a63e27ffad784ad-5c-1797801305-1797747305",
+    "url": "https://khala.futvivosk.com/global/dsports/index.m3u8?token=246311884ef8167ee5f18afa5da1a48d0732b0d1-c8-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2227,7 +2059,7 @@
   },
   {
     "name": "[LaLiga] Deportivo La Coruña vs Real Madrid | DSports PE (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=b49dd6cb1d05eae3e2ce361e3fbb0936d5687ca3-32-1797801305-1797747305",
+    "url": "https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=797968e81cadeab45e4e4b9b81f7ecf9ea544644-16-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2245,7 +2077,7 @@
   },
   {
     "name": "[LaLiga] Deportivo La Coruña vs Real Madrid | ESPN + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espnplus2/index.m3u8?token=3312968f928d762279591a962034dfd95a5ada6f-e9-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/espnplus2/index.m3u8?token=8dc54649b4b3746ce32558bd661ad6a88ded53aa-57-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2263,7 +2095,7 @@
   },
   {
     "name": "[LaLiga] Deportivo La Coruña vs Real Madrid | ESPN Deportes (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=f1cd35965bc51f35add66f6bf119e1895df09cb8-14-1797801305-1797747305",
+    "url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=ee81605eb6eea470fe2b7a38c1d88b7213c4f5cc-49-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2292,8 +2124,14 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
   {
+    "name": "[LaLiga] Getafe vs Levante UD (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63061/load-playlist-multi",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
+  },
+  {
     "name": "[LaLiga] Getafe vs Levante | DSports (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/dsports/index.m3u8?token=1560488932eadb1f34efd44a3397388d3644f479-ac-1797801305-1797747305",
+    "url": "https://khala.futvivosk.com/global/dsports/index.m3u8?token=5900f104f9e03a0a22a7ed205a096935948488c2-47-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2305,7 +2143,7 @@
   },
   {
     "name": "[LaLiga] Getafe vs Levante | DSports PE (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=409fa503dbea8fe161fc0578b6e11490164c698d-25-1797801305-1797747305",
+    "url": "https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=c23b3cf485c2a53e510b870e32ba9662c3bc9fc8-5d-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2358,20 +2196,8 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
   {
-    "name": "[LaLiga] Rayo Vallecano vs Málaga CF (iSTRMEAST)",
-    "url": "https://chatgpt.hereisman.net/playlist/63022/load-playlist-multi",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
-  },
-  {
     "name": "[LaLiga] Rayo Vallecano vs Málaga | Canal 5 MX (TVF90)",
     "url": "https://11.ftlly.com:443/canal5/mono.m3u8?token=19b80a348168f03b80c041ea255347bfd5ff0579-b0-1797791407-1797773407",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
-  },
-  {
-    "name": "[LaLiga] Rayo Vallecano vs Málaga | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=2caf1bc729ff80c90f48d3baa19bd06dc07a4525-9a-1797801305-1797747305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2382,20 +2208,8 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
   {
-    "name": "[LaLiga] Rayo Vallecano vs Málaga | ESPN 2 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=3be2558474e588d951c776884f90adc84d6578a8-a6-1797801305-1797747305",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
-  },
-  {
     "name": "[LaLiga] Rayo Vallecano vs Málaga | ESPN 2 (TVF90)",
     "url": "https://14.ftlly.com:443/espn2/mono.m3u8?token=36cc91dd777ef3b672baa472833677fc0adaf16e-c5-1797791406-1797773406",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
-  },
-  {
-    "name": "[LaLiga] Rayo Vallecano vs Málaga | ESPN 2 AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=42a2832c3c0cfcecf40483ace12f0bf5649c477f-c5-1797801305-1797747305",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
@@ -2430,12 +2244,6 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
   {
-    "name": "[LaLiga] Rayo Vallecano vs Málaga | ESPN Deportes (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=10704aacb87788883abe3147c4a3fd14aecfd3cd-81-1797801305-1797747305",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
-  },
-  {
     "name": "[LaLiga] Rayo Vallecano vs Málaga | ESPN Deportes (TVF90)",
     "url": "https://8.ftlly.com:443/espndeportes/mono.m3u8?token=ccbce3dfc0e13f0c2e7bca25c8b466035071ec57-94-1797791407-1797773407",
     "group": "Live Events",
@@ -2443,49 +2251,37 @@
   },
   {
     "name": "[Liga Nacional] Municipal vs Xelajú | FOX Deportes USA (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=b02fb42a6baed97b8d1c5f42a41d6218315962f5-b3-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=7e9bd6bc40381862f43ba1cadbe2b982b782cf25-d5-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2248.png"
   },
   {
     "name": "[Mundial de Clubes] Final | DSports 2 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/dsports2/index.m3u8?token=e9cf0d633d57f53a653fe1b2ba8e1c7d99f3650f-94-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/dsports2/index.m3u8?token=e4504d2bb3c39dfa8226da2b6b390da23d477867-2c-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
-  },
-  {
-    "name": "[Mundial de Clubes] Tercer puesto | DSports 2 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/dsports2/index.m3u8?token=e9ede2d784bda4f913649103818c78a4224ddc9b-9c-1797801307-1797747307",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
-  },
-  {
-    "name": "[NBA] Chicago Bulls vs Dallas Mavericks | NBA League Pass 3 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=fc4e9b1575b1497c42ba9c6b4e64e4004067ae25-22-1797801307-1797747307",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
   {
     "name": "[NBA] Detroit Pistons vs Boston Celtics | NBA League Pass 8 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=1a5498604aed3b4fba7a82a2ea33393e47236885-41-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=3d88c05ce671256be0b7f91fa5f0a0147445cc30-9d-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
   {
     "name": "[NBA] Golden State Warriors vs Milwaukee Bucks | NBA League Pass 9 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=a1094cb79d10d9e0edf6d991683af8d05642dd68-7d-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=b1a792ba402dfb8f612bc87415d184ff335e930b-ca-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
   {
     "name": "[NBA] Houston Rockets vs Toronto Raptors | NBA League Pass 2 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=2bf2d82453ce88901449556f598601eaaae8b03f-f7-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=bbe9981d24f2800f94e17041adf7efb7e8850e20-69-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
   {
     "name": "[NBA] Indiana Pacers vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=cb752b633f08f9bc039e5cb92780782047d8c22f-47-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=8de4533edabf864067ab95d2c69662cf3e6b4f38-0b-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
@@ -2502,20 +2298,8 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
   {
-    "name": "[NBA] Los Angeles Lakers vs Denver Nuggets | NBA League Pass 4 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=854094864e8eae441834fa4605cb62aeb1c4f98d-87-1797801307-1797747307",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
-  },
-  {
     "name": "[NBA] Oklahoma City Thunder vs Atlanta Hawks | NBA League Pass 6 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=43a3ea28c1ad84f870e8bfab49b756942521a91b-34-1797801307-1797747307",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
-  },
-  {
-    "name": "[NBA] Orlando Magic vs Atlanta Hawks | NBA League Pass 2 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=97545224619b491cd8019195fb9dc1e00e16103d-da-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=a4e84515c473030aee9684dbc5eb4283d865f388-10-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
@@ -2527,19 +2311,13 @@
   },
   {
     "name": "[NBA] Phoenix Suns vs Memphis Grizzlies | NBA League Pass 3 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=fcf5d336bc2d202f452fec5e203a7cb624ac9cb9-32-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=79dfdf1b89a45a54dad8042026f5ba2fb662af4d-7c-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
   {
     "name": "[NBA] Pistons vs Celtics 1 (STRM85X)",
     "url": "https://99.envivos85x.beer/nba8/mono.m3u8?token=3bd87d8d60c4d18d651c0846ec8dfa8f92b4c173-60-1797791540-1797773540",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
-  },
-  {
-    "name": "[NBA] Portland Trail Blazers vs Charlotte Hornets | NBA League Pass 1 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=d80adcfb04cbf52e4b9686fb24a9e9564dc8d3ed-c0-1797801307-1797747307",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
@@ -2551,13 +2329,13 @@
   },
   {
     "name": "[NBA] Sacramento Kings vs Miami Heat | NBA League Pass 5 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=79fde5fd75aad74787900a6c42a45013e4ec2104-3c-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=43a615713c2b14c0b3d991b2bc493cce8d7a05e0-41-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
   {
     "name": "[NBA] San Antonio Spurs vs New Orleans Pelicans | NBA League Pass 7 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=2f3443ce64873c2ce29e837406cd3b6852a28927-d9-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=ba1fa1381c6e2d2e3837a8d8f5b3e8499dc6d697-ab-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
@@ -2581,7 +2359,7 @@
   },
   {
     "name": "[NBA] Utah Jazz vs Cleveland Cavaliers | NBA League Pass 4 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=ad269f19357f261c87a617a627b44ae605b01ebf-18-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=1b6a1c11682ccbdaa2acf8f9b0e9af2c4c94914c-8c-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
@@ -2593,7 +2371,7 @@
   },
   {
     "name": "[NBA] Washington Wizards vs Brooklyn Nets | NBA League Pass 1 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=923ec4b4c0812e7aae15164493c8deed98a81493-9d-1797801307-1797747307",
+    "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=4bb6145650d2aac579c1847929fc93bbd08f522f-f3-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
@@ -2604,14 +2382,104 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
   },
   {
+    "name": "[NCAA Men's Basketball] Houston Cougars vs Florida State Seminoles (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/houston-cougars-vs-florida-state-seminoles1080p/index.m3u8?_e=1797821105&_s=Zk-I2GQrkWS2tH5GGTC0Vw&_sa=HoC3ku2Nu3-HY447fkvCcg&_t=4QS_XXZRRndVntqqAyc-UA&_ta=kyP-na9yLfpLfENWHEd3-w",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/basketball_houston-cougars-vs-florida-state-seminoles_Houston_Cougars_vs_Florida_Sta"
+  },
+  {
+    "name": "[NCAA Men's Basketball] Houston Cougars vs Florida State Seminoles (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/houston-cougars-vs-florida-state-seminoles1080p/index.m3u8?_e=1797821105&_s=Zk-I2GQrkWS2tH5GGTC0Vw&_sa=HoC3ku2Nu3-HY447fkvCcg&_t=4QS_XXZRRndVntqqAyc-UA&_ta=kyP-na9yLfpLfENWHEd3-w",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/basketball_houston-cougars-vs-florida-state-seminoles_Houston_Cougars_vs_Florida_Sta"
+  },
+  {
+    "name": "[NCAA Men] Colgate vs Siena (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63052/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA Men] Florida St vs Houston (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63066/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA Men] Oklahoma State vs NW Wildcats (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63064/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA Men] Rutgers vs Army (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63051/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA Women] Florida Gators vs Charleston Southern Buccaneers (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63053/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA Women] LSU Tigers vs Connecticut Huskies (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63065/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA Women] North Carolina State Wolfpack vs Navy Midshipmen (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63055/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NFL] Atlanta Falcons vs Washington Commanders (MP66)",
+    "url": "https://node-9b5feb01.mlb9.com/6b2892b0.682189a5i21a2d4d4.1db57.f371d626/free.live.nfl/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Atlanta Falcons vs Washington Commanders (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/atlanta-falcons-vs-washington-commanders1080p/index.m3u8?_e=1797821107&_s=STl1FuYNYUmMy1fMvbaS-g&_sa=vZ7angJnmWQ3DjPofgv1nQ&_t=V3nWeehj4UTtpXhcaC8p5A&_ta=GWOXZkiieMAfCGanV4Nylw",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_atlanta-falcons-vs-washington-commanders_Atlanta_Falcons_vs_Washington_"
+  },
+  {
+    "name": "[NFL] Atlanta Falcons vs Washington Commanders (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/atlanta-falcons-vs-washington-commanders1080p/index.m3u8?_e=1797821107&_s=STl1FuYNYUmMy1fMvbaS-g&_sa=vZ7angJnmWQ3DjPofgv1nQ&_t=V3nWeehj4UTtpXhcaC8p5A&_ta=GWOXZkiieMAfCGanV4Nylw",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_atlanta-falcons-vs-washington-commanders_Atlanta_Falcons_vs_Washington_"
+  },
+  {
+    "name": "[NFL] Baltimore Ravens vs Pittsburgh Steelers (MP66)",
+    "url": "https://node-9b5feb01.mlb9.com/6b2892b2.55225aa0i21a2d4d4.1fa30.6ec33bd6/free.live.nfl/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Baltimore Ravens vs Pittsburgh Steelers (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/baltimore-ravens-vs-pittsburgh-steelers1080p/index.m3u8?_e=1797821106&_s=HfR1fawFdJMkHHpnfQxQug&_sa=rLfHABSDtbNfD4-a-tl9Lg&_t=fwoVwuYJPpiLFW-iDVYfng&_ta=ProxbWEgZ1DtHeC8QUDbOA",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_baltimore-ravens-vs-pittsburgh-steelers_Baltimore_Ravens_vs_Pittsburgh"
+  },
+  {
+    "name": "[NFL] Baltimore Ravens vs Pittsburgh Steelers (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/baltimore-ravens-vs-pittsburgh-steelers1080p/index.m3u8?_e=1797821107&_s=NLsOXOixOs5IljeCu3-aFA&_sa=Bcd1JhbIqZasDTL-1EMJ8w&_t=T0hjH4O-1YlR3Jf-FV6Lrw&_ta=aLYBUds3yzovOjid84onbw",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_baltimore-ravens-vs-pittsburgh-steelers_Baltimore_Ravens_vs_Pittsburgh"
+  },
+  {
     "name": "[NFL] Baltimore Ravens vs Pittsburgh Steelers | ESPN 7 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=85a2559e136ab9872bcb020d7993fee8a3ce3430-d9-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=a453824f1e912cb5d76d89e9b2fa51ec04a1c32e-76-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
     "name": "[NFL] Bengals vs Panthers (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=vsICAiGrMouynjT3sVPyx-Hc7iJ1bzSz8FPafzVk4XQ&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7a86grgIPk2H4Y6Db_ALD%2F&expires=1797774425/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7a86grgIPk2H4Y6Db_ALD/231.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=prRjNp3Utzms6hk1ObnipiUjGh22THtU4izk2KfkgW8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7a86grgIPk2H4Y6Db_ALD%2F&expires=1797792425/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7a86grgIPk2H4Y6Db_ALD/231.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
@@ -2629,7 +2497,7 @@
   },
   {
     "name": "[NFL] Broncos vs Raiders (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=fLogVRE9TjZIUDByOL-9PySbvGkFXf03fEhIFcqyqR4&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGtMo1okNBZlDE9tP5KCJum%2F&expires=1797774427/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGtMo1okNBZlDE9tP5KCJum/72.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=8RFR3a2ZKgpsNbEo43bnEqXjcCVFc-5XpJkAeEid6hA&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGtMo1okNBZlDE9tP5KCJum%2F&expires=1797792427/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGtMo1okNBZlDE9tP5KCJum/72.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
@@ -2641,37 +2509,73 @@
   },
   {
     "name": "[NFL] Browns vs Giants (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=BPCqZT4QTBUJmWGLnAjLvcbgXoGrn7fyxBeN0hzDLRE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHL8l4L_5ZbXxs8qqgrRnWm%2F&expires=1797774425/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHL8l4L_5ZbXxs8qqgrRnWm/65.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=cDk3YUDf9OaqELevwX75pMk2s_qP6z9rKnspj25esNw&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHL8l4L_5ZbXxs8qqgrRnWm%2F&expires=1797792425/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHL8l4L_5ZbXxs8qqgrRnWm/65.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
-    "name": "[NFL] Chicago Bears vs Buffalo Bills | ESPN 3 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=e59853381c124bf81eedbb37e8df3dc949f3557a-af-1797801308-1797747308",
+    "name": "[NFL] Carolina Panthers vs Cincinnati Bengals (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63038/load-playlist",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Cincinnati Bengals vs Carolina Panthers (MP66)",
+    "url": "https://node-7a1d2f4c.mlb9.com/6b2892b2.f40e9f75i21a2d4d4.1db3a.b8b55c1f/free.live.nfl/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Cincinnati Bengals vs Carolina Panthers (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/cincinnati-bengals-vs-carolina-panthers1080p/index.m3u8?_e=1797821108&_s=6puc1s_CvdevhbykhCKpsQ&_sa=DSUY0Rx3PdaIvW1C3LcVxg&_t=WUGzX530yXHz9kukhWFtfg&_ta=x2rNljLTyMgi0qSJLpnLAg",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_cincinnati-bengals-vs-carolina-panthers_Cincinnati_Bengals_vs_Carolina"
+  },
+  {
+    "name": "[NFL] Cincinnati Bengals vs Carolina Panthers (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/cincinnati-bengals-vs-carolina-panthers1080p/index.m3u8?_e=1797821108&_s=6puc1s_CvdevhbykhCKpsQ&_sa=DSUY0Rx3PdaIvW1C3LcVxg&_t=WUGzX530yXHz9kukhWFtfg&_ta=x2rNljLTyMgi0qSJLpnLAg",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_cincinnati-bengals-vs-carolina-panthers_Cincinnati_Bengals_vs_Carolina"
   },
   {
     "name": "[NFL] Cincinnati Bengals vs Carolina Panthers | ESPN 5 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=939efd173292b823167f5423458ed7bd952db605-76-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=1828d62ccdf13486508ba5331f56f5b76bbd349f-3e-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
+    "name": "[NFL] Cleveland Browns vs New York Giants (MP66)",
+    "url": "https://node-9b5feb01.mlb9.com/6b2892b2.371e6201i21a2d4d4.1db47.212d0bf7/free.live.nfl/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Cleveland Browns vs New York Giants (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/cleveland-browns-vs-new-york-giants1080p/index.m3u8?_e=1797821106&_s=UE_TtMIdy7emnJSpsdHA-Q&_sa=SCiMi75WlOnH24Vk9ehSZA&_t=2HR4A9ubRhz9uCHa6zcCiA&_ta=tEu8n-TtVOVcnyHui3EpKw",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_cleveland-browns-vs-new-york-giants_Cleveland_Browns_vs_New_York_G"
+  },
+  {
+    "name": "[NFL] Cleveland Browns vs New York Giants (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/cleveland-browns-vs-new-york-giants1080p/index.m3u8?_e=1797821106&_s=UE_TtMIdy7emnJSpsdHA-Q&_sa=SCiMi75WlOnH24Vk9ehSZA&_t=2HR4A9ubRhz9uCHa6zcCiA&_ta=tEu8n-TtVOVcnyHui3EpKw",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_cleveland-browns-vs-new-york-giants_Cleveland_Browns_vs_New_York_G"
+  },
+  {
     "name": "[NFL] Cleveland Browns vs New York Giants | Canal 9 MX (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=66f0ff291b85cbd87844f0bb1ee8b181c661e228-9d-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=acaaa9c53c4462ebec720558fe581964e3af3700-95-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
     "name": "[NFL] Colts vs Titans (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=US9SGg3MDcwB8gm-9EIYdelsHmW9P0Q_yT1t86WLuow&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHv6Cb3QBvB4ZnraXpvTyrk%2F&expires=1797774425/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHv6Cb3QBvB4ZnraXpvTyrk/78.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=EPsumiMQYXG74mSE_YsdGJb5aR7kpj4zyvFT_8XotE8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHv6Cb3QBvB4ZnraXpvTyrk%2F&expires=1797792425/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHv6Cb3QBvB4ZnraXpvTyrk/78.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
     "name": "[NFL] Cowboys vs Rams (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=VBUXH1DWKIh6zII5KO_3d7tmjOGbQ8Ac4DXUaNADycI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGpUxEISKzryIOuVpSJQREE%2F&expires=1797774427/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGpUxEISKzryIOuVpSJQREE/177.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=XrisvsMJ3wZsnpOAtp52Nfs0-h1BxVWAYVhggAsF4oA&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGpUxEISKzryIOuVpSJQREE%2F&expires=1797792427/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGpUxEISKzryIOuVpSJQREE/177.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
@@ -2689,37 +2593,85 @@
   },
   {
     "name": "[NFL] Dallas Cowboys vs Los Angeles Rams | ESPN 5 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=66a83991ab8cc917cde2753cd6aca94c4b2a468e-13-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=b958059b1f4e4b12454c6a52aad5bd3ff646eac8-e9-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
     "name": "[NFL] Detroit Lions vs Minnesota Vikings | ESPN 2 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=3b7a1e7c936511b8fb55d9565ab2cf9b38c24bd3-0c-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=5d2fe464a72570961f9ee8c1a31c49d4bf58240c-03-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
     "name": "[NFL] Dolphins vs Packers (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=jdRyzarzJEl8hLeqAW6RatWAYrHQPTeoL1GmBMxExZA&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwy6KsgV7UytYr9vH_mmMU%2F&expires=1797774426/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwy6KsgV7UytYr9vH_mmMU/69.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=JktN9kFt7ZLeatQQHjDr-KIAM_wKpkl_TSf6_SEwlX8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwy6KsgV7UytYr9vH_mmMU%2F&expires=1797792426/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwy6KsgV7UytYr9vH_mmMU/69.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
     "name": "[NFL] Falcons vs Commanders (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=56K-f0KyMPX8qDuOOOC4jAaqPtI_iz1SmtvTNx5i-kU&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH96w88dsc5chl0bRbU8C4u%2F&expires=1797774424/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH96w88dsc5chl0bRbU8C4u/80.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=iFkogX-GCo3Ft83R6n8QC3RRU-1XHCJEvqEaCAF2iR8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH96w88dsc5chl0bRbU8C4u%2F&expires=1797792424/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH96w88dsc5chl0bRbU8C4u/80.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
+    "name": "[NFL] Green Bay Packers vs Miami Dolphins (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63035/load-playlist",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Houston Texans vs Jacksonville Jaguars (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63043/load-playlist",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Indianapolis Colts vs Tennessee Titans (MP66)",
+    "url": "https://node-8bba18be.mlb9.com/6b2892b2.3b9ce9ebi21a2d4d4.1db54.7b4db9aa/free.live.nfl/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Indianapolis Colts vs Tennessee Titans (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/indianapolis-colts-vs-tennessee-titans1080p/index.m3u8?_e=1797821105&_s=T77eIxRvSmmKR4q9RQIWBQ&_sa=XTs0xbx_ydk2Y_3F9AQG4g&_t=2BA8Lqe7Dtb9UIW9uW-X6g&_ta=CzvLnNvSRZtsxi8-vZ4gyQ",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_indianapolis-colts-vs-tennessee-titans_Indianapolis_Colts_vs_Tennesse"
+  },
+  {
+    "name": "[NFL] Indianapolis Colts vs Tennessee Titans (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/indianapolis-colts-vs-tennessee-titans1080p/index.m3u8?_e=1797821106&_s=Ywi6zSZFs372YZaePoJyGA&_sa=Zrn_Cxoe83UMnLZ_kvTtRA&_t=l66yO50PpJsl71O-tMHSKQ&_ta=Df5tcxUTFZbQJfR29hhUtw",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_indianapolis-colts-vs-tennessee-titans_Indianapolis_Colts_vs_Tennesse"
+  },
+  {
+    "name": "[NFL] Jacksonville Jaguars vs Houston Texans (MP66)",
+    "url": "https://node-8bba18be.mlb9.com/6b2892b1.6b2a8af2i21a2d4d4.1fa2b.f94b484b/free.live.nfl/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Jacksonville Jaguars vs Houston Texans (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/jacksonville-jaguars-vs-houston-texans1080p/index.m3u8?_e=1797821108&_s=lEyzYOifbwVTjz3ChK1rrw&_sa=UwzqP8nvNodZKrbykm0UFQ&_t=1vt_iZE6Q7CvDn_xckEsDg&_ta=Ot_L8TsYVY167xXB7D2KdA",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_jacksonville-jaguars-vs-houston-texans_Jacksonville_Jaguars_vs_Housto"
+  },
+  {
+    "name": "[NFL] Jacksonville Jaguars vs Houston Texans (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/jacksonville-jaguars-vs-houston-texans1080p/index.m3u8?_e=1797821108&_s=lEyzYOifbwVTjz3ChK1rrw&_sa=UwzqP8nvNodZKrbykm0UFQ&_t=1vt_iZE6Q7CvDn_xckEsDg&_ta=Ot_L8TsYVY167xXB7D2KdA",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_jacksonville-jaguars-vs-houston-texans_Jacksonville_Jaguars_vs_Housto"
+  },
+  {
     "name": "[NFL] Jaguars vs Texans (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=Nmo4Vsp04e6dwZ-MfRd_mgFKh4Zu3kZu7JCmyppnJoc&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhESrYE_zYX3DiGoYJCmI-xY%2F&expires=1797774426/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhESrYE_zYX3DiGoYJCmI-xY/77.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=-N9vBEw0yiq_WID0_BTIGMIKt1bzfzGz8nMYL79b9E8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhESrYE_zYX3DiGoYJCmI-xY%2F&expires=1797792425/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhESrYE_zYX3DiGoYJCmI-xY/77.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
     "name": "[NFL] Jets vs Cardinals (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=9OC2wmXNveVmMH8FjksuDCohjQmx29g3mzHmUcZkf2o&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHhtKHGK8hGecyVVsIlxlak%2F&expires=1797774426/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHhtKHGK8hGecyVVsIlxlak/57.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=HUD2csU9rmOHtqRmq4StYd8mZn4isAX65MGsHKNNxkI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHhtKHGK8hGecyVVsIlxlak%2F&expires=1797792426/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHhtKHGK8hGecyVVsIlxlak/57.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
@@ -2731,7 +2683,7 @@
   },
   {
     "name": "[NFL] Lions vs Vikings (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=7M7MTtd4wTPaumAAIpxoYRXfKzGc_9a9z-xSytewZ2M&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEw-3Ghuy719EwUps0fBbs_%2F&expires=1797774427/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEw-3Ghuy719EwUps0fBbs_/79.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=uMMMTjX2cKKTMAVq1L7PiagYOl3EhzxEcAI7-IYO_V8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEw-3Ghuy719EwUps0fBbs_%2F&expires=1797792427/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEw-3Ghuy719EwUps0fBbs_/79.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
@@ -2760,14 +2712,74 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
+    "name": "[NFL] Miami Dolphins vs Green Bay Packers (MP66)",
+    "url": "https://node-7a1d2f4c.mlb9.com/6b2892b2.be998685i21a2d4d4.1fa27.5ffd2d29/free.live.nfl/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Miami Dolphins vs Green Bay Packers (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/miami-dolphins-vs-green-bay-packers1080p/index.m3u8?_e=1797821105&_s=pzJWOh0UmRh7wsysSDaojw&_sa=iHhy3u0-zyL9VosAsPy4PA&_t=bDxxMlRFMaL_NN2MC6sk_w&_ta=0TGEmNOwFkfUxmxGVQB1Cw",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_miami-dolphins-vs-green-bay-packers_Miami_Dolphins_vs_Green_Bay_Pa"
+  },
+  {
+    "name": "[NFL] Miami Dolphins vs Green Bay Packers (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/miami-dolphins-vs-green-bay-packers1080p/index.m3u8?_e=1797821105&_s=pzJWOh0UmRh7wsysSDaojw&_sa=iHhy3u0-zyL9VosAsPy4PA&_t=bDxxMlRFMaL_NN2MC6sk_w&_ta=0TGEmNOwFkfUxmxGVQB1Cw",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_miami-dolphins-vs-green-bay-packers_Miami_Dolphins_vs_Green_Bay_Pa"
+  },
+  {
+    "name": "[NFL] NFL Network (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/54923/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png"
+  },
+  {
+    "name": "[NFL] NFL Redzone (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63031/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png"
+  },
+  {
+    "name": "[NFL] New Orleans Saints vs Tampa Bay Buccaneers (MP66)",
+    "url": "https://node-9b5feb01.mlb9.com/6b2892b2.3562f95fi21a2d4d4.1fa36.89bfff4b/free.live.nfl/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] New Orleans Saints vs Tampa Bay Buccaneers (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/new-orleans-saints-vs-tampa-bay-buccaneers1080p/index.m3u8?_e=1797821107&_s=pR9U9M19SMe4pPKV2GCbTA&_sa=fjz8oKs1_3XDQoB4y8tL1g&_t=EM8WsU5tDWilROUGQV00ew&_ta=BTKwg0vvUpTmEO6NIb6CHA",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_new-orleans-saints-vs-tampa-bay-buccaneers_New_Orleans_Saints_vs_Tampa_Ba"
+  },
+  {
+    "name": "[NFL] New Orleans Saints vs Tampa Bay Buccaneers (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/new-orleans-saints-vs-tampa-bay-buccaneers1080p/index.m3u8?_e=1797821107&_s=pR9U9M19SMe4pPKV2GCbTA&_sa=fjz8oKs1_3XDQoB4y8tL1g&_t=EM8WsU5tDWilROUGQV00ew&_ta=BTKwg0vvUpTmEO6NIb6CHA",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/football_new-orleans-saints-vs-tampa-bay-buccaneers_New_Orleans_Saints_vs_Tampa_Ba"
+  },
+  {
+    "name": "[NFL] New York Giants vs Cleveland Browns (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63036/load-playlist",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
     "name": "[NFL] New York Jets vs Arizona Cardinals | ESPN 7 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=48134e792138c73160b3f4437a0b3d58ba3f99ca-8b-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=27dcc3972f22e7a28b7fc73961b0554cd72497dc-a1-1797837306-1797783306",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Pittsburgh Steelers vs Baltimore Ravens (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63050/load-playlist",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
     "name": "[NFL] Ravens vs Steelers (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=n4pkzuiJzVFnq3neDWCk8x1uLKxfER0CbEv77LfKAa0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHxknCPdOznagIpODV-mHCo%2F&expires=1797774424/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHxknCPdOznagIpODV-mHCo/230.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=EkDohm6XHG_HLLZfF4xIzbOiC330lGPTq4pKmj3eCJ0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHxknCPdOznagIpODV-mHCo%2F&expires=1797792424/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHxknCPdOznagIpODV-mHCo/230.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
@@ -2779,37 +2791,43 @@
   },
   {
     "name": "[NFL] RedZone | ESPN 4 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn4/index.m3u8?token=b782bf07784aaf0725e41e65a36cb77bd37a36d0-80-1797801308-1797747308",
+    "url": "https://khala.futvivosk.com/global/espn4/index.m3u8?token=1314a05509ba4f03203ebb0508fba4e8e13d30dd-c5-1797837306-1797783306",
     "group": "Live Events",
     "logo": "https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png"
   },
   {
     "name": "[NFL] Saints vs Buccaneers (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=-St71MSriSUCH2G9RboK56LduAXo6TY7JFHi6uVow2s&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGlOagrCfxhVZL0huekXE8r%2F&expires=1797774426/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGlOagrCfxhVZL0huekXE8r/56.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=ZhJDUw_Wgsemd4ctenNRzGK9iPy1IH_SIplIAmxxtvM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGlOagrCfxhVZL0huekXE8r%2F&expires=1797792426/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGlOagrCfxhVZL0huekXE8r/56.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
-    "name": "[NHL Hockey] Chicago Blackhawks vs Ottawa Senators (FAWA)",
-    "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/95ff94da-9a16-4058-a4b9-f95a4068731e/master.m3u8",
+    "name": "[NFL] Tampa Bay Buccaneers vs New Orleans Saints (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63045/load-playlist",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Tennessee Titans vs Indianapolis Colts (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63057/load-playlist",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NFL] Washington Commanders vs Atlanta Falcons (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63048/load-playlist",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
+  },
+  {
+    "name": "[NHL Hockey] Boston Bruins vs Philadelphia Flyers (FAWA)",
+    "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fcf978b3-b1b0-4d18-b993-22120702a119/master.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
-    "name": "[NHL] Chicago Blackhawks vs Ottawa Senators (STRMFREEPK)",
-    "url": "https://strmfree.pk/live-externalcdn/chicago-blackhawks-vs-ottawa-senators1080p/index.m3u8?_e=1797803104&_s=JAZx7toPV79nBvSshu_fbA&_sa=9OJY3Akb5lr_4rJoK9lMfw&_t=7JLdMLS5PVEIkhnMpNcC1g&_ta=JzIcMFhVzBH4fcgrhGM_yg",
-    "group": "Live Events",
-    "logo": "https://streamfree.top/thumbnails/hockey_chicago-blackhawks-vs-ottawa-senators_Chicago_Blackhawks_vs_Ottawa_S"
-  },
-  {
-    "name": "[NHL] Chicago Blackhawks vs Ottawa Senators (STRMFREEST)",
-    "url": "https://strmfree.st/live-externalcdn/chicago-blackhawks-vs-ottawa-senators1080p/index.m3u8?_e=1797803104&_s=JAZx7toPV79nBvSshu_fbA&_sa=9OJY3Akb5lr_4rJoK9lMfw&_t=7JLdMLS5PVEIkhnMpNcC1g&_ta=JzIcMFhVzBH4fcgrhGM_yg",
-    "group": "Live Events",
-    "logo": "https://streamfree.top/thumbnails/hockey_chicago-blackhawks-vs-ottawa-senators_Chicago_Blackhawks_vs_Ottawa_S"
-  },
-  {
-    "name": "[NHL] Chicago Blackhawks vs Ottawa Senators (iSTRMEAST)",
-    "url": "https://chatgpt.hereisman.net/playlist/63021/load-playlist",
+    "name": "[NHL] Boston Bruins vs Philadelphia Flyers (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63062/load-playlist",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
@@ -2821,61 +2839,67 @@
   },
   {
     "name": "[NHL] Ducks vs Oilers (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=azs-CrGEj6KEzSH6F1IVJPOPTNwjJZI75thFgu4wG_E&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEBq9y1XrFWWHFSmQ_geFL9%2F&expires=1797774428/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEBq9y1XrFWWHFSmQ_geFL9/98.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=nGoGX0jPfxO7WIwb46naXSmsiCqL3W7iogvZKEeaji0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEBq9y1XrFWWHFSmQ_geFL9%2F&expires=1797792429/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEBq9y1XrFWWHFSmQ_geFL9/98.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Flyers vs Bruins (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=7vBl5pPTyt2yU6BS_r9zCfotg0-pKED8mC0Shd7qAT8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw%2F&expires=1797774428/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw/168.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=I2baLc3mk2w3CG8Hdo_2mxK7qArszC3KgMth0zm7boo&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw%2F&expires=1797792427/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw/168.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Kings vs Sabres (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=WBRYWA5mbKyQeb2VLNZSJd5-O3qIibWL9_3zn9UqS2Q&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGDkkeTXzhjueMM4dscPO4G%2F&expires=1797774428/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGDkkeTXzhjueMM4dscPO4G/101.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=rt8pAtjJFIg_8jrKRzxZFQAet8WY0ULBMyggDBXUqso&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGDkkeTXzhjueMM4dscPO4G%2F&expires=1797792428/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGDkkeTXzhjueMM4dscPO4G/101.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Kraken vs Avalanche (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=pjegOBe6ov_pjSJn7DusYNjiT6BERp3pPFl65NJ7DtY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH%2F&expires=1797774429/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH/84.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=SUM21u1mUJJgOHOWHVCNdARHEAObKdu2xJXPm379Rag&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH%2F&expires=1797792429/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH/84.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Lightning vs Red Wings (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=93IJupeQqWDXRd2P6DY--FaTg_unqH5K8R0SLR6YlGc&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b%2F&expires=1797774428/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b/178.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=CWRSc5IouVx2n82OTlxQP2fUfAbRKmjBEhiGMihfVp8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b%2F&expires=1797792428/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b/178.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
-    "name": "[NHL] Ottawa Senators vs Chicago Blackhawks (MP66)",
-    "url": "https://node-7a1d2f4c.mlb9.com/6b284c60.0172856ci21a2d4d4.1fb8f.915869d1/free.live.sportsnet/master.m3u8",
+    "name": "[NHL] Philadelphia Flyers vs Boston Bruins (MP66)",
+    "url": "https://node-8bba18be.mlb9.com/6b2892b3.6fcfe43di21a2d4d4.1fb90.8079e1bd/free.live.sportsnet/master.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[NHL] Philadelphia Flyers vs Boston Bruins (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/philadelphia-flyers-vs-boston-bruins1080p/index.m3u8?_e=1797821105&_s=t3EuMKpLfGiZ676Yc3mBqA&_sa=HkkWV5Rl7iKD_9WogMoxVA&_t=xEJcmAsuiwvnHqKyZ0KUqQ&_ta=W-gdcv-3yG8SF80aBsTZrg",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/hockey_philadelphia-flyers-vs-boston-bruins_Philadelphia_Flyers_vs_Boston_"
+  },
+  {
+    "name": "[NHL] Philadelphia Flyers vs Boston Bruins (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/philadelphia-flyers-vs-boston-bruins1080p/index.m3u8?_e=1797821105&_s=t3EuMKpLfGiZ676Yc3mBqA&_sa=HkkWV5Rl7iKD_9WogMoxVA&_t=xEJcmAsuiwvnHqKyZ0KUqQ&_ta=W-gdcv-3yG8SF80aBsTZrg",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/hockey_philadelphia-flyers-vs-boston-bruins_Philadelphia_Flyers_vs_Boston_"
   },
   {
     "name": "[NHL] Predators vs Devils (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=lU2fVCzc1zsfZJAOJ2U0oEI92IxNR0muNVHPM_VLD2Q&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFjRi4lDr6sakxuTRPVBLFQ%2F&expires=1797774429/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFjRi4lDr6sakxuTRPVBLFQ/174.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=tfia_Lp6wdacH8vg35xjA10VRoStARhxwWGfm_np41Y&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFjRi4lDr6sakxuTRPVBLFQ%2F&expires=1797792429/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFjRi4lDr6sakxuTRPVBLFQ/174.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Rangers vs Islanders (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=VLRUvPE81xVp3i7xWWnbgF3A2Ki2i-Spi1DAGc1JbOc&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqPvdaSjtPk5U7WiH8Fp_p%2F&expires=1797774429/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqPvdaSjtPk5U7WiH8Fp_p/172.m3u8",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
-  },
-  {
-    "name": "[NHL] Senators vs Blackhawks (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=9MuEJIa11KbUWdEput25QvMy_59WXhIe4BOQ-yO5bjg&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH9C1B1LYdxZv3QPXKN9R0E%2F&expires=1797774427/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH9C1B1LYdxZv3QPXKN9R0E/85.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=mpsd7Xf5GMeRXWi-yacLh3mD68Turt2y5bMz77QkOKs&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqPvdaSjtPk5U7WiH8Fp_p%2F&expires=1797792429/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqPvdaSjtPk5U7WiH8Fp_p/172.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Stars vs Jets (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=fvsEyuuYfbwi0oWcmr5VkM0jpOApcjeZaaWo9WV2xK4&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqoypxI6RyqjWVn_LKwsBe%2F&expires=1797774428/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqoypxI6RyqjWVn_LKwsBe/94.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=38aIYrSLxeRlaygDRP5cQiW26b8RMV-ehoezHG0pBKA&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqoypxI6RyqjWVn_LKwsBe%2F&expires=1797792428/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqoypxI6RyqjWVn_LKwsBe/94.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
@@ -2928,10 +2952,16 @@
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[Partido de Despedida] The Last Dance - Teófilo Gutiérrez | ESPN (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn/index.m3u8?token=1f2fd21271361799bfb38ee56a80028c3877687e-1c-1797801306-1797747306",
+    "name": "[Portugal Primeira Liga] Estrela vs Maritimo (FAWA)",
+    "url": "http://193.47.62.50/hls/I666Q.m3u8",
     "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png"
+  },
+  {
+    "name": "[Portugal Primeira Liga] Nacional vs Moreirense (FAWA)",
+    "url": "http://193.47.62.50/hls/VYYYAAA.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png"
   },
   {
     "name": "[Premier League] Arsenal vs Manchester United 1 (STRM85X)",
@@ -2971,7 +3001,7 @@
   },
   {
     "name": "[Premier League] Arsenal vs Manchester United | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney15/index.m3u8?token=02e9932745d1182d2cdbb4ce2e8456c0145137fa-6e-1797801304-1797747304",
+    "url": "https://khala.futvivosk.com/global/disney15/index.m3u8?token=90b7b8315ea47cf4ae682cfe8dcd29a7b519f6fe-39-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
@@ -2983,7 +3013,7 @@
   },
   {
     "name": "[Premier League] Arsenal vs Manchester United | ESPN (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn/index.m3u8?token=19e1ee41854fa52e762508eb1cdb05a64305b706-0d-1797801304-1797747304",
+    "url": "https://khala.futvivosk.com/global/espn/index.m3u8?token=66b73843df43675a2a511efbe47a30aeccd17b79-08-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
@@ -2995,7 +3025,7 @@
   },
   {
     "name": "[Premier League] Arsenal vs Manchester United | ESPN AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?token=07139d1d6066af015080242ea9975257f53af29e-fc-1797801304-1797747304",
+    "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?token=405d0cd3f8f980c630c4159d05b5a558eff96bd7-21-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
@@ -3013,7 +3043,7 @@
   },
   {
     "name": "[Premier League] Arsenal vs Manchester United | Telemundo (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/telemundo/index.m3u8?token=69bee3d54da349c35f3e82634b212b5ddd34e042-26-1797801305-1797747305",
+    "url": "https://khala.futvivosk.com/global/telemundo/index.m3u8?token=3c84a15cf6e0c3f1a00e4c9fe9421fa5f90bec5b-61-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
@@ -3102,30 +3132,6 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
   {
-    "name": "[Premier League] Brighton vs Ipswich Town | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney7/index.m3u8?token=bfa55e630fd58d5c3a26e1b81734941abd9c978e-96-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
-  },
-  {
-    "name": "[Premier League] Brighton vs Ipswich Town | ESPN (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn/index.m3u8?token=1a46b9981058b083d27dbd2b7f8c49baa6d1b839-ee-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
-  },
-  {
-    "name": "[Premier League] Brighton vs Ipswich Town | ESPN AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?token=2e03af1957a7104bc0a54c1a8dc3a84758c1e1fb-c8-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
-  },
-  {
-    "name": "[Premier League] Brighton vs Ipswich Town | Universo (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/universo/index.m3u8?token=eb998fd6efe50d41aa26e5a1796576b46065f839-22-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
-  },
-  {
     "name": "[Premier League] Nottingham Forest vs Everton 1 (STRM85X)",
     "url": "https://99.envivos85x.beer/disney6/mono.m3u8?token=cf0372a77237e244b67a94fda309b718b2e8a7a4-21-1797791438-1797773438",
     "group": "Live Events",
@@ -3134,12 +3140,6 @@
   {
     "name": "[Premier League] Nottingham Forest vs Everton 2 (STRM85X)",
     "url": "https://99.envivos85x.beer/max1/mono.m3u8?token=42fa1f44a079908b334f7c8ba08045cde3f1692e-82-1797791439-1797773439",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
-  },
-  {
-    "name": "[Premier League] Nottingham Forest vs Everton | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney8/index.m3u8?token=39c8dd5a26817422db7ee3bf2cbc1275abee95cc-e8-1797801304-1797747304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
@@ -3162,34 +3162,28 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
   {
-    "name": "[Premier League] Sunderland vs Crystal Palace | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney6/index.m3u8?token=08a13fc762334a9eea9703cedc3e1643922d4301-f9-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
-  },
-  {
     "name": "[Premier League] Sunderland vs Crystal Palace | Disney+ (TVF90)",
     "url": "https://4.ftlly.com:443/disney8/mono.m3u8?token=ba1dc84033768c923e5aad72ae091f78619c6589-37-1797791404-1797773404",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png"
   },
   {
-    "name": "[Scottish Premiership] Aberdeen vs Celtic (iSTRMEAST)",
-    "url": "https://chatgpt.hereisman.net/playlist/63019/load-playlist-multi",
+    "name": "[Romania Superliga] Dinamo Bucuresti vs FC Rapid Bucuresti (FAWA)",
+    "url": "http://193.47.62.50/hls/I666QQ.m3u8",
     "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/45.png"
+    "logo": "https://images.fotmob.com/image_resources/logo/leaguelogo/189.png"
   },
   {
-    "name": "[Scottish Premiership] Aberdeen vs Celtic 1 (FAWA)",
-    "url": "http://193.47.62.55/hls/QYYYA.m3u8",
+    "name": "[Saudi Super Cup] Al Nassr vs Al Kholood 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/K444AAX.m3u8",
     "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/45.png"
+    "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[Scottish Premiership] Aberdeen vs Celtic 2 (FAWA)",
-    "url": "https://pullal-ibo.njyg56.com/live/sd-6Mwdq1uKaamRhCGbR8.m3u8?auth_key=1798113584-0-0-92391f7d1830b4edecb38611ce111bd8",
+    "name": "[Saudi Super Cup] Al Nassr vs Al Kholood 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MxjKLkYDqEViVQWSJ.m3u8?auth_key=1798127980-0-0-3ad8451ae641a51250345ceebb2c8548",
     "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/45.png"
+    "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
     "name": "[Segunda División] Albacete vs Mallorca | LaLiga TV Hypermotion  (TVF90)",
@@ -3229,7 +3223,7 @@
   },
   {
     "name": "[Serie A] Atalanta vs Napoli | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney22/index.m3u8?token=579b7024475b2d7ba27113e97f45e19a6857c2e9-6a-1797801303-1797747303",
+    "url": "https://khala.futvivosk.com/global/disney22/index.m3u8?token=57cf76edf4dba108079deaa307859a104a3a1009-f6-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
@@ -3241,7 +3235,7 @@
   },
   {
     "name": "[Serie A] Atalanta vs Napoli | ESPN 3 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=632c8d3580dcdddd6ad4d6a53746138d41715dda-6d-1797801303-1797747303",
+    "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=0aa5c4e14d53529a95302660914078ed74be346b-63-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
@@ -3312,32 +3306,14 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
   {
-    "name": "[Serie A] Fiorentina vs Bologna | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=791c8f2cad26e668e70b502c2fa7d6946207576b-f1-1797801303-1797747303",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
-  },
-  {
     "name": "[Serie A] Fiorentina vs Bologna | Disney+ (TVF90)",
     "url": "https://12.ftlly.com:443/disney1/mono.m3u8?token=26a205fb1db367d877229f59b9fea62e1cdf7a3c-2f-1797791408-1797773408",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
   {
-    "name": "[Serie A] Fiorentina vs Bologna | ESPN (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn/index.m3u8?token=a5ec53a77f99606a2e552463a60e69de32e35c04-d6-1797801303-1797747303",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
-  },
-  {
     "name": "[Serie A] Fiorentina vs Bologna | ESPN (TVF90)",
     "url": "https://2.ftlly.com:443/espn/mono.m3u8?token=4283fbc484205b265977e281f2b98f9da0cd0e70-d6-1797791408-1797773408",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
-  },
-  {
-    "name": "[Serie A] Fiorentina vs Bologna | ESPN AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?token=179547225d491cb7ee643ff48ba03ac90ca753ac-f5-1797801303-1797747303",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
@@ -3390,6 +3366,12 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
   {
+    "name": "[Serie A] Genoa vs Udinese (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63054/load-playlist-multi",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
+  },
+  {
     "name": "[Serie A] Genoa vs Udinese 1 (STRM85X)",
     "url": "https://99.envivos85x.beer/disney15/mono.m3u8?token=a7cfc036e9bebe442656fcd666a1fddc4fa0ed7c-7d-1797791480-1797773480",
     "group": "Live Events",
@@ -3397,7 +3379,7 @@
   },
   {
     "name": "[Serie A] Genoa vs Udinese | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney17/index.m3u8?token=ba6d4257178e02ffde2a9f1d7458056bc305a1d6-40-1797801304-1797747304",
+    "url": "https://khala.futvivosk.com/global/disney17/index.m3u8?token=37988fdcb680cdaddd8e2a2013bc912fb6770aaa-47-1797837304-1797783304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
@@ -3416,12 +3398,6 @@
   {
     "name": "[Serie A] Torino vs Cagliari 1 (STRM85X)",
     "url": "https://99.envivos85x.beer/disney7/mono.m3u8?token=89188038d02c05b152acf1d91800a78d4595f608-45-1797791440-1797773440",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
-  },
-  {
-    "name": "[Serie A] Torino vs Cagliari | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney9/index.m3u8?token=661ade70ae4f538fa2b9cb7fa41d7650a035cd11-d7-1797801303-1797747303",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
@@ -3456,6 +3432,18 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
   {
+    "name": "[Serie A] Udinese vs Genoa (STRMFREEPK)",
+    "url": "https://strmfree.pk/live-externalcdn/udinese-vs-genoa1080p/index.m3u8?_e=1797821104&_s=h_wD8MPTJ058d0OK7F-6qw&_sa=AByrA7jb9M-_oXeDSmLJcA&_t=NN5vodWjQr1NkQhTZZ4NnA&_ta=WtyszECJ39rwXHICr9JhyA",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/soccer_udinese-vs-genoa_Udinese_vs_Genoa"
+  },
+  {
+    "name": "[Serie A] Udinese vs Genoa (STRMFREEST)",
+    "url": "https://strmfree.st/live-externalcdn/udinese-vs-genoa1080p/index.m3u8?_e=1797821104&_s=h_wD8MPTJ058d0OK7F-6qw&_sa=AByrA7jb9M-_oXeDSmLJcA&_t=NN5vodWjQr1NkQhTZZ4NnA&_ta=WtyszECJ39rwXHICr9JhyA",
+    "group": "Live Events",
+    "logo": "https://streamfree.top/thumbnails/soccer_udinese-vs-genoa_Udinese_vs_Genoa"
+  },
+  {
     "name": "[Serie A] Venezia vs Monza 1 (STRM85X)",
     "url": "https://99.envivos85x.beer/disney8/mono.m3u8?token=59982ced689c7b8e51df0bf84ad564a70ac93375-bb-1797791440-1797773440",
     "group": "Live Events",
@@ -3474,20 +3462,8 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
   {
-    "name": "[Serie A] Venezia vs Monza | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney10/index.m3u8?token=af1c53eeecfa2cd5968e926b70729fd6ad8632a9-40-1797801304-1797747304",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
-  },
-  {
     "name": "[Serie A] Venezia vs Monza | Disney+ (TVF90)",
     "url": "https://3.ftlly.com:443/disney12/mono.m3u8?token=7ac71043122d9080eb3915a7e22685e0f9978f96-67-1797791404-1797773404",
-    "group": "Live Events",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
-  },
-  {
-    "name": "[Serie A] Venezia vs Monza | ESPN 3 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=7254fff450a7305abd28196331b2bcb0f889a473-4b-1797801304-1797747304",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png"
   },
@@ -3522,32 +3498,56 @@
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[South Africa Betway Premiership] Richards Bay vs Siwelele (FAWA)",
-    "url": "http://193.47.62.50/hls/ZIIIA.m3u8",
-    "group": "Live Events",
-    "logo": "https://i.namu.wiki/i/mQeWpjDZ4jPnOdBn5shW18IbWNuYVa8FZsevJqU1EIeG-6dzRaDeCvLO1NPiDZjZg7aiWflJw_CFTDrSQEhobQ.webp"
-  },
-  {
-    "name": "[South Africa Betway Premiership] TS Galaxy vs Milford FC (FAWA)",
-    "url": "http://193.47.62.50/hls/ZIIIAA.m3u8",
-    "group": "Live Events",
-    "logo": "https://i.namu.wiki/i/mQeWpjDZ4jPnOdBn5shW18IbWNuYVa8FZsevJqU1EIeG-6dzRaDeCvLO1NPiDZjZg7aiWflJw_CFTDrSQEhobQ.webp"
-  },
-  {
-    "name": "[Spanish La Liga] Rayo Vallecano vs Malaga 1 (FAWA)",
-    "url": "http://193.47.62.50/hls/EBBBAAAAQQQQQ.m3u8",
+    "name": "[Spanish La Liga] Alaves vs Elche 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AAAAQQQQAQ.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
   {
-    "name": "[Spanish La Liga] Rayo Vallecano vs Malaga 2 (FAWA)",
-    "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565680_gqzm.m3u8?auth_key=1797775073-0-0-1f1e9c201f7ba7df291d6cea4160fac6&token=1aa643fffc7b5fd3&device=4&platform=rrty",
+    "name": "[Spanish La Liga] Alaves vs Elche 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MweaGyxB1qXJ5echc.m3u8?auth_key=1798132934-0-0-ddbfacba98cff3056e763cacc94d686b",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
   },
   {
-    "name": "[Spanish Segunda Liga] Albacete vs Mallorca (FAWA)",
-    "url": "http://193.47.62.50/hls/EBBBAAAAQ.m3u8",
+    "name": "[Spanish La Liga] Celta Vigo vs Atletico Madrid 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/VYYYAA.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
+  },
+  {
+    "name": "[Spanish La Liga] Celta Vigo vs Atletico Madrid 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MweaGyxB6EV33JT1Q.m3u8?auth_key=1798124942-0-0-5cfa2fb25d268d6c138f91355ad8ba9a",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
+  },
+  {
+    "name": "[Spanish La Liga] Getafe vs Levante 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AAAAQQQQAQQ.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
+  },
+  {
+    "name": "[Spanish La Liga] Getafe vs Levante 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6MweaGyxAg4CTmDNKY.m3u8?auth_key=1798132934-0-0-df6d1190fb18d5fff262c1d1afa6b9ec",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png"
+  },
+  {
+    "name": "[Spanish Segunda Liga] Andorra vs Cadiz CF (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AAAAQ.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png"
+  },
+  {
+    "name": "[Spanish Segunda Liga] Gijon vs Leganes (FAWA)",
+    "url": "http://193.47.62.50/hls/L777AAAAQQ.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png"
+  },
+  {
+    "name": "[Spanish Segunda Liga] Tenerife vs Real Oviedo (FAWA)",
+    "url": "http://193.47.62.50/hls/VYYYA.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png"
   },
@@ -3613,7 +3613,7 @@
   },
   {
     "name": "[Supercopa Arabia Saudita] Al Nassr vs Al Kholood | FOX Deportes USA (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=b50200578efda3af4c47d90681823e3432803e68-f3-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=559a3e3464426cd89c13968c11abb8a40cc4a2f3-c3-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
@@ -3637,19 +3637,19 @@
   },
   {
     "name": "[Superliga Turquía] Besiktas vs Rizespor | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney14/index.m3u8?token=327adeaa05908fc9ed3fec378526b85c3f80a77e-fe-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/disney14/index.m3u8?token=de3d82d07ea7d2890f5defee557be4fde8443e94-5d-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
     "name": "[Superliga Turquía] Besiktas vs Rizespor | ESPN 7 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=96df29f2a114d0335e8df205e2c102840d3be7fa-f2-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=3ca512567fa577b4f47eaa3a070bbe315df747b3-20-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
     "name": "[Superliga Turquía] Besiktas vs Rizespor | FOX Sports AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=bdf00422f85643bc189a80088bf782e46cc1d6b4-d3-1797801306-1797747306",
+    "url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=4d79e2fa96ab4c059b9e7e7afb89994d04106b92-4e-1797837305-1797783305",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
@@ -3660,8 +3660,14 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png"
   },
   {
-    "name": "[Switzerland Super League] Vaduz vs Lugano (FAWA)",
-    "url": "http://193.47.62.50/hls/EBBBAA.m3u8",
+    "name": "[Switzerland Super League] Servette vs Young Boys (FAWA)",
+    "url": "http://193.47.62.50/hls/VYYYAAAA.m3u8",
+    "group": "Live Events",
+    "logo": "https://assets.football-logos.cc/logos/switzerland/1500x1500/swiss-football-league.f59fc2dc.png"
+  },
+  {
+    "name": "[Switzerland Super League] Thun vs Sion (FAWA)",
+    "url": "http://193.47.62.50/hls/VYYYAAAAQ.m3u8",
     "group": "Live Events",
     "logo": "https://assets.football-logos.cc/logos/switzerland/1500x1500/swiss-football-league.f59fc2dc.png"
   },
@@ -3702,20 +3708,20 @@
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png"
   },
   {
-    "name": "[Thailand Thai league 1] Ratchaburi vs Pattani (FAWA)",
-    "url": "http://193.47.62.55/hls/QYYY.m3u8",
-    "group": "Live Events",
-    "logo": "https://assets.football-logos.cc/logos/thailand/1500x1500/thai-league-1.3069b0a9.png"
-  },
-  {
-    "name": "[Turkey Lig 1] Igdir FK vs Vanspor FK (FAWA)",
-    "url": "http://193.47.62.50/hls/EBBBAAA.m3u8",
+    "name": "[Turkey Lig 1] Muglaspor vs Keciorengucu (FAWA)",
+    "url": "http://193.47.62.50/hls/K444.m3u8",
     "group": "Live Events",
     "logo": "https://cdn.prod.website-files.com/68f550992570ca0322737dc2/6a5a1c51be53a092d0d199b9_1-lig-turkey-logo-footylogos.png"
   },
   {
-    "name": "[Turkey Super Lig] Samsunspor vs Gaziantep (FAWA)",
-    "url": "http://193.47.62.50/hls/EBBBAAAA.m3u8",
+    "name": "[Turkey Super Lig] Besiktas vs Rizespor 1 (FAWA)",
+    "url": "http://193.47.62.50/hls/K444A.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png"
+  },
+  {
+    "name": "[Turkey Super Lig] Besiktas vs Rizespor 2 (FAWA)",
+    "url": "https://pullal-ibo.njyg56.com/live/sd-6Mwb6hJAoNFJqxrCsG.m3u8?auth_key=1798127980-0-0-f1e378fe04906682598522cec8c760c8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png"
   },
