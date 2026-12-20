@@ -1,44 +1,807 @@
 {
-  "[NBA] Magic vs Hawks 1 (STRM85X)": {
-    "source": "https://99.envivos85x.beer/nba2/mono.m3u8?token=ff6459160c5763e41e3093e34b9b645e3f72ee58-30-1797755405-1797737405",
+  "[Serie A] Fiorentina vs Bologna 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney1/mono.m3u8?token=ca40f1363db9a0f3c28972ce2929901507f3afaa-27-1797791405-1797773405",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Fiorentina vs Bologna 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn1cl/mono.m3u8?token=b89d4a949e65adabee46c5f51c832df09e5a2fde-31-1797791406-1797773406",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn1cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Fiorentina vs Bologna 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espnar/mono.m3u8?token=9c7128478056829683d02cb7078526d119f70792-7d-1797791407-1797773407",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnar",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Fiorentina vs Bologna 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn/mono.m3u8?token=0a793cf08b70e6585a67a81b3c80b7dbfd7a2ae4-d2-1797791408-1797773408",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Fiorentina vs Bologna 5 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/universo/mono.m3u8?token=be59670823c4f8a2203237501f634a324d62359b-ed-1797791409-1797773409",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=universo",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Rayo Vallecano vs Málaga 1 (STRM85X)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/drm/canal-5mx-hd.html",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Rayo Vallecano vs Málaga 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney2/mono.m3u8?token=7aea507acd6d891985b0b5db883fb3570a5baff9-2d-1797791421-1797773421",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney2",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Rayo Vallecano vs Málaga 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espnplus1/mono.m3u8?token=1cc4e4bddcc8c7a2cca3f9dd833cd4687d27a9dd-b0-1797791422-1797773422",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnplus1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Rayo Vallecano vs Málaga 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn2cl/mono.m3u8?token=c6ceccc01820a5aec9869b7b949f006e876cc649-dd-1797791422-1797773422",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Rayo Vallecano vs Málaga 5 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn2ar/mono.m3u8?token=c305721c1b93241732abdeb2896eb26da3969864-d3-1797791423-1797773423",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2ar",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Rayo Vallecano vs Málaga 6 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn2/mono.m3u8?token=e0dac6bcb1fde8c63d6f06b31724783be99bfa41-13-1797791424-1797773424",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Rayo Vallecano vs Málaga 7 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espndeportes/mono.m3u8?token=b9f13b52cd9cd8904aa3396694319b0182234e4a-7d-1797791425-1797773425",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espndeportes",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] Albacete vs Mallorca 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/hyper1/mono.m3u8?token=e2eef86c892c37326a28d31ff9d10eed58f08d7c-63-1797791426-1797773426",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] Feyenoord vs Twente 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney3/mono.m3u8?token=4e456131b12f375245077d8052383102fbb39785-4a-1797791427-1797773427",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney3",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] Feyenoord vs Twente 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn4/mono.m3u8?token=784da307a4892522b638aebbfeb27d0903bb4d25-8a-1797791427-1797773427",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn4",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa de Francia] Castanet vs Olympique Marseille 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/winsports/mono.m3u8?token=2868eea79c6b6a03e7067c56104ee0b05db42d7a-17-1797791428-1797773428",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=winsports",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa de Francia] Olympique Lyonnais vs Nancy 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/beines/mono.m3u8?token=d75483efc5bc71c65af2d3d027520dc6c1c21b9a-7a-1797791429-1797773429",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=beines",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa de Francia] Olympique Lyonnais vs Nancy 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/winplus/mono.m3u8?token=24475b3012c096578851cb61f3ffe88065e6c21d-fe-1797791430-1797773430",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=winplus",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Premier League] Brighton & Hove Albion vs Ipswich Town 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney4/mono.m3u8?token=33e84c830027c855b7df862ec29a253f91785b85-ba-1797791431-1797773431",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney4",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Brighton & Hove Albion vs Ipswich Town 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/foxone1/mono.m3u8?token=07b8747b3216f9695bc43a3544a85288f31f1b63-4e-1797791432-1797773432",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Brighton & Hove Albion vs Ipswich Town 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn1cl/mono.m3u8?token=5200ed11acbfdd709489a50029af8d661d2a70fb-64-1797791433-1797773433",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn1cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Brighton & Hove Albion vs Ipswich Town 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espnar/mono.m3u8?token=9ca62a61b761923517a47f53912736dd27ea7088-f1-1797791433-1797773433",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnar",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Brighton & Hove Albion vs Ipswich Town 5 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn/mono.m3u8?token=7ade00ca901d7bfb85422141c9bf6328b958b92d-44-1797791434-1797773434",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Brighton & Hove Albion vs Ipswich Town 6 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/universo/mono.m3u8?token=f039a2e3c85cae5130cb85b2e1569a9d03748739-4d-1797791435-1797773435",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=universo",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Sunderland vs Crystal Palace 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney5/mono.m3u8?token=41ea0665617a9c1f79964d6fcad9876345d6c1d1-69-1797791436-1797773436",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney5",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Sunderland vs Crystal Palace 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/foxone2/mono.m3u8?token=330137cb7a9eeea1c419d6554f469581e4764b45-36-1797791437-1797773437",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone2",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Nottingham Forest vs Everton 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney6/mono.m3u8?token=cf0372a77237e244b67a94fda309b718b2e8a7a4-21-1797791438-1797773438",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney6",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Nottingham Forest vs Everton 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/max1/mono.m3u8?token=42fa1f44a079908b334f7c8ba08045cde3f1692e-82-1797791439-1797773439",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=max1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Torino vs Cagliari 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney7/mono.m3u8?token=89188038d02c05b152acf1d91800a78d4595f608-45-1797791440-1797773440",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney7",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Venezia vs Monza 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney8/mono.m3u8?token=59982ced689c7b8e51df0bf84ad564a70ac93375-bb-1797791440-1797773440",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney8",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Venezia vs Monza 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn3cl/mono.m3u8?token=7bc9fd34fd8b8a2b25742472bd1e2b30a1588d07-a0-1797791441-1797773441",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Venezia vs Monza 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn3/mono.m3u8?token=8d644afe1f74fcf96e16c690506ec8712570b3f4-76-1797791442-1797773442",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Freiburg vs Stuttgart 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney9/mono.m3u8?token=496149e59094d35b6e27e8471225c6168eb01d8c-80-1797791443-1797773443",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney9",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Freiburg vs Stuttgart 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/foxone3/mono.m3u8?token=49d1c9897603a7604bd1753e93c601c4b8178eed-1f-1797791444-1797773444",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone3",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Freiburg vs Stuttgart 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn5/mono.m3u8?token=09322603e4f5f2e3b04cd995ee0fa33af395d15d-41-1797791445-1797773445",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn5",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Freiburg vs Stuttgart 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/telemundo/mono.m3u8?token=b20bc1dc05df3cda8f6858c2b0693579028ecb0c-ea-1797791446-1797773446",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=telemundo",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Superliga de Grecia] Olympiakos Piraeus vs Panaitolikos 1 (STRM85X)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png",
+    "refer": "https://stream85x.sbs/drm/claro-sports-hd.html",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Superliga de Grecia] Olympiakos Piraeus vs Panaitolikos 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/clarosports/mono.m3u8?token=994475fdb8e1322ecad074a41f377edc50df2cbf-2a-1797791457-1797773457",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=clarosports",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Celta de Vigo vs Atlético Madrid 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney10/mono.m3u8?token=b5a56d15a21730361debd2023e14132f50ae92a0-d0-1797791458-1797773458",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney10",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Celta de Vigo vs Atlético Madrid 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espnplus2/mono.m3u8?token=03d7f1d0ef75dd7d07fc63f92d4e5fe154f57999-5e-1797791459-1797773459",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnplus2",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Celta de Vigo vs Atlético Madrid 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn2cl/mono.m3u8?token=9782e04ad9d47cd6e8a3707b894097b9b2ff5536-58-1797791460-1797773460",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Celta de Vigo vs Atlético Madrid 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn2ar/mono.m3u8?token=29c3256ffd69c3f287dd9990a702cf136d74e91f-6c-1797791461-1797773461",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2ar",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Celta de Vigo vs Atlético Madrid 5 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn2/mono.m3u8?token=3e4267bfa474fe009d2bcb87e06eba7a1f4f57c0-73-1797791462-1797773462",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Celta de Vigo vs Atlético Madrid 6 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espndeportes/mono.m3u8?token=349f68b540757bc706e88c4d4a9f2d5c70b9a3ba-e3-1797791463-1797773463",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espndeportes",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] Tenerife vs Real Oviedo 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/hyper1/mono.m3u8?token=d4d7be1e55b383632ce5d1f746eb7128461dcf62-9e-1797791463-1797773463",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] Go Ahead Eagles vs Ajax 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney11/mono.m3u8?token=d3eb0d3172c3ee40c8bbe59794f76a95465cccc7-be-1797791464-1797773464",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney11",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Eredivisie] Go Ahead Eagles vs Ajax 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn4/mono.m3u8?token=0028e2cc2685ddea745900aa8b257147ab372ab8-1d-1797791465-1797773465",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn4",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Super Lig] Beşiktaş vs Rizespor 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney12/mono.m3u8?token=d9faf446ec533932754efddc91e11eebfffd1350-90-1797791466-1797773466",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney12",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Super Lig] Beşiktaş vs Rizespor 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn7/mono.m3u8?token=60f5878f08ea314aeba813dccd37583c4933225c-13-1797791467-1797773467",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn7",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/foxone7/mono.m3u8?token=f810c83c0fce83e1349a646868f5b078b8c22c14-3e-1797791468-1797773468",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone7",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/foxdeportes/mono.m3u8?token=0c0bfcbe909af01d8f2157368f1c2f6d2dc62dbd-96-1797791469-1797773469",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxdeportes",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/sportv1/mono.m3u8?token=bac02ebab7b2746353150b3719761b9bb597de53-25-1797791469-1797773469",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=sportv1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Premier League] Arsenal vs Manchester United 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney13/mono.m3u8?token=e0f6a62eb9765e85c3dfaa6afc54cdbd4759e46a-fe-1797791470-1797773470",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney13",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs Manchester United 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/max2/mono.m3u8?token=2dfe87bdcd4a3df3f1cbfe8a9c2974c5a7b90df7-88-1797791471-1797773471",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=max2",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs Manchester United 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn1cl/mono.m3u8?token=962ddbb9d99b644da520b2a340a72b00c487dc49-dd-1797791472-1797773472",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn1cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs Manchester United 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espnar/mono.m3u8?token=2f9c97eed996426262921daaa4138f34566510c6-0-1797791473-1797773473",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnar",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs Manchester United 5 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn/mono.m3u8?token=87f0230eafe5fc3ce7001d55ab04dc85452dfecf-91-1797791474-1797773474",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Premier League] Arsenal vs Manchester United 6 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/telemundo/mono.m3u8?token=94d96d03a72dab77aa687e363091009acaac3df1-11-1797791475-1797773475",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=telemundo",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Union Berlin vs Hoffenheim 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney14/mono.m3u8?token=4cb663f679f5832d61ea4c5e9c8bb6c3063ff167-b2-1797791475-1797773475",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney14",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Union Berlin vs Hoffenheim 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/foxone4/mono.m3u8?token=611ffda74f96bfb3f1f7ed38cc60d5c8f7343b19-1-1797791476-1797773476",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone4",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Union Berlin vs Hoffenheim 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/universo/mono.m3u8?token=9874e505565cb33b8c31f20bc286c748ba855fc0-a1-1797791477-1797773477",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=universo",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa de Francia] Riviera vs Monaco 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/beines/mono.m3u8?token=3626231722367de2203b25f545532bc14d627868-bd-1797791478-1797773478",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=beines",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa de Francia] Riviera vs Monaco 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/winplus/mono.m3u8?token=aa79d79c34fbc502c312f44cf9b2beaf9b8f46d3-99-1797791479-1797773479",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=winplus",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Serie A] Genoa vs Udinese 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney15/mono.m3u8?token=a7cfc036e9bebe442656fcd666a1fddc4fa0ed7c-7d-1797791480-1797773480",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney15",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo Alavés vs Elche 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney16/mono.m3u8?token=4cd2bd42ca9dac918e47437bab73f510538930eb-70-1797791481-1797773481",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney16",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo Alavés vs Elche 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espnplus3/mono.m3u8?token=3d57704497fa5b61706692a3035dd43a90c74aac-5b-1797791482-1797773482",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnplus3",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo Alavés vs Elche 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn3cl/mono.m3u8?token=a56e697be2a88117f050dd5028f149e6a7c178c2-b5-1797791483-1797773483",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo Alavés vs Elche 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn3/mono.m3u8?token=c2ab8a52cebf53080a442dd07a9790ca60995dc4-c8-1797791484-1797773484",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo Alavés vs Elche 5 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espndeportes/mono.m3u8?token=26e42513b25f4137dcaf885b9d14bd9c70cbd188-eb-1797791485-1797773485",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espndeportes",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Getafe vs Levante 1 (STRM85X)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/drm/dsports-hd.html",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Getafe vs Levante 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espnplus4/mono.m3u8?token=cb91d2fa0aa9fb26388b14275798f0ee48c296ff-97-1797791497-1797773497",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnplus4",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Getafe vs Levante 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/dsportscl/mono.m3u8?token=f6c62bbc8caaf26eae7ddc41dda752616a9c6ab1-e7-1797791497-1797773497",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportscl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Getafe vs Levante 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/dsportsar/mono.m3u8?token=8358aa505682009ab63da3d9637d54f6164f2cf0-8d-1797791498-1797773498",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportsar",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] Sporting Gijón vs Leganés 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/hyper1/mono.m3u8?token=cef3c760ee5817f9cf03fd598be55edb1c7d84ba-7a-1797791499-1797773499",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] FC Andorra vs Cádiz 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/hyper2/mono.m3u8?token=4792ac646e114dbc4e772e5b76f1865dad4b9768-da-1797791500-1797773500",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper2",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[NFL] Bengals vs Panthers 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn5cl/mono.m3u8?token=9d264ec18a89f1adcaa43d67fddd72486f91ba03-5d-1797791501-1797773501",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn5cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Bengals vs Panthers 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn5/mono.m3u8?token=8eed0ab0d14b0f6c171bee55e7cdee871c49574b-9d-1797791502-1797773502",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn5",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Ravens vs Steelers 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn7/mono.m3u8?token=8d1ee5795bb843836139ffa358647214fe9d44d8-fd-1797791503-1797773503",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn7",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[Eredivisie] PSV vs PEC Zwolle 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney17/mono.m3u8?token=4c50343808048de4265060d329259767e85f5c22-a9-1797791504-1797773504",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney17",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Atalanta vs Napoli 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney18/mono.m3u8?token=9a4253c34430127120be2f25290c366bdcc7700b-b3-1797791504-1797773504",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney18",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Atalanta vs Napoli 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn3cl/mono.m3u8?token=48a0849a17ac26f80b243c587af01f9ab9be79d4-e8-1797791505-1797773505",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Serie A] Atalanta vs Napoli 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn3/mono.m3u8?token=4d60a05608164101bee5ca443c58003ea29ec03e-71-1797791506-1797773506",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn3",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Schalke 04 vs Borussia M'gladbach 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney19/mono.m3u8?token=741d1644492b697df1f8687d8714b9eb11b72ed3-d3-1797791507-1797773507",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney19",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Schalke 04 vs Borussia M'gladbach 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/foxone5/mono.m3u8?token=a47295e42da03b2fb9cd4491d4e9672411895448-79-1797791508-1797773508",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone5",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Bundesliga] Schalke 04 vs Borussia M'gladbach 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/universo/mono.m3u8?token=7caf220ece4535d0bf455b4349d3d234fb5b97ce-61-1797791509-1797773509",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=universo",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo La Coruña vs Real Madrid 1 (STRM85X)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/drm/dsports-hd.html",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo La Coruña vs Real Madrid 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espnplus5/mono.m3u8?token=2ee498983c6bcccf2d5ff3aad0b1ad1f446bc9fa-4d-1797791521-1797773521",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnplus5",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo La Coruña vs Real Madrid 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/dsportscl/mono.m3u8?token=180f50a5cf695f2408789add325f5321b642f242-9e-1797791522-1797773522",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportscl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo La Coruña vs Real Madrid 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/dsportsar/mono.m3u8?token=96813ec0c9b8c5747eab4b1bf417fb7cc054f97a-8f-1797791522-1797773522",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=dsportsar",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga] Deportivo La Coruña vs Real Madrid 5 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espndeportes/mono.m3u8?token=1539f447fbbae43cf5f68c4f671fa38d7f1a7eda-d7-1797791523-1797773523",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espndeportes",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[LaLiga 2] CD Castellon vs Granada 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/hyper1/mono.m3u8?token=e8daaf7655ee84b32b8b205216722615e2e38d96-52-1797791524-1797773524",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=hyper1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Soccer.Dummy.us"
+  },
+  "[Copa de Francia] Lens vs Reipertswiller 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/beines/mono.m3u8?token=9afade96889c3388d9e56900d9b4d2ca11518924-2e-1797791525-1797773525",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=beines",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Copa de Francia] Lens vs Reipertswiller 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/winplus/mono.m3u8?token=e0b4fad39ad1a49aa89c5d1cc1e4c48a069c5118-76-1797791526-1797773526",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=winplus",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[NBA] Wizards vs Nets 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba1/mono.m3u8?token=711482dd0cd2c3c07b47e898e9e556031846ebdb-a9-1797791527-1797773527",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=nba1",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Rockets vs Raptors 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba2/mono.m3u8?token=814b7e2edeae7dde25dcbba1fbe1cae9891f1f02-2e-1797791528-1797773528",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
     "refer": "https://stream85x.sbs/global1.php?channel=nba2",
-    "timestamp": 1797738300.0,
+    "timestamp": 1797774300.0,
     "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[NBA] Bulls vs Mavericks 1 (STRM85X)": {
-    "source": "https://99.envivos85x.beer/nba3/mono.m3u8?token=777a80fbcc81eff8bc16bc14ff7e177d0d2def2b-bf-1797755406-1797737406",
+  "[NBA] Suns vs Grizzlies 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba3/mono.m3u8?token=94c2246b5fa8fff54710b6a2e42dba72bf8aaac1-2f-1797791528-1797773528",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
     "refer": "https://stream85x.sbs/global1.php?channel=nba3",
-    "timestamp": 1797738300.0,
+    "timestamp": 1797774300.0,
     "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[NFL] Bears vs Bills 1 (STRM85X)": {
-    "source": "https://99.envivos85x.beer/espn3cl/mono.m3u8?token=faf643d5997029952bedc0b85baec4f3c9a20121-af-1797755407-1797737407",
+  "[NFL] Jets vs Cardinals 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn7/mono.m3u8?token=ed3409121b9e059b0531a9762f0adcb4f0735ccf-1d-1797791529-1797773529",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
-    "refer": "https://stream85x.sbs/global1.php?channel=espn3cl",
-    "timestamp": 1797738300.0,
+    "refer": "https://stream85x.sbs/global1.php?channel=espn7",
+    "timestamp": 1797774300.0,
     "tvg-id": "NFL.Dummy.us"
   },
-  "[NFL] Bears vs Bills 2 (STRM85X)": {
-    "source": "https://99.envivos85x.beer/espn3/mono.m3u8?token=0bc15cf18e8e668b3234128862f94ecbed8df0c0-fe-1797755408-1797737408",
+  "[NFL] Cowboys vs Rams 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn5cl/mono.m3u8?token=0c1fdc412a014b8798960ca95708709446c1b41e-fe-1797791530-1797773530",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
-    "refer": "https://stream85x.sbs/global1.php?channel=espn3",
-    "timestamp": 1797738300.0,
+    "refer": "https://stream85x.sbs/global1.php?channel=espn5cl",
+    "timestamp": 1797774300.0,
     "tvg-id": "NFL.Dummy.us"
   },
-  "[NBA] Lakers vs Nuggets 1 (STRM85X)": {
-    "source": "https://99.envivos85x.beer/disney1/mono.m3u8?token=3989192fffd6f5c8ff2614cae9b77ccdea14650e-c3-1797755408-1797737408",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://stream85x.sbs/global1.php?channel=disney1",
-    "timestamp": 1797738300.0,
-    "tvg-id": "NBA.Basketball.Dummy.us"
+  "[NFL] Cowboys vs Rams 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn5/mono.m3u8?token=139da89a0ac298a620de98c0738667a2dc8a90cb-65-1797791531-1797773531",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn5",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NFL.Dummy.us"
   },
-  "[NBA] Lakers vs Nuggets 2 (STRM85X)": {
-    "source": "https://99.envivos85x.beer/nba4/mono.m3u8?token=7879ec294eda24ee38aecb035cd52510d21da85d-5e-1797755409-1797737409",
+  "[NFL] Broncos vs Raiders 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/foxone6/mono.m3u8?token=0cf39dc9c303189f7212d5ed788d6e5e7363c690-d6-1797791532-1797773532",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=foxone6",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[Adiós Apache] Amistoso de despedida de Carlos Tevez 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/disney20/mono.m3u8?token=5897000663e78f8a843b71d5c0d9ad9ad3e1a308-5-1797791533-1797773533",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=disney20",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Adiós Apache] Amistoso de despedida de Carlos Tevez 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espnar/mono.m3u8?token=6a73ad5b5746bdaa499060904dffac0b46b32dc4-1a-1797791534-1797773534",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espnar",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Adiós Apache] Amistoso de despedida de Carlos Tevez 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn/mono.m3u8?token=e46895b52366c6ffd5abdddc83fb70c095a558da-82-1797791535-1797773535",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[Adiós Apache] Amistoso de despedida de Carlos Tevez 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn1cl/mono.m3u8?token=3808afb0de07d26f64a5038adbfd933aa0b22324-2e-1797791536-1797773536",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn1cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "Live.Event.us"
+  },
+  "[NBA] Jazz vs Cavaliers 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba4/mono.m3u8?token=8cb2e29c21ccb08337fa66ec76a44acccddd87fa-c9-1797791537-1797773537",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
     "refer": "https://stream85x.sbs/global1.php?channel=nba4",
-    "timestamp": 1797738300.0,
+    "timestamp": 1797774300.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Kings vs Heat 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba5/mono.m3u8?token=6bc401a6d47b4462cccf88e10782fcb86c1278c6-9b-1797791537-1797773537",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=nba5",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Thunder vs Hawks 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba6/mono.m3u8?token=79f0cf9868263ad042917a33d99663feb5b71dd5-6d-1797791538-1797773538",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=nba6",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Spurs vs Pelicans 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba7/mono.m3u8?token=32648b3f6212e87f9d2c69f6b48fdf939b0e0778-64-1797791539-1797773539",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=nba7",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Pistons vs Celtics 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba8/mono.m3u8?token=3bd87d8d60c4d18d651c0846ec8dfa8f92b4c173-60-1797791540-1797773540",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=nba8",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Warriors vs Bucks 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba9/mono.m3u8?token=17871d388323e422f4670f4f7d46d84a2626aa90-d3-1797791541-1797773541",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=nba9",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NFL] Lions vs Vikings 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn2cl/mono.m3u8?token=b485bd1591a38c7777a15474d464ab814a42868f-5a-1797791542-1797773542",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2cl",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Lions vs Vikings 2 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn2ar/mono.m3u8?token=3928403acdf9af509dcaa691dc94d67a19ecbd0a-49-1797791543-1797773543",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2ar",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Lions vs Vikings 3 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/espn2/mono.m3u8?token=778f78c8535d3c40e3cf86d54ad921ef31b48870-75-1797791544-1797773544",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=espn2",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Lions vs Vikings 4 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/universo/mono.m3u8?token=c25b3eabd6792e0ea62cebcc1e1c9ecd4cfe89c3-8e-1797791544-1797773544",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=universo",
+    "timestamp": 1797774300.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NBA] Pacers vs Clippers 1 (STRM85X)": {
+    "source": "https://99.envivos85x.beer/nba10/mono.m3u8?token=5995b0d74074f018705af54740d8f3ede18a7f8d-ae-1797791545-1797773545",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://stream85x.sbs/global1.php?channel=nba10",
+    "timestamp": 1797774300.0,
     "tvg-id": "NBA.Basketball.Dummy.us"
   }
 }
