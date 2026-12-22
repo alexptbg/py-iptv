@@ -1,352 +1,156 @@
 {
-  "[Super Lig] Trabzonspor vs Kocaelispor | ESPN 5 (TVF90)": {
-    "source": "https://5.ftlly.com:443/espn5/mono.m3u8?token=e432960c8d8d6bcaac12da7d39e7cb8418e52b9f-f8-1797877803-1797859803",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
-    "refer": "https://tvf90.com/1.php?stream=espn5",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Super Lig] Trabzonspor vs Kocaelispor | ESPN 5 | OP2 (TVF90)": {
-    "source": "https://14.ftlly.com:443/espn5/mono.m3u8?token=d1df19d6765c71c320a3069e53e5544890270172-c1-1797877803-1797859803",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
-    "refer": "https://tvf90.com/2.php?stream=espn5",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Super Lig] Trabzonspor vs Kocaelispor | ESPN 5 | OP3 (TVF90)": {
-    "source": "https://2.ftlly.com:443/espn5/mono.m3u8?token=662cfc35e3ec659f9184906ded814e673e8bcd5a-8a-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
-    "refer": "https://tvf90.com/3.php?stream=espn5",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Super Lig] Trabzonspor vs Kocaelispor | ESPN 5 | HD (TVF90)": {
-    "source": "https://2.ftlly.com:443/espn5/mono.m3u8?token=59a961acb8e60f235fa0c51bd1a1319e6c462096-c8-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
-    "refer": "https://tvf90.com/hd.php?stream=espn5",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Super Lig] Trabzonspor vs Kocaelispor | Disney+ (TVF90)": {
-    "source": "https://7.ftlly.com:443/disney1/mono.m3u8?token=3504acb32f1afe4a75bd13299da8619c461ee612-13-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
-    "refer": "https://tvf90.com/1.php?stream=disney1",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Super Lig] Trabzonspor vs Kocaelispor | ESPN 2 MX (TVF90)": {
-    "source": "https://12.ftlly.com:443/espn2mx/mono.m3u8?token=6c99d15296016d2e97af05dc198760eff60bc087-5-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
-    "refer": "https://tvf90.com/1.php?stream=espn2mx",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Super Lig] Trabzonspor vs Kocaelispor | Fox Sports (TVF90)": {
-    "source": "https://11.ftlly.com:443/foxsports/mono.m3u8?token=2eb6e1044fcf73ad4f2b0b6efc78fa30a2f5b207-c6-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
-    "refer": "https://tvf90.com/1.php?stream=foxsports",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Super Lig] Trabzonspor vs Kocaelispor | Fox Sports | OP2 (TVF90)": {
-    "source": "https://2.ftlly.com:443/foxsports/mono.m3u8?token=6de5902811227fada0dcf20b14b04b20c5c50928-bd-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
-    "refer": "https://tvf90.com/2.php?stream=foxsports",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Premier League] Chelsea vs Aston Villa | ESPN (TVF90)": {
-    "source": "https://8.ftlly.com:443/espn/mono.m3u8?token=ffa92296b0d59edc3dbdae5daaca16ad65e6a8b5-fd-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
-    "refer": "https://tvf90.com/canal.php?stream=espn",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Premier League] Chelsea vs Aston Villa | ESPN AR┃OP2 (TVF90)": {
-    "source": "https://2.ftlly.com:443/espn/mono.m3u8?token=f97773c56f1d6be4ebac8f942b6573d46a4c4d0a-82-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
-    "refer": "https://tvf90.com/2.php?stream=espn",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Premier League] Chelsea vs Aston Villa | ESPN AR┃OP3 (TVF90)": {
-    "source": "https://2.ftlly.com:443/espn/mono.m3u8?token=4815801ace6c5eddf29c5fde36133ddcf797dbe5-ed-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
-    "refer": "https://tvf90.com/3.php?stream=espn",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Premier League] Chelsea vs Aston Villa | Disney+ (TVF90)": {
-    "source": "https://11.ftlly.com:443/disney4/mono.m3u8?token=c8fc3b6cb864544680e96385cdb33ff6be8d78ca-79-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
-    "refer": "https://tvf90.com/1.php?stream=disney4",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Premier League] Chelsea vs Aston Villa | Universo (TVF90)": {
-    "source": "https://14.ftlly.com:443/universo/mono.m3u8?token=1230d0a5a999aa7a408c59c909979a3892cc389d-6-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
-    "refer": "https://tvf90.com/1.php?stream=universo",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Premier League] Chelsea vs Aston Villa | Universo | HD (TVF90)": {
-    "source": "https://13.ftlly.com:443/universo/mono.m3u8?token=458edc110866e84eabea8df70ffb6a6922e20f61-44-1797877804-1797859804",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
-    "refer": "https://tvf90.com/hd.php?stream=universo",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[NHL] Toronto Maple Leafs vs Washington Capitals | Disney+ (TVF90)": {
-    "source": "https://1.ftlly.com:443/disney2/mono.m3u8?token=fd2998d9fa669f2d79c788b63c6ad44e8169fbb7-98-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "https://tvf90.com/1.php?stream=disney2",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NHL.Hockey.Dummy.us"
-  },
-  "[NBA] Charlotte Hornets vs Philadelphia 76ers | Disney+ (TVF90)": {
-    "source": "https://8.ftlly.com:443/disney5/mono.m3u8?token=78a9b81b54436ce2c980ffaa30829461f51c64d7-c7-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://tvf90.com/1.php?stream=disney5",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NBA.Basketball.Dummy.us"
-  },
-  "[NBA] Charlotte Hornets vs Philadelphia 76ers | NBA (TVF90)": {
-    "source": "https://5.ftlly.com:443/nba02/mono.m3u8?token=7b6b0e8ca3f55ac6e71ca9b55410aecc5f69af1c-3d-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://tvf90.com/1.php?stream=nba02",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NBA.Basketball.Dummy.us"
-  },
-  "[NBA] Cleveland Cavaliers vs New York Knicks | Disney+ (TVF90)": {
-    "source": "https://12.ftlly.com:443/disney8/mono.m3u8?token=6abe92b7816908eb2a393a0bcd1fbe29c1edf897-4a-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://tvf90.com/1.php?stream=disney8",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NBA.Basketball.Dummy.us"
-  },
-  "[NBA] Cleveland Cavaliers vs New York Knicks | NBA (TVF90)": {
-    "source": "https://2.ftlly.com:443/nba01/mono.m3u8?token=c8929e42c28c7438443b8d511ac5becce3aa8009-ae-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://tvf90.com/1.php?stream=nba01",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NBA.Basketball.Dummy.us"
-  },
-  "[NBA] Cleveland Cavaliers vs New York Knicks | ESPN 2 MX (TVF90)": {
-    "source": "https://12.ftlly.com:443/espn2mx/mono.m3u8?token=c1216bb1cf98a939b3a6a850527ce726d99322f0-37-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://tvf90.com/1.php?stream=espn2mx",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NBA.Basketball.Dummy.us"
-  },
-  "[NBA] Brooklyn Nets vs Portland Trail Blazers | NBA (TVF90)": {
-    "source": "https://9.ftlly.com:443/nba05/mono.m3u8?token=fd7ddb4fa1171e121f1d1267cdec4c983c69bdd5-90-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://tvf90.com/1.php?stream=nba05",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NBA.Basketball.Dummy.us"
-  },
-  "[Primeira Liga] Rio Ave vs Benfica | DSports (TVF90)": {
-    "source": "https://1.ftlly.com:443/dsports/mono.m3u8?token=1f1f21fecc39561055fb8427dea3439cdb06ce8f-b0-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png",
-    "refer": "https://tvf90.com/plus1.php?stream=dsports",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[NBA] Miami Heat vs Chicago Bulls | NBA (TVF90)": {
-    "source": "https://10.ftlly.com:443/nba04/mono.m3u8?token=fce8a840fe4f6335ae3d40eb06b9376cb01968b1-eb-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://tvf90.com/1.php?stream=nba04",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NBA.Basketball.Dummy.us"
-  },
-  "[Pro League] Al Riyadh vs Al Hilal | Fox Sports 2 USA (TVF90)": {
-    "source": "https://10.ftlly.com:443/foxsports2_usa/mono.m3u8?token=8a4de18f5353cec3a2848613a4307eb21b846f35-62-1797877805-1797859805",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/1.php?stream=foxsports2_usa",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Live.Event.us"
-  },
-  "[Pro League] Al Riyadh vs Al Hilal | Fox Sports 2 USA | OP2 (TVF90)": {
-    "source": "https://1.ftlly.com:443/foxsports2_usa/mono.m3u8?token=842b7c169682348b16adf470a5cd26293132dbc7-e7-1797877805-1797859805",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/2.php?stream=foxsports2_usa",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Live.Event.us"
-  },
-  "[LaLiga SmartBank] Celta de Vigo II vs Eldense | LaLiga TV Hypermotion  (TVF90)": {
-    "source": "https://10.ftlly.com:443/hypermotion1/mono.m3u8?token=5232a68099249b276dbff646161208fc23ff2794-79-1797877805-1797859805",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/107.png",
-    "refer": "https://tvf90.com/1.php?stream=hypermotion1",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
   "[NBA] Minnesota Timberwolves vs Phoenix Suns | NBA (TVF90)": {
-    "source": "https://3.ftlly.com:443/nba08/mono.m3u8?token=984509f378b5ab5f46fa5afce0d889be82dbddd7-22-1797877806-1797859806",
+    "source": "https://13.ftlly.com:443/nba08/mono.m3u8?token=dccff3c2a909f9588651d485bb60a98754c0fbe2-6-1797928203-1797910203",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
     "refer": "https://tvf90.com/canal.php?stream=nba08",
-    "timestamp": 1797860700.0,
+    "timestamp": 1797911100.0,
     "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[NHL] Florida Panthers vs St. Louis Blues | Disney+ (TVF90)": {
-    "source": "https://8.ftlly.com:443/disney6/mono.m3u8?token=401b686aa7b644248f5aba4ce5d4fd6e6ccf317d-ab-1797877806-1797859806",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-    "refer": "https://tvf90.com/1.php?stream=disney6",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NHL.Hockey.Dummy.us"
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN 2 (TVF90)": {
+    "source": "https://8.ftlly.com:443/espn2/mono.m3u8?token=fb74eaf144874f53bd1c2f2581c6051148c3d652-eb-1797928203-1797910203",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/1.php?stream=espn2",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | Disney+ (TVF90)": {
+    "source": "https://10.ftlly.com:443/disney8/mono.m3u8?token=d6a7ef7568a8130cdeeb7dc48be072ab30827bbf-20-1797928203-1797910203",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/1.php?stream=disney8",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN 2 | OP2 (TVF90)": {
+    "source": "https://10.ftlly.com:443/espn2/mono.m3u8?token=6fcc63f0889dfdbbc75588e39989c2aae99552bc-74-1797928203-1797910203",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/2.php?stream=espn2",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN 2 | OP3 (TVF90)": {
+    "source": "https://4.ftlly.com:443/espn2/mono.m3u8?token=a15eb8454e184329300265a1b11e1a0aeaf8bcea-b4-1797928203-1797910203",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/3.php?stream=espn2",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN 2 | HD (TVF90)": {
+    "source": "https://13.ftlly.com:443/espn2/mono.m3u8?token=818fb80430cb80a385df13fed90d5efc9d8c8de2-63-1797928203-1797910203",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn2",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN USA (TVF90)": {
+    "source": "https://7.ftlly.com:443/espn_usa/mono.m3u8?token=3630b7797a6ba589fefc4e897ef14c12384324ec-3b-1797928203-1797910203",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/1.php?stream=espn_usa",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN 4 MX (TVF90)": {
+    "source": "https://2.ftlly.com:443/espn4mx/mono.m3u8?token=77f7d9c58d53e8fd012d9fc87507a52d71ad9b0f-e7-1797928204-1797910204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/1.php?stream=espn4mx",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN MX (TVF90)": {
+    "source": "https://8.ftlly.com:443/espnmx/mono.m3u8?token=4dea2391cbca8165f24a2f1593a633eb9d050949-f5-1797928204-1797910204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/1.php?stream=espnmx",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN MX | OP2 (TVF90)": {
+    "source": "https://7.ftlly.com:443/espnmx/mono.m3u8?token=fdf1e1b0c009326f6b2e28a7fc227455710914be-e2-1797928204-1797910204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/2.php?stream=espnmx",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN MX | OP3 (TVF90)": {
+    "source": "https://1.ftlly.com:443/espnmx/mono.m3u8?token=ce89c39766c792db4589432bb2cc5d6dee94d871-f0-1797928204-1797910204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/3.php?stream=espnmx",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN MX | HD (TVF90)": {
+    "source": "https://4.ftlly.com:443/espnmx/mono.m3u8?token=ccfb14f1797022c8c5f9bc9356b450b3c19d79d6-b4-1797928204-1797910204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/canal.php?stream=espnmx",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN Deportes (TVF90)": {
+    "source": "https://7.ftlly.com:443/espndeportes/mono.m3u8?token=b8d655611f29ef85c67fa7b8ebaaff604261bad9-db-1797928204-1797910204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/canal.php?stream=espndeportes",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN Deportes  | OP2 (TVF90)": {
+    "source": "https://1.ftlly.com:443/espndeportes/mono.m3u8?token=73dbf269b5ae834acb40e0fc92c0035cc5587b6c-17-1797928204-1797910204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/2.php?stream=espndeportes",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Kansas City Chiefs vs New England Patriots | ESPN Deportes  | OP3 (TVF90)": {
+    "source": "https://13.ftlly.com:443/espndeportes/mono.m3u8?token=05b546b5ae7a4a973fff5c444eb104f707c7d04a-86-1797928204-1797910204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/3.php?stream=espndeportes",
+    "timestamp": 1797911100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NBA] LA Clippers vs Denver Nuggets | NBA (TVF90)": {
+    "source": "https://4.ftlly.com:443/nba10/mono.m3u8?token=b22f8efb902f36dc1b4fc4f869a9d7e5fadb2487-22-1797928204-1797910204",
+    "logo": "https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png",
+    "refer": "https://tvf90.com/1.php?stream=nba10",
+    "timestamp": 1797911100.0,
+    "tvg-id": "Basketball.Dummy.us"
+  },
+  "[NBA] LA Clippers vs Denver Nuggets | ESPN 2 MX (TVF90)": {
+    "source": "https://2.ftlly.com:443/espn2mx/mono.m3u8?token=f948c80eb31afc2812b4a8b3be64398af8fd2d5c-34-1797928204-1797910204",
+    "logo": "https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png",
+    "refer": "https://tvf90.com/1.php?stream=espn2mx",
+    "timestamp": 1797911100.0,
+    "tvg-id": "Basketball.Dummy.us"
   },
   "[NHL] Vancouver Canucks vs Utah Mammoth | Disney+ (TVF90)": {
-    "source": "https://10.ftlly.com:443/disney9/mono.m3u8?token=63ac97160c97a2c062e76decbcd9c9909271d895-c3-1797877806-1797859806",
+    "source": "https://9.ftlly.com:443/disney9/mono.m3u8?token=91dfcbd71a1f7da379eb032259debbcc1ccac25f-1d-1797928204-1797910204",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://tvf90.com/1.php?stream=disney9",
-    "timestamp": 1797860700.0,
+    "timestamp": 1797911100.0,
     "tvg-id": "NHL.Hockey.Dummy.us"
   },
   "[NHL] Vegas Golden Knights vs Carolina Hurricanes | Disney+ (TVF90)": {
-    "source": "https://10.ftlly.com:443/disney10/mono.m3u8?token=c91141cd9d8a68edfc49b81eb3984aca20245864-30-1797877806-1797859806",
+    "source": "https://7.ftlly.com:443/disney10/mono.m3u8?token=d40bfa4b8ec6ca7599ea9387baaea33f9ebb88c1-a0-1797928205-1797910205",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://tvf90.com/1.php?stream=disney10",
-    "timestamp": 1797860700.0,
+    "timestamp": 1797911100.0,
     "tvg-id": "NHL.Hockey.Dummy.us"
   },
-  "[LaLiga] Athletic Club vs Real Betis | Dsports Argentina (TVF90)": {
-    "source": null,
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tv-90.com/drm/dsports.php",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[LaLiga] Athletic Club vs Real Betis | Dsports | 1 hd. (TVF90)": {
-    "source": null,
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tv-90.com/drm/dsports.php",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[LaLiga] Athletic Club vs Real Betis | DSports | HD (TVF90)": {
-    "source": null,
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tv-90.com/drm/dsports.php",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[LaLiga] Athletic Club vs Real Betis | DSports (TVF90)": {
-    "source": "https://14.ftlly.com:443/dsports/mono.m3u8?token=77011821bb9a0e53fa0d742a9bfc10bac8d66a29-69-1797877806-1797859806",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tvf90.com/plus1.php?stream=dsports",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[LaLiga] Athletic Club vs Real Betis | DSports | OP2 (TVF90)": {
-    "source": "https://7.ftlly.com:443/dsports/mono.m3u8?token=301fb4efeb87c5cd6d4260ed3da440125c7a6d82-4f-1797877806-1797859806",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tvf90.com/1.php?stream=dsports",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[LaLiga] Athletic Club vs Real Betis | DSports | OP3 (TVF90)": {
-    "source": "https://14.ftlly.com:443/dsports/mono.m3u8?token=87ac716dff35ba6e1cd5a6c607ca8036258f5887-5c-1797877806-1797859806",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tvf90.com/2.php?stream=dsports",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[LaLiga] Athletic Club vs Real Betis | ESPN Deportes (TVF90)": {
-    "source": "https://14.ftlly.com:443/espndeportes/mono.m3u8?token=85d658c6b5a8482449a807734db604648039458a-56-1797877806-1797859806",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tvf90.com/canal.php?stream=espndeportes",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[LaLiga] Athletic Club vs Real Betis | ESPN Deportes  | OP2 (TVF90)": {
-    "source": "https://5.ftlly.com:443/espndeportes/mono.m3u8?token=5413b70f13f7b50d354dd2a8590f53106f8472c2-b5-1797877807-1797859807",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tvf90.com/2.php?stream=espndeportes",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[LaLiga] Athletic Club vs Real Betis | ESPN Deportes  | OP3 (TVF90)": {
-    "source": "https://4.ftlly.com:443/espndeportes/mono.m3u8?token=20976eb865257b4c9869f371562cbd756c79f525-9b-1797877807-1797859807",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png",
-    "refer": "https://tvf90.com/3.php?stream=espndeportes",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[Primeira Liga] Famalicão vs Porto | DSports (TVF90)": {
-    "source": "https://8.ftlly.com:443/dsports/mono.m3u8?token=0800e19a0e26d157861c59e06479f3be86ae7bc6-6f-1797877807-1797859807",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png",
-    "refer": "https://tvf90.com/plus1.php?stream=dsports",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Soccer.Dummy.us"
-  },
-  "[NBA] Orlando Magic vs Sacramento Kings | NBA (TVF90)": {
-    "source": "https://6.ftlly.com:443/nba03/mono.m3u8?token=e9adea6341f613adc7a26ecc972c5e082a7a452d-4d-1797877807-1797859807",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-    "refer": "https://tvf90.com/1.php?stream=nba03",
-    "timestamp": 1797860700.0,
-    "tvg-id": "NBA.Basketball.Dummy.us"
-  },
   "[NBA] San Antonio Spurs vs Milwaukee Bucks | NBA (TVF90)": {
-    "source": "https://1.ftlly.com:443/nba07/mono.m3u8?token=2bf2e2bb2c1dcd75eb203324900ec3b9722cced3-57-1797877807-1797859807",
+    "source": "https://3.ftlly.com:443/nba07/mono.m3u8?token=ad68a7b3ab286f5ca6abaa79474490a3acb93948-3b-1797928205-1797910205",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
     "refer": "https://tvf90.com/1.php?stream=nba07",
-    "timestamp": 1797860700.0,
+    "timestamp": 1797911100.0,
     "tvg-id": "NBA.Basketball.Dummy.us"
   },
-  "[Pro League] Al Ittihad vs Al Shabab | FOX Deportes (TVF90)": {
-    "source": "https://1.ftlly.com:443/foxdeportes/mono.m3u8?token=8bcd7cc1a25df30f20c9aa582f512a7477dd2154-17-1797877807-1797859807",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/1.php?stream=foxdeportes",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Live.Event.us"
-  },
-  "[Pro League] Al Ittihad vs Al Shabab | FOX Deportes | OP2 (TVF90)": {
-    "source": "https://7.ftlly.com:443/foxdeportes/mono.m3u8?token=9198f97f8bb00df83707df1e0f8ac6b37f2b1e0a-51-1797877807-1797859807",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/2.php?stream=foxdeportes",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Live.Event.us"
-  },
-  "[Pro League] Al Ittihad vs Al Shabab | FOX Deportes | OP3 (TVF90)": {
-    "source": "https://9.ftlly.com:443/foxdeportes/mono.m3u8?token=fd2052ecb39ae2a371cd3776c6d3cffa3abff21c-4b-1797877807-1797859807",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/3.php?stream=foxdeportes",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Live.Event.us"
-  },
-  "[Pro League] Al Ittihad vs Al Shabab | FOX Deportes | HD (TVF90)": {
-    "source": "https://5.ftlly.com:443/foxdeportes/mono.m3u8?token=1aa76c89942f42621d9ef845214c43d32a006796-5-1797877807-1797859807",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/hd.php?stream=foxdeportes",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Live.Event.us"
-  },
-  "[Pro League] Al Ittihad vs Al Shabab | Fox Sports 2 USA (TVF90)": {
-    "source": "https://7.ftlly.com:443/foxsports2_usa/mono.m3u8?token=b5f97549cea148078ab73ea6b53d89966d694f39-94-1797877807-1797859807",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/1.php?stream=foxsports2_usa",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Live.Event.us"
-  },
-  "[Pro League] Al Ittihad vs Al Shabab | Fox Sports 2 USA | OP2 (TVF90)": {
-    "source": "https://1.ftlly.com:443/foxsports2_usa/mono.m3u8?token=2e3dee3a17349351191c7dbe96de6237bc181e92-5a-1797877807-1797859807",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/2.php?stream=foxsports2_usa",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Live.Event.us"
-  },
-  "[Pro League] Al Ittihad vs Al Shabab | FOX ONE (TVF90)": {
-    "source": null,
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tv-90.com/drm/foxonemx.php",
-    "timestamp": 1797860700.0,
-    "tvg-id": "Live.Event.us"
-  },
   "[NBA] Los Angeles Lakers vs Indiana Pacers | NBA (TVF90)": {
-    "source": "https://13.ftlly.com:443/nba09/mono.m3u8?token=bf201a536ce6650c8869031847ee4fea66f9dc4d-d4-1797877807-1797859807",
+    "source": "https://8.ftlly.com:443/nba09/mono.m3u8?token=6d913ce42f5b91f47174c5d0d2f1e2eb8ffd7704-38-1797928205-1797910205",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
     "refer": "https://tvf90.com/1.php?stream=nba09",
-    "timestamp": 1797860700.0,
+    "timestamp": 1797911100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] New Orleans Pelicans vs Memphis Grizzlies | NBA (TVF90)": {
+    "source": "https://7.ftlly.com:443/nba06/mono.m3u8?token=98cc7839c28a4d7ef0c6623469a402622aea0004-db-1797928205-1797910205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba06",
+    "timestamp": 1797911100.0,
     "tvg-id": "NBA.Basketball.Dummy.us"
   }
 }
