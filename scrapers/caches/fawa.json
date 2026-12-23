@@ -1,138 +1,114 @@
 {
-  "[Turkey Cup] Karagumruk vs Rizespor (FAWA)": {
-    "source": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
-    "logo": "https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png",
+  "[Saudi Super Cup] Al Ahli SC vs Al Nassr (FAWA)": {
+    "source": "http://193.47.62.56/hls/kzzzAX.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Karagumruk%20vs%20Rizespor.html"
+    "timestamp": 1798051500.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Al%20Ahli%20SC%20vs%20Al%20Nassr1.html"
   },
-  "[Turkey Cup] Erzurumspor vs Antalyaspor (FAWA)": {
+  "[Greece Super League] Olympiacos vs AEK Athens 1 (FAWA)": {
+    "source": "http://193.47.62.52/hls/F555AAAAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798051500.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Olympiacos%20vs%20AEK%20Athens.html"
+  },
+  "[Greece Super League] Olympiacos vs AEK Athens 2 (FAWA)": {
+    "source": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4590648_gqzm.m3u8?auth_key=1798052395-0-0-f039ad7d5e16d3ba81fe8cae9d09f00f&token=08300b0bd74a81e4&device=4&platform=rrty",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798051500.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Olympiacos%20vs%20AEK%20Athens%20---%20CH%202.html"
+  },
+  "[Basketball Euroleague] Zalgiris Kaunas vs Valencia (FAWA)": {
+    "source": "http://193.47.62.43/hls/F555AAAA.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798051500.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Zalgiris%20Kaunas%20vs%20Valencia.html"
+  },
+  "[Basketball Eurocup] Ulm vs PAOK (FAWA)": {
+    "source": "http://193.47.62.43/hls/F555AAA.m3u8",
+    "logo": "https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798051500.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Ulm%20vs%20PAOK.html"
+  },
+  "[Egypt Premier League] Zamalek vs El Gaish (FAWA)": {
+    "source": "http://193.47.62.43/hls/F555AA.m3u8",
+    "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798051500.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Zamalek%20vs%20El%20Gaish.html"
+  },
+  "[Egypt Premier League] Smouha vs Pyramids (FAWA)": {
+    "source": "http://193.47.62.43/hls/F555A.m3u8",
+    "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798051500.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Smouha%20vs%20Pyramids.html"
+  },
+  "[Morocco Botola Pro] Maghreb Fez vs Moghreb Tetouan (FAWA)": {
+    "source": "http://193.47.62.44/hls/kzzzAAq.m3u8",
+    "logo": "https://assets.footylogos.com/previews/botola-pro-1/botola-pro-1-logo-footylogos-320.webp",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798051500.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Maghreb%20Fez%20vs%20Moghreb%20Tetouan.html"
+  },
+  "[Portugal Liga 2] Portimonense vs Lusitania FC (FAWA)": {
+    "source": "http://193.47.62.41/hls/F555.m3u8",
+    "logo": "https://files.catbox.moe/s7w0we.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798051500.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Portimonense%20vs%20Lusitania%20FC.html"
+  },
+  "[Turkey Cup] Galatasaray vs Musspor (FAWA)": {
     "source": "http://193.47.62.55/hls/sjjj.m3u8",
     "logo": "https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
+    "timestamp": 1798051500.0,
     "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Erzurumspor%20vs%20Antalyaspor.html"
+    "link": "http://www.fawanews.sc/Galatasaray%20vs%20Musspor.html"
   },
-  "[Greece Cup] Aris vs Niki Volos (FAWA)": {
-    "source": "http://193.47.62.55/hls/sjjja.m3u8",
+  "[Greece Cup] PAOK vs AEL Larissa (FAWA)": {
+    "source": "http://193.47.62.47/hls/kzzzAA.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/en/c/cc/Greek_Football_Cup_logo.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
+    "timestamp": 1798051500.0,
     "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Aris%20vs%20Niki%20Volos.html"
+    "link": "http://www.fawanews.sc/PAOK%20vs%20AEL%20Larissa.html"
   },
-  "[Malaysia Super League] Terengganu vs Kuching City FC (FAWA)": {
-    "source": "http://193.47.62.55/hls/FYYYAAAQQQ.m3u8",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/7/73/Malaysian_Super_League_%282023%29.svg/revision/latest/scale-to-width-down/150",
+  "[Basketball Euroleague] Dubai vs Panathinaikos (FAWA)": {
+    "source": "http://193.47.62.48/hls/kzzz.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
+    "timestamp": 1798051500.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Dubai%20vs%20Panathinaikos.html"
+  },
+  "[Turkey Cup] Alanyaspor vs Trabzon FK (FAWA)": {
+    "source": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
+    "logo": "https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798051500.0,
     "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Terengganu%20vs%20Kuching%20City%20FC.html"
-  },
-  "[UAE League] Ittihad Kalba vs Bani Yas (FAWA)": {
-    "source": "http://193.47.62.55/hls/FYYYAAAQQ.m3u8",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Ittihad%20Kalba%20vs%20Bani%20Yas.html"
-  },
-  "[UAE League] Hatta vs United FC (FAWA)": {
-    "source": "http://193.47.62.55/hls/FYYYAAAQ.m3u8",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Hatta%20vs%20United%20FC.html"
+    "link": "http://www.fawanews.sc/Alanyaspor%20vs%20Trabzon%20FK.html"
   },
   "[Darts] Darts PDC World Championship (FAWA)": {
     "source": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
     "logo": "https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
+    "timestamp": 1798051500.0,
     "tvg-id": "Darts.Dummy.us",
     "link": "http://www.fawanews.sc/Darts%20PDC%20World%20Championship_9.html"
-  },
-  "[Saudi Division 1] Al Jabalain vs Al Adalah (FAWA)": {
-    "source": "http://193.47.62.55/hls/FYYYAAA.m3u8",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Al%20Jabalain%20vs%20Al%20Adalah.html"
-  },
-  "[Saudi Division 1] Al Najma vs Al Saqer (FAWA)": {
-    "source": "http://193.47.62.55/hls/FYYYAA.m3u8",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Al%20Najma%20vs%20Al%20Saqer.html"
-  },
-  "[Malaysia Super League] Johor DT vs Selangor (FAWA)": {
-    "source": "http://193.47.62.55/hls/FYYYA.m3u8",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/7/73/Malaysian_Super_League_%282023%29.svg/revision/latest/scale-to-width-down/150",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Johor%20DT%20vs%20Selangor.html"
-  },
-  "[Turkey Cup] Sivasspor vs Samsunspor (FAWA)": {
-    "source": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
-    "logo": "https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Sivasspor%20vs%20Samsunspor.html"
-  },
-  "[Indonesia Liga 1] Persib Bandung vs FC Bhayangkara (FAWA)": {
-    "source": "http://193.47.62.55/hls/FYYY.m3u8",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Persib%20Bandung%20vs%20FC%20Bhayangkara.html"
-  },
-  "[Horse Racing] Horse Racing 1 (FAWA)": {
-    "source": "http://193.47.62.55/hls/vavavava.m3u8",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Horse%20Racing%2011.html"
-  },
-  "[Horse Racing] Horse Racing 2 (FAWA)": {
-    "source": "http://193.47.62.55/hls/vavavavaq.m3u8",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Horse%20Racing%2022.html"
-  },
-  "[Thailand Thai league 1] Uthai Thani vs Buriram (FAWA)": {
-    "source": "http://193.47.62.55/hls/DPPPAAAAA.m3u8",
-    "logo": "https://assets.football-logos.cc/logos/thailand/1500x1500/thai-league-1.3069b0a9.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Uthai%20Thani%20vs%20Buriram.html"
-  },
-  "[Thailand Thai league 1] Sukhothai vs Pathum United (FAWA)": {
-    "source": "http://193.47.62.55/hls/DPPPAAAA.m3u8",
-    "logo": "https://assets.football-logos.cc/logos/thailand/1500x1500/thai-league-1.3069b0a9.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Sukhothai%20vs%20Pathum%20United.html"
-  },
-  "[Thailand Thai league 1] Rasisalai Utd vs Prachuap (FAWA)": {
-    "source": "http://193.47.62.55/hls/DPPPAAA.m3u8",
-    "logo": "https://assets.football-logos.cc/logos/thailand/1500x1500/thai-league-1.3069b0a9.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798033500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Rasisalai%20Utd%20vs%20Prachuap.html"
   }
 }
