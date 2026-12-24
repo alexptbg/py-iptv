@@ -1,114 +1,154 @@
 {
-  "[Saudi Super Cup] Al Ahli SC vs Al Nassr (FAWA)": {
-    "source": "http://193.47.62.56/hls/kzzzAX.m3u8",
+  "[NBA Basketball] Los Angeles Clippers vs Golden State Warriors 1 (FAWA)": {
+    "source": "http://193.47.62.55/hls/RRRR.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Los%20Angeles%20Clippers%20vs%20Golden%20State%20Warriors.html"
+  },
+  "[NBA Basketball] Los Angeles Clippers vs Golden State Warriors 2 (FAWA)": {
+    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4ae1d3fd-c129-4892-b74b-f1656623fec6/master.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Los%20Angeles%20Clippers%20vs%20Golden%20State%20Warriors%20---%20CH%202.html"
+  },
+  "[NBA Basketball] Los Angeles Lakers vs Denver Nuggets 1 (FAWA)": {
+    "source": "http://193.47.62.59/hls/DEDEDEAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Los%20Angeles%20Lakers%20vs%20Denver%20Nuggets.html"
+  },
+  "[NBA Basketball] Los Angeles Lakers vs Denver Nuggets 2 (FAWA)": {
+    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/48db964f-e632-4d81-bd8f-d73b60e8488d/master.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Los%20Angeles%20Lakers%20vs%20Denver%20Nuggets%20---%20CH%202.html"
+  },
+  "[NBA Basketball] Sacramento Kings vs Dallas Mavericks 1 (FAWA)": {
+    "source": "http://193.47.62.50/hls/POPOPOAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Sacramento%20Kings%20vs%20Dallas%20Mavericks.html"
+  },
+  "[NBA Basketball] Sacramento Kings vs Dallas Mavericks 2 (FAWA)": {
+    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5985fd61-51d5-4981-982e-b8e42ae16db1/master.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Sacramento%20Kings%20vs%20Dallas%20Mavericks%20---%20CH%202.html"
+  },
+  "[NBA Basketball] Phoenix Suns vs Indiana Pacers 1 (FAWA)": {
+    "source": "http://193.47.62.44/hls/KIKIKIAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Phoenix%20Suns%20vs%20Indiana%20Pacers.html"
+  },
+  "[NBA Basketball] Phoenix Suns vs Indiana Pacers 2 (FAWA)": {
+    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/274a85cc-097c-4afa-8e8b-fa69f00877fd/master.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Phoenix%20Suns%20vs%20Indiana%20Pacers%20---%20CH%202.html"
+  },
+  "[NBA Basketball] New Orleans Pelicans vs Oklahoma City Thunder 1 (FAWA)": {
+    "source": "http://193.47.62.41/hls/ATTTAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/New%20Orleans%20Pelicans%20vs%20Oklahoma%20City%20Thunder.html"
+  },
+  "[NBA Basketball] New Orleans Pelicans vs Oklahoma City Thunder 2 (FAWA)": {
+    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9b689929-6ee0-4013-905d-c1020e5f456c/master.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/New%20Orleans%20Pelicans%20vs%20Oklahoma%20City%20Thunder%20---%20CH%202.html"
+  },
+  "[NBA Basketball] Milwaukee Bucks vs Minnesota Timberwolves 1 (FAWA)": {
+    "source": "http://193.47.62.55/hls/RRRRA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Milwaukee%20Bucks%20vs%20Minnesota%20Timberwolves.html"
+  },
+  "[NBA Basketball] Milwaukee Bucks vs Minnesota Timberwolves 2 (FAWA)": {
+    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f4097df1-ae9f-4da7-be32-ed35d7fc7609/master.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Milwaukee%20Bucks%20vs%20Minnesota%20Timberwolves%20---%20CH%202.html"
+  },
+  "[NBA Basketball] Memphis Grizzlies vs Toronto Raptors 1 (FAWA)": {
+    "source": "http://193.47.62.50/hls/POPOPOA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.html"
+  },
+  "[NBA Basketball] Memphis Grizzlies vs Toronto Raptors 2 (FAWA)": {
+    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/0b19c37c-7bf1-426f-b9a3-a45a3cd98699/master.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Memphis%20Grizzlies%20vs%20Toronto%20Raptors%20---%20CH%202.html"
+  },
+  "[NBA Basketball] Boston Celtics vs Portland Trail Blazers 1 (FAWA)": {
+    "source": "http://193.47.62.50/hls/POPOPO.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Boston%20Celtics%20vs%20Portland%20Trail%20Blazers.html"
+  },
+  "[NBA Basketball] Boston Celtics vs Portland Trail Blazers 2 (FAWA)": {
+    "source": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/83fbc005-ea6f-4622-999a-27e22405ba62/master.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NBA.Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Boston%20Celtics%20vs%20Portland%20Trail%20Blazers%20---%20CH%202.html"
+  },
+  "[NCAA American Football] New Mexico vs Liberty Flames (FAWA)": {
+    "source": "http://193.47.62.48/hls/LFFF.m3u8",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798083900.0,
+    "tvg-id": "NCAA.Sports.Dummy.us",
+    "link": "http://www.fawanews.sc/New%20Mexico%20vs%20Liberty%20Flames.html"
+  },
+  "[AEW Wrestling] AEW Dynamite (FAWA)": {
+    "source": "http://193.47.62.41/hls/SASASASA.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Live.Event.us",
-    "link": "http://www.fawanews.sc/Al%20Ahli%20SC%20vs%20Al%20Nassr1.html"
+    "timestamp": 1798083900.0,
+    "tvg-id": "PPV.EVENTS.Dummy.us",
+    "link": "http://www.fawanews.sc/AEW%20Dynamite.html"
   },
-  "[Greece Super League] Olympiacos vs AEK Athens 1 (FAWA)": {
-    "source": "http://193.47.62.52/hls/F555AAAAA.m3u8",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png",
+  "[NCAA American Football] Oregon State vs Stanford (FAWA)": {
+    "source": "http://193.47.62.41/hls/NRRR.m3u8",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Olympiacos%20vs%20AEK%20Athens.html"
-  },
-  "[Greece Super League] Olympiacos vs AEK Athens 2 (FAWA)": {
-    "source": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4590648_gqzm.m3u8?auth_key=1798052395-0-0-f039ad7d5e16d3ba81fe8cae9d09f00f&token=08300b0bd74a81e4&device=4&platform=rrty",
-    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Olympiacos%20vs%20AEK%20Athens%20---%20CH%202.html"
-  },
-  "[Basketball Euroleague] Zalgiris Kaunas vs Valencia (FAWA)": {
-    "source": "http://193.47.62.43/hls/F555AAAA.m3u8",
-    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Zalgiris%20Kaunas%20vs%20Valencia.html"
-  },
-  "[Basketball Eurocup] Ulm vs PAOK (FAWA)": {
-    "source": "http://193.47.62.43/hls/F555AAA.m3u8",
-    "logo": "https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Ulm%20vs%20PAOK.html"
-  },
-  "[Egypt Premier League] Zamalek vs El Gaish (FAWA)": {
-    "source": "http://193.47.62.43/hls/F555AA.m3u8",
-    "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Zamalek%20vs%20El%20Gaish.html"
-  },
-  "[Egypt Premier League] Smouha vs Pyramids (FAWA)": {
-    "source": "http://193.47.62.43/hls/F555A.m3u8",
-    "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Smouha%20vs%20Pyramids.html"
-  },
-  "[Morocco Botola Pro] Maghreb Fez vs Moghreb Tetouan (FAWA)": {
-    "source": "http://193.47.62.44/hls/kzzzAAq.m3u8",
-    "logo": "https://assets.footylogos.com/previews/botola-pro-1/botola-pro-1-logo-footylogos-320.webp",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Maghreb%20Fez%20vs%20Moghreb%20Tetouan.html"
-  },
-  "[Portugal Liga 2] Portimonense vs Lusitania FC (FAWA)": {
-    "source": "http://193.47.62.41/hls/F555.m3u8",
-    "logo": "https://files.catbox.moe/s7w0we.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Portimonense%20vs%20Lusitania%20FC.html"
-  },
-  "[Turkey Cup] Galatasaray vs Musspor (FAWA)": {
-    "source": "http://193.47.62.55/hls/sjjj.m3u8",
-    "logo": "https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Galatasaray%20vs%20Musspor.html"
-  },
-  "[Greece Cup] PAOK vs AEL Larissa (FAWA)": {
-    "source": "http://193.47.62.47/hls/kzzzAA.m3u8",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/c/cc/Greek_Football_Cup_logo.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/PAOK%20vs%20AEL%20Larissa.html"
-  },
-  "[Basketball Euroleague] Dubai vs Panathinaikos (FAWA)": {
-    "source": "http://193.47.62.48/hls/kzzz.m3u8",
-    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Basketball.Dummy.us",
-    "link": "http://www.fawanews.sc/Dubai%20vs%20Panathinaikos.html"
-  },
-  "[Turkey Cup] Alanyaspor vs Trabzon FK (FAWA)": {
-    "source": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
-    "logo": "https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Soccer.Dummy.us",
-    "link": "http://www.fawanews.sc/Alanyaspor%20vs%20Trabzon%20FK.html"
-  },
-  "[Darts] Darts PDC World Championship (FAWA)": {
-    "source": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
-    "logo": "https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png",
-    "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798051500.0,
-    "tvg-id": "Darts.Dummy.us",
-    "link": "http://www.fawanews.sc/Darts%20PDC%20World%20Championship_9.html"
+    "timestamp": 1798083900.0,
+    "tvg-id": "NCAA.Sports.Dummy.us",
+    "link": "http://www.fawanews.sc/Oregon%20State%20vs%20Stanford.html"
   }
 }
