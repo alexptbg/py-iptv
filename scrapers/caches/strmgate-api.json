@@ -10,7 +10,7 @@
     "sport": "ufc",
     "sport_label": "UFC",
     "league": "UFC",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2026-12-24T12:00:00+00:00",
     "end_at": "2026-12-24T22:00:00+00:00",
@@ -58,7 +58,7 @@
     "sport": "nfl",
     "sport_label": "NFL",
     "league": "NFL",
-    "status": "upcoming",
+    "status": "live",
     "raw_status": "scheduled",
     "start_at": "2026-12-25T01:15:00+00:00",
     "end_at": "2026-12-25T05:15:00+00:00",
@@ -94,6 +94,6 @@
       "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401873140.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": [],
-    "timestamp": 1798119900.0
+    "timestamp": 1798170300.0
   }
 ]
