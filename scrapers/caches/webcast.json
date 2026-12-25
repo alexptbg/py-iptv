@@ -1,25 +1,41 @@
 {
-  "[NFL] Texans vs Eagles (WEBCAST)": {
-    "source": "https://webcast-origin.b-cdn.net/bcdn_token=gVyaGBBAFOcX2tgzFyTgBLXkeqGWDYYAu6SLqfY840k&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR%2F&expires=1798170424/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR/63.m3u8",
+  "[NFL] Packers vs Bears (WEBCAST)": {
+    "source": "https://webcast-origin.b-cdn.net/bcdn_token=rMY2XwLdIVNgOtpncy0YPXSZPsDyACXObwoVx-bgFTA&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFPMvpDqXJhuiARO0LO8B26%2F&expires=1798188423/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFPMvpDqXJhuiARO0LO8B26/51.m3u8",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
     "refer": "https://nflwebcast.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NFL.Dummy.us",
-    "link": "https://nflwebcast.com/philadelphia-eagles-live-stream-online-free/"
+    "link": "https://nflwebcast.com/chicago-bears-live-stream-online-free/"
+  },
+  "[NFL] Bills vs Broncos (WEBCAST)": {
+    "source": "https://webcast-origin.b-cdn.net/bcdn_token=oAJlPMMTfRMxgt8itHPzninBzGhPNX88GpUAtEfoCC4&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFiJ4YE54AJoYEdt7KlQSGf%2F&expires=1798188423/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFiJ4YE54AJoYEdt7KlQSGf/54.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://nflwebcast.com",
+    "timestamp": 1798188300.0,
+    "tvg-id": "NFL.Dummy.us",
+    "link": "https://nflwebcast.com/denver-broncos-live-stream-online-free/"
+  },
+  "[NFL] Rams vs Seahawks (WEBCAST)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://nflwebcast.com",
+    "timestamp": 1798188300.0,
+    "tvg-id": "NFL.Dummy.us",
+    "link": "https://nflwebcast.com/seattle-seahawks-live-stream-online-free/"
   },
   "[NHL] Lightning vs Panthers (WEBCAST)": {
-    "source": "https://webcast-origin.b-cdn.net/bcdn_token=rYsXmXD23wkwtfLECvW6SuuX6Cv5tvNhqxGJxuuD6xc&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi%2F&expires=1798170424/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi/170.m3u8",
+    "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/florida-panthers-live/"
   },
   "[NHL] Islanders vs Bruins (WEBCAST)": {
-    "source": "https://webcast-origin.b-cdn.net/bcdn_token=cKcGw11szYqrNwpWRaEEXdqVqMYVTyB_k0KKrLBJBkY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw%2F&expires=1798170424/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw/168.m3u8",
+    "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/boston-bruins-live/"
   },
@@ -27,7 +43,7 @@
     "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/buffalo-sabres-live/"
   },
@@ -35,7 +51,7 @@
     "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/montreal-canadiens-live/"
   },
@@ -43,7 +59,7 @@
     "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/carolina-hurricanes-live/"
   },
@@ -51,7 +67,7 @@
     "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/nashville-predators-live/"
   },
@@ -59,7 +75,7 @@
     "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/minnesota-wild-live/"
   },
@@ -67,7 +83,7 @@
     "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/washington-capitals-live/"
   },
@@ -75,7 +91,7 @@
     "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/calgary-flames-live/"
   },
@@ -83,7 +99,7 @@
     "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/los-angeles-kings-live/"
   },
@@ -91,7 +107,7 @@
     "source": null,
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
     "refer": "https://slapstreams.com",
-    "timestamp": 1798170300.0,
+    "timestamp": 1798188300.0,
     "tvg-id": "NHL.Hockey.Dummy.us",
     "link": "https://slapstreams.com/san-jose-sharks-live/"
   }
