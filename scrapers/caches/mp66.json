@@ -1,9 +1,16 @@
 {
-  "[NBA] Portland Trail Blazers vs Washington Wizards (MP66)": {
-    "source": "https://node-c899cd92.mlb9.com/6b307baf.463c1904i21a2d4d4.202f0.c74cecea/free.live.nba/master.m3u8",
+  "[NBA] Memphis Grizzlies vs Los Angeles Clippers (MP66)": {
+    "source": "https://node-9b5feb01.mlb9.com/6b30fa3f.4e7cda26i21a2d4d4.20353.b4b782ae/free.live.nba/master.m3u8",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
     "refer": "https://nba24all.ir",
-    "timestamp": 1798308000.0,
+    "timestamp": 1798342200.0,
     "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NHL] Vancouver Canucks vs Calgary Flames (MP66)": {
+    "source": "https://node-4a1f1903.mlb9.com/6b30fa40.d78ecec4i21a2d4d4.20cae.58ee13a4/free.live.sportsnet/master.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
+    "refer": "https://nhl24all.ir",
+    "timestamp": 1798340400.0,
+    "tvg-id": "NHL.Hockey.Dummy.us"
   }
 }
