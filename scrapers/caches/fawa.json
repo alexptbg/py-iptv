@@ -1,17 +1,585 @@
 {
+  "[English Championship] Wrexham vs Blackburn Rovers 1 (FAWA)": {
+    "source": "http://193.47.62.44/hls/Y999.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Wrexham%20vs%20Blackburn%20Rovers.html"
+  },
+  "[English Championship] Wrexham vs Blackburn Rovers 2 (FAWA)": {
+    "source": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798570713-0-0-bce418a8369ff4ff82a80064aad0c9ea&token=f1354fd520fb6977&device=4&platform=rrty",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Wrexham%20vs%20Blackburn%20Rovers%20---%20CH%202.html"
+  },
+  "[Basketball Euroleague] Fenerbahce vs Panathinaikos (FAWA)": {
+    "source": "http://193.47.62.41/hls/QQQQAAAAQ.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Fenerbahce%20vs%20Panathinaikos.html"
+  },
+  "[Portugal Primeira Liga] Benfica vs Sporting Lisbon (FAWA)": {
+    "source": "http://193.47.62.41/hls/K555AAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Benfica%20vs%20Sporting%20Lisbon.html"
+  },
+  "[Hockey World Cup U20] Finland U20 vs USA U20 (FAWA)": {
+    "source": "http://193.47.62.41/hls/K555AA.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Finland%20U20%20vs%20USA%20U20.html"
+  },
+  "[English Premier League] Everton vs Manchester City (FAWA)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Everton%20vs%20Manchester%20City.html"
+  },
+  "[English Premier League] Tottenham vs Brighton (FAWA)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Tottenham%20vs%20Brighton.html"
+  },
+  "[English Premier League] Hull City vs Leeds United (FAWA)": {
+    "source": null,
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Hull%20City%20vs%20Leeds%20United.html"
+  },
+  "[English Championship] Southampton vs West Ham (FAWA)": {
+    "source": "http://193.47.62.55/hls/L111AA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Southampton%20vs%20West%20Ham.html"
+  },
+  "[English Championship] Birmingham vs Cardiff City (FAWA)": {
+    "source": "http://193.47.62.50/hls/J222AA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Birmingham%20vs%20Cardiff%20City.html"
+  },
+  "[English Championship] West Bromwich vs Preston (FAWA)": {
+    "source": "http://193.47.62.59/hls/B666AA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/West%20Bromwich%20vs%20Preston.html"
+  },
+  "[English Championship] Watford vs Wolves (FAWA)": {
+    "source": "http://193.47.62.44/hls/Y999AA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Watford%20vs%20Wolves.html"
+  },
+  "[English Championship] Swansea City vs QPR (FAWA)": {
+    "source": "http://193.47.62.55/hls/L111A.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Swansea%20City%20vs%20QPR.html"
+  },
+  "[English Championship] Norwich City vs Charlton (FAWA)": {
+    "source": "http://193.47.62.50/hls/J222A.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Norwich%20City%20vs%20Charlton.html"
+  },
+  "[English Championship] Millwall vs Portsmouth (FAWA)": {
+    "source": "http://193.47.62.59/hls/B666A.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Millwall%20vs%20Portsmouth.html"
+  },
+  "[English Championship] Middlesbrough vs Bolton (FAWA)": {
+    "source": "http://193.47.62.44/hls/Y999A.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Middlesbrough%20vs%20Bolton.html"
+  },
+  "[English Championship] Derby County vs Sheffield United (FAWA)": {
+    "source": "http://193.47.62.55/hls/L111.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Derby%20County%20vs%20Sheffield%20United.html"
+  },
+  "[English Championship] Burnley vs Lincoln (FAWA)": {
+    "source": "http://193.47.62.50/hls/J222.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Burnley%20vs%20Lincoln.html"
+  },
+  "[English Championship] Bristol City vs Stoke City (FAWA)": {
+    "source": "http://193.47.62.59/hls/B666.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Bristol%20City%20vs%20Stoke%20City.html"
+  },
+  "[English League One] Reading vs Peterborough (FAWA)": {
+    "source": "http://193.47.62.41/hls/K555A.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Reading%20vs%20Peterborough.html"
+  },
+  "[English League One] Wycombe vs Stevenage (FAWA)": {
+    "source": "http://193.47.62.41/hls/K555.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Wycombe%20vs%20Stevenage.html"
+  },
+  "[English League One] Wigan vs Notts County (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666AAAAQQQQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Wigan%20vs%20Notts%20County.html"
+  },
+  "[English League One] Stockport County vs Huddersfield (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666AAAAQQQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Stockport%20County%20vs%20Huddersfield.html"
+  },
+  "[English League One] Sheffield Wednesday vs Mansfield (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666AAAAQQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Sheffield%20Wednesday%20vs%20Mansfield.html"
+  },
+  "[English League One] Plymouth vs MK Dons (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666AAAAQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Plymouth%20vs%20MK%20Dons.html"
+  },
+  "[English League One] Leyton Orient vs Leicester City (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666AAAAQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Leyton%20Orient%20vs%20Leicester%20City.html"
+  },
+  "[English League One] Cambridge Utd vs Doncaster (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666AAAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Cambridge%20Utd%20vs%20Doncaster.html"
+  },
+  "[English League One] Bromley vs Oxford Utd (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666AAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Bromley%20vs%20Oxford%20Utd.html"
+  },
+  "[English League One] Blackpool vs Bradford City (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666AA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Blackpool%20vs%20Bradford%20City.html"
+  },
+  "[English League One] Barnsley vs Burton (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666A.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Barnsley%20vs%20Burton.html"
+  },
+  "[English League One] AFC Wimbledon vs Luton (FAWA)": {
+    "source": "http://193.47.62.41/hls/S666.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/25.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/AFC%20Wimbledon%20vs%20Luton.html"
+  },
+  "[English League Two] York City vs Fleetwood (FAWA)": {
+    "source": "http://193.47.62.41/hls/K555AAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/York%20City%20vs%20Fleetwood.html"
+  },
+  "[English League Two] Walsall vs Chesterfield (FAWA)": {
+    "source": "http://193.47.62.41/hls/K555AA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Walsall%20vs%20Chesterfield.html"
+  },
+  "[English League Two] Swindon vs Exeter (FAWA)": {
+    "source": "http://193.47.62.41/hls/K555A.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Swindon%20vs%20Exeter.html"
+  },
+  "[English League Two] Rochdale vs Salford (FAWA)": {
+    "source": "http://193.47.62.41/hls/K555.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Rochdale%20vs%20Salford.html"
+  },
+  "[English League Two] Port Vale vs Bristol Rovers (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333AAAAAQQQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Port%20Vale%20vs%20Bristol%20Rovers.html"
+  },
+  "[English League Two] Northampton vs Cheltenham (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333AAAAAQQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Northampton%20vs%20Cheltenham.html"
+  },
+  "[English League Two] Newport vs Shrewsbury (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333AAAAAQQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Newport%20vs%20Shrewsbury.html"
+  },
+  "[English League Two] Grimsby vs Oldham (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333AAAAAQ.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Grimsby%20vs%20Oldham.html"
+  },
+  "[English League Two] Gillingham vs Barnet (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333AAAAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Gillingham%20vs%20Barnet.html"
+  },
+  "[English League Two] Crewe vs Tranmere (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333AAAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Crewe%20vs%20Tranmere.html"
+  },
+  "[English League Two] Colchester vs Crawley (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333AAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Colchester%20vs%20Crawley.html"
+  },
+  "[English League Two] Accrington vs Rotherham (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333AA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/26.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Accrington%20vs%20Rotherham.html"
+  },
+  "[English National League] Wealdstone vs Eastleigh (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333A.m3u8",
+    "logo": "https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Wealdstone%20vs%20Eastleigh.html"
+  },
+  "[English National League] Boston Utd vs Harrogate (FAWA)": {
+    "source": "http://193.47.62.41/hls/P333.m3u8",
+    "logo": "https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Boston%20Utd%20vs%20Harrogate.html"
+  },
+  "[Basketball Euroleague] Real Madrid vs Dubai (FAWA)": {
+    "source": "http://193.47.62.41/hls/DHHHAA.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Real%20Madrid%20vs%20Dubai.html"
+  },
+  "[Basketball Euroleague] Partizan vs Zalgiris Kaunas (FAWA)": {
+    "source": "http://193.47.62.41/hls/DHHHA.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Partizan%20vs%20Zalgiris%20Kaunas.html"
+  },
+  "[Basketball Euroleague] Baskonia vs Valencia (FAWA)": {
+    "source": "http://193.47.62.41/hls/DHHH.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Baskonia%20vs%20Valencia.html"
+  },
   "[Darts] Darts PDC World Championship (FAWA)": {
     "source": "http://193.47.62.47/hls/LTTTAAAAAAQQQQ.m3u8",
     "logo": "https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Darts.Dummy.us",
     "link": "http://www.fawanews.sc/Darts%20PDC%20World%20Championship_10.html"
+  },
+  "[Hockey Spengler Cup] Collegiate Selects vs Adler Mannheim (FAWA)": {
+    "source": "http://193.47.62.41/hls/FRRRAAAAQ.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Collegiate%20Selects%20vs%20Adler%20Mannheim.html"
+  },
+  "[Basketball Euroleague] Hapoel Tel Aviv vs Maccabi Tel Aviv (FAWA)": {
+    "source": "http://193.47.62.41/hls/FRRRAAAA.m3u8",
+    "logo": "https://www.euroleaguebasketball.net/images/logo-default.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/Hapoel%20Tel%20Aviv%20vs%20Maccabi%20Tel%20Aviv.html"
+  },
+  "[English National League] Forest Green vs Solihull Moors (FAWA)": {
+    "source": "http://193.47.62.41/hls/FRRRAAA.m3u8",
+    "logo": "https://r2.thesportsdb.com/images/media/league/badge/5mq9v01752167973.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Forest%20Green%20vs%20Solihull%20Moors.html"
+  },
+  "[Portugal Primeira Liga] Casa Pia vs Famalicao (FAWA)": {
+    "source": "http://193.47.62.41/hls/FRRRAA.m3u8",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Casa%20Pia%20vs%20Famalicao.html"
+  },
+  "[Basketball Eurocup] PAOK vs Bahcesehir Kol (FAWA)": {
+    "source": "http://193.47.62.41/hls/FRRRA.m3u8",
+    "logo": "https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Basketball.Dummy.us",
+    "link": "http://www.fawanews.sc/PAOK%20vs%20Bahcesehir%20Kol.html"
+  },
+  "[Hockey World Cup U20] Switzerland U20 vs Czech Republic U20 (FAWA)": {
+    "source": "http://193.47.62.41/hls/FRRR.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Live.Event.us",
+    "link": "http://www.fawanews.sc/Switzerland%20U20%20vs%20Czech%20Republic%20U20.html"
+  },
+  "[Egypt Premier League] ZED vs Smouha (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLLAAAQQQQAA.m3u8",
+    "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/ZED%20vs%20Smouha.html"
+  },
+  "[Egypt Premier League] Modern Sport vs Al Masry (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLLAAAQQQQA.m3u8",
+    "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Modern%20Sport%20vs%20Al%20Masry.html"
+  },
+  "[Portugal Liga 2] Penafiel vs Amarante (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLLAAAQQQQ.m3u8",
+    "logo": "https://files.catbox.moe/s7w0we.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Penafiel%20vs%20Amarante.html"
+  },
+  "[Sweden HockeyAllsvenskan] Visby Roma vs Sodertalje (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLLAAAQQQ.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Ice.Hockey.Dummy.us",
+    "link": "http://www.fawanews.sc/Visby%20Roma%20vs%20Sodertalje.html"
+  },
+  "[Sweden HockeyAllsvenskan] Vimmerby vs AIK (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLLAAAQQ.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Ice.Hockey.Dummy.us",
+    "link": "http://www.fawanews.sc/Vimmerby%20vs%20AIK.html"
+  },
+  "[Sweden HockeyAllsvenskan] Ostersund vs Mora (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLLAAAQ.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Ice.Hockey.Dummy.us",
+    "link": "http://www.fawanews.sc/Ostersund%20vs%20Mora.html"
+  },
+  "[Sweden HockeyAllsvenskan] Oskarshamn vs Nybro (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLLAAA.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Ice.Hockey.Dummy.us",
+    "link": "http://www.fawanews.sc/Oskarshamn%20vs%20Nybro.html"
+  },
+  "[Sweden HockeyAllsvenskan] Leksand vs Vasteras (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLLAA.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Ice.Hockey.Dummy.us",
+    "link": "http://www.fawanews.sc/Leksand%20vs%20Vasteras.html"
+  },
+  "[Sweden HockeyAllsvenskan] BIK Karlskoga vs Kalmar (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLLA.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Ice.Hockey.Dummy.us",
+    "link": "http://www.fawanews.sc/BIK%20Karlskoga%20vs%20Kalmar.html"
+  },
+  "[Sweden HockeyAllsvenskan] Almtuna vs Modo (FAWA)": {
+    "source": "http://193.47.62.41/hls/SLLL.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Ice.Hockey.Dummy.us",
+    "link": "http://www.fawanews.sc/Almtuna%20vs%20Modo.html"
+  },
+  "[Israel Ligat ha'Al] Beitar Jerusalem vs Sakhnin (FAWA)": {
+    "source": "http://193.47.62.41/hls/QQQQAAAAQQ.m3u8",
+    "logo": "https://assets.footylogos.com/previews/israeli-premier-league/israeli-premier-league-logo-footylogos-1200.webp",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Beitar%20Jerusalem%20vs%20Sakhnin.html"
+  },
+  "[Israel Ligat ha'Al] Hapoel Petah Tikva vs Maccabi Haifa (FAWA)": {
+    "source": "http://193.47.62.41/hls/QQQQAAAA.m3u8",
+    "logo": "https://assets.footylogos.com/previews/israeli-premier-league/israeli-premier-league-logo-footylogos-1200.webp",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Hapoel%20Petah%20Tikva%20vs%20Maccabi%20Haifa.html"
+  },
+  "[Israel Ligat ha'Al] Kiryat Shmona vs Hapoel Jerusalem (FAWA)": {
+    "source": "http://193.47.62.41/hls/QQQQAAA.m3u8",
+    "logo": "https://assets.footylogos.com/previews/israeli-premier-league/israeli-premier-league-logo-footylogos-1200.webp",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Kiryat%20Shmona%20vs%20Hapoel%20Jerusalem.html"
+  },
+  "[Israel Ligat ha'Al] Ironi Tiberias vs Maccabi Petah Tikva (FAWA)": {
+    "source": "http://193.47.62.41/hls/QQQQAA.m3u8",
+    "logo": "https://assets.footylogos.com/previews/israeli-premier-league/israeli-premier-league-logo-footylogos-1200.webp",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Soccer.Dummy.us",
+    "link": "http://www.fawanews.sc/Ironi%20Tiberias%20vs%20Maccabi%20Petah%20Tikva.html"
+  },
+  "[MMA Fighting] MMA Oktagon 100 (FAWA)": {
+    "source": "http://193.47.62.41/hls/biii.m3u8",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "PPV.EVENTS.Dummy.us",
+    "link": "http://www.fawanews.sc/MMA%20Oktagon%20100.html"
+  },
+  "[NCAA Basketball] Clemson vss Virginia (FAWA)": {
+    "source": "http://193.47.62.55/hls/L111AAa.m3u8",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "NCAA.Sports.Dummy.us",
+    "link": "http://www.fawanews.sc/Clemson%20vss%20Virginia.html"
+  },
+  "[Cricket] India W vs South Africa W (FAWA)": {
+    "source": "http://193.47.62.44/hls/55666.m3u8",
+    "logo": "https://files.catbox.moe/rwd8mv.png",
+    "refer": "http://www.fawanews.sc/",
+    "timestamp": 1798569900.0,
+    "tvg-id": "Cricket.Dummy.us",
+    "link": "http://www.fawanews.sc/India%20W%20vs%20South%20Africa%20W.html"
   },
   "[UAE League] Al Ain vs Ajman (FAWA)": {
     "source": "http://193.47.62.41/hls/HEEEEAAAA.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Live.Event.us",
     "link": "http://www.fawanews.sc/Al%20Ain%20vs%20Ajman.html"
   },
@@ -19,7 +587,7 @@
     "source": "http://193.47.62.41/hls/HEEEEAA.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Soccer.Dummy.us",
     "link": "http://www.fawanews.sc/Al%20Wehda%20vs%20Jeddah.html"
   },
@@ -27,7 +595,7 @@
     "source": "http://193.47.62.41/hls/HEEEEA.m3u8",
     "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Soccer.Dummy.us",
     "link": "http://www.fawanews.sc/Wadi%20Degla%20vs%20Asyut%20Petroleum.html"
   },
@@ -35,7 +603,7 @@
     "source": "http://193.47.62.41/hls/HEEEE.m3u8",
     "logo": "https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Soccer.Dummy.us",
     "link": "http://www.fawanews.sc/El%20Gaish%20vs%20Ceramica%20Cleopatra.html"
   },
@@ -43,7 +611,7 @@
     "source": "http://193.47.62.41/hls/DJJJAAAA.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Live.Event.us",
     "link": "http://www.fawanews.sc/Ilves%20vs%20Davos.html"
   },
@@ -51,7 +619,7 @@
     "source": "http://193.47.62.41/hls/HEEEEAAA.m3u8",
     "logo": "https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Soccer.Dummy.us",
     "link": "http://www.fawanews.sc/Kagera%20Sugar%20vs%20Pamba.html"
   },
@@ -59,7 +627,7 @@
     "source": "http://193.47.62.41/hls/DJJJAAA.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Live.Event.us",
     "link": "http://www.fawanews.sc/United%20FC%20vs%20Khorfakkan.html"
   },
@@ -67,7 +635,7 @@
     "source": "http://193.47.62.41/hls/DJJJAA.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Live.Event.us",
     "link": "http://www.fawanews.sc/Al%20Sharjah%20vs%20Al%20Nasr.html"
   },
@@ -75,7 +643,7 @@
     "source": "http://193.47.62.41/hls/DJJJA.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Soccer.Dummy.us",
     "link": "http://www.fawanews.sc/Al%20Okhdood%20vs%20Al%20Orubah.html"
   },
@@ -83,7 +651,7 @@
     "source": "http://193.47.62.41/hls/DJJJ.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Soccer.Dummy.us",
     "link": "http://www.fawanews.sc/Al%20Bukiryah%20vs%20Al%20Najma.html"
   },
@@ -91,7 +659,7 @@
     "source": "http://193.47.62.55/hls/vavavava.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Live.Event.us",
     "link": "http://www.fawanews.sc/Horse%20Racing%2011.html"
   },
@@ -99,7 +667,7 @@
     "source": "http://193.47.62.55/hls/vavavavaq.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Live.Event.us",
     "link": "http://www.fawanews.sc/Horse%20Racing%2022.html"
   },
@@ -107,7 +675,7 @@
     "source": "http://193.47.62.41/hls/bbbba.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Live.Event.us",
     "link": "http://www.fawanews.sc/Alpine%20Skiing%20World%20Cup%20Austria_2.html"
   },
@@ -115,7 +683,7 @@
     "source": "http://193.47.62.41/hls/bbbb.m3u8",
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "http://www.fawanews.sc/",
-    "timestamp": 1798551900.0,
+    "timestamp": 1798569900.0,
     "tvg-id": "Live.Event.us",
     "link": "http://www.fawanews.sc/Alpine%20Skiing%20World%20Cup%20Italy_2.html"
   }
