@@ -1110,32 +1110,38 @@
     "logo": "https://logos.json.schedulesdirect.org/stationLogos/s30017_dark_360w_270h.png"
   },
   {
-    "name": "[Alpine Skiing] Alpine Skiing World Cup Austria (FAWA)",
-    "url": "http://193.47.62.55/hls/JJJJA.m3u8",
+    "name": "[American Football] SMU Mustangs at UCLA Bruins 1 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-77c2f3a61c2d8f2bcc4f.m3u8?cdn=1",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png"
+  },
+  {
+    "name": "[American Football] SMU Mustangs at UCLA Bruins 2 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-7427239e1f695b75ca54.m3u8?cdn=1",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png"
+  },
+  {
+    "name": "[Boxing] Mafia Boxing Ratiba ya Vitasa (FAWA)",
+    "url": "http://193.47.62.41/hls/S777a.m3u8",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[Cricket BBL] Adelaide Strikers vs Melbourne Stars (FAWA)",
-    "url": "http://193.47.62.55/hls/JJJJAA.m3u8",
+    "name": "[CFB] Nebraska vs Florida (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63751/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[Hockey World Cup U20] Finland U20 vs Slovakia U20 (FAWA)",
+    "url": "http://193.47.62.55/hls/5UUU.m3u8",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[Egypt Cup] Pyramids vs National Bank Egypt (FAWA)",
-    "url": "http://193.47.62.41/hls/F777AAAQAQ.m3u8",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
-  },
-  {
-    "name": "[Egypt Cup] Zamalek vs Enppi (FAWA)",
-    "url": "http://193.47.62.41/hls/F777AAAQAQQ.m3u8",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
-  },
-  {
-    "name": "[Hockey Spengler Cup] Frolunda vs Collegiate Selects (FAWA)",
-    "url": "http://193.47.62.41/hls/F777A.m3u8",
+    "name": "[Hockey World Cup U20] Latvia U20 vs Switzerland U20 (FAWA)",
+    "url": "http://193.47.62.55/hls/J888AAA.m3u8",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
@@ -1152,26 +1158,32 @@
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[Iraq Stars League] Al Gharraf vs Al Karma (FAWA)",
-    "url": "http://193.47.62.41/hls/F777AAA.m3u8",
+    "name": "[Ice Hockey] Carolina Hurricanes vs. Detroit Red Wings 1 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-95ff83c6161df74c5111.m3u8?cdn=1",
     "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
-    "name": "[Iraq Stars League] Al Karkh vs Zakho (FAWA)",
-    "url": "http://193.47.62.41/hls/F777AA.m3u8",
+    "name": "[Ice Hockey] Montreal Canadiens vs. Tampa Bay Lightning 1 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-417d1cb71976f1c5fb6f.m3u8?cdn=1",
     "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[Ice Hockey] Pittsburgh Penguins vs. Ottawa Senators 1 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-10480fd6f1deb7c1bbc3.m3u8?cdn=1",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[Ice Hockey] Washington Capitals vs. Columbus Blue Jackets 1 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-4cc7189d9aef9d626e4c.m3u8?cdn=1",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[Iraq Stars League] Naft Missan vs Karbala (FAWA)",
-    "url": "http://193.47.62.41/hls/F777AAA.m3u8",
-    "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
-  },
-  {
-    "name": "[Jordan Premier League] Doqarah vs Al Ramtha (FAWA)",
-    "url": "http://193.47.62.41/hls/F777AAAQ.m3u8",
+    "url": "http://193.47.62.41/hls/F777AA.m3u8",
     "group": "Live Events",
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
@@ -1182,70 +1194,202 @@
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
+    "name": "[NBA Basketball] Atlanta Hawks vs Milwaukee Bucks (FAWA)",
+    "url": "http://193.47.62.50/hls/SBBB.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+  },
+  {
+    "name": "[NBA Basketball] Charlotte Hornets vs San Antonio Spurs 1 (FAWA)",
+    "url": "http://193.47.62.55/hls/J888AAAA.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+  },
+  {
+    "name": "[NBA Basketball] Charlotte Hornets vs San Antonio Spurs 2 (FAWA)",
+    "url": "https://live-ng.kinescopecdn.net/d67425d6-f418-43d7-9726-3a9472e9e892/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+  },
+  {
+    "name": "[NBA Basketball] Cleveland Cavaliers vs Los Angeles Clippers (FAWA)",
+    "url": "http://193.47.62.59/hls/SBBBA.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+  },
+  {
+    "name": "[NBA Basketball] Indiana Pacers vs Orlando Magic (FAWA)",
+    "url": "http://193.47.62.44/hls/SBBBAA.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+  },
+  {
+    "name": "[NBA Basketball] Minnesota Timberwolves vs Denver Nuggets (FAWA)",
+    "url": "http://193.47.62.41/hls/SBBBAAA.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+  },
+  {
+    "name": "[NBA] Charlotte Hornets vs San Antonio Spurs (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63753/load-playlist",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+  },
+  {
+    "name": "[NBA] San Antonio Spurs vs Charlotte Hornets (MP66)",
+    "url": "https://node-d1d6a0d2.mlb9.com/6b37132f.e52f546ci21a2d4d4.20d9c.36e79352/free.live.nba/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+  },
+  {
+    "name": "[NBA] San Antonio Spurs vs Charlotte Hornets | English (STRMGATE)",
+    "url": "https://edge3.candyshop.st/live3/tv401910226/index.m3u8?st=dYTMpAfwJIOutTPNptlcXw&e=1798753503",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+  },
+  {
+    "name": "[NCAA American Football] Nebraska vs Florida Gators (FAWA)",
+    "url": "http://193.47.62.59/hls/J888.m3u8",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA American Football] Ole Miss vs USC (FAWA)",
+    "url": "http://193.47.62.59/hls/J888.m3u8",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA American Football] UCLA vs Southern Methodist (FAWA)",
+    "url": "http://193.47.62.55/hls/5UUUA.m3u8",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA Men] Appalachian State vs Troy (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63766/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA Women] Boston College Eagles vs Louisville Cardinals (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63749/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
+    "name": "[NCAA Women] Maine Black Bears vs Vermont Catamounts (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63752/load-playlist",
+    "group": "Live Events",
+    "logo": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png"
+  },
+  {
     "name": "[NFL] Ravens vs Bengals (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=1Q81EkL3h_Z78fjyFEh9LIza3SZ6A4754GX_zrK8VxI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF1JI8oJfhfsr3J4OxzBxnS%2F&expires=1798724823/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF1JI8oJfhfsr3J4OxzBxnS/52.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=EcyLBkKjdFC0ZK24xxzKYGqe6bPceETZ_mk-wCtBVGk&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF1JI8oJfhfsr3J4OxzBxnS%2F&expires=1798742824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF1JI8oJfhfsr3J4OxzBxnS/52.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
   },
   {
+    "name": "[NHL Hockey] Columbus Blue Jackets vs Washington Capitals (FAWA)",
+    "url": "https://live-ng.kinescopecdn.net/7b808676-7b2d-47aa-8a93-a5c724ecceb3/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[NHL Hockey] Detroit Red Wings vs Carolina Hurricanes (FAWA)",
+    "url": "https://live-ng.kinescopecdn.net/5a08031f-075a-4f77-b2eb-25d20df59b19/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[NHL Hockey] Ottawa Senators vs Pittsburgh Penguins (FAWA)",
+    "url": "https://live-ng.kinescopecdn.net/ab58df5f-bf33-4b23-8d72-4e152aee7cfb/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[NHL Hockey] Tampa Bay Lightning vs Montreal Canadiens (FAWA)",
+    "url": "https://live-ng.kinescopecdn.net/eeaf663d-1337-425a-8802-bf12ef1efd1a/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[NHL Hockey] Vegas Golden Knights vs St Louis Blues (FAWA)",
+    "url": "https://live-ng.kinescopecdn.net/b05df00e-4cfe-42fa-97d4-63b60da0ca92/master.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
     "name": "[NHL] Avalanche vs Utah (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=ElmZfBYOy4LONKc7bsRdz1oywVm0DaOotZB354jcvfk&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u%2F&expires=1798724824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u/89.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=b_B4pKRj-xyjTQoGQuDAn7vjXr_darPOqu9mC7RjbBM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u%2F&expires=1798742825/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u/89.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Blues vs Knights (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=ahs-chCEMr9zbo2LVvrYfIDfVr6r3zxQ7MVh5J8osxY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7Os5fYgy6wAOP9tpsG03Q%2F&expires=1798724824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7Os5fYgy6wAOP9tpsG03Q/96.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=hyhLSI5khfTSiy_n_Ic5AvHwpZ9YkMYDk35HjXMbKdY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7Os5fYgy6wAOP9tpsG03Q%2F&expires=1798742825/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7Os5fYgy6wAOP9tpsG03Q/96.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Canadiens vs Lightning (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=Dp2HOYAE5034r1n_expmNLUEeIoS_2ei3YOLLlRKY44&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg%2F&expires=1798724824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg/171.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=y0xjtgORlIyjisJwD_SL2Le6C0N2vUMIYEr9jKaivQo&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg%2F&expires=1798742824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg/171.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Capitals vs Jackets (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=datfKzD8Ra1GhUeKHcSIuQ693na1gxtnSDTVOPmAnEc&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32%2F&expires=1798724824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32/93.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=Eabz10XE63OeqnzxT7uPkuL1Hwwjim-xUA02QslkjLI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32%2F&expires=1798742824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32/93.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[NHL] Carolina Hurricanes vs Detroit Red Wings | English (STRMGATE)",
+    "url": "https://edge1.candyshop.st/live3/tv401893036/index.m3u8?st=0kXyD1vTZvqlav0wjxbfmg&e=1798753504",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Hurricanes vs Wings (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=ptWTUnmqLJPfV2mOROSRt2h1fygJ0NiTwQiugAGhsQg&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b%2F&expires=1798724824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b/178.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=-ulrUmVXMRxiwcJTHDC6Qla2jO1zAvHeffjdI0oTxmI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b%2F&expires=1798742824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b/178.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Jets vs Flames (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=tQOb-_NCxs8YoWs-M2UwHk3CpslwfeWxFlpaGdZLsVU&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW%2F&expires=1798724824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW/91.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=uW9iLQrlvksynnhFi-BXs68phLqGhOS32oHcsgMFHV0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW%2F&expires=1798742825/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW/91.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[NHL] Montreal Canadiens vs Tampa Bay Lightning | English (STRMGATE)",
+    "url": "https://edge1.candyshop.st/live3/tv401893037/index.m3u8?st=humuyjj0g0j5GxtjNQcxZw&e=1798753504",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Penguins vs Senators (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=-Q3KFbNBIOjCb1SQr3Sj5N5KQoR2smOFg60ojgphd3c&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s%2F&expires=1798724823/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s/102.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=4tEB93Nm4efEnGyGHd2j3dyaRJSmI1uR7ciS8C_cx8U&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s%2F&expires=1798742824/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s/102.m3u8",
+    "group": "Live Events",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+  },
+  {
+    "name": "[NHL] Pittsburgh Penguins vs Ottawa Senators | English (STRMGATE)",
+    "url": "https://edge.candyshop.st/live3/tv401893035/index.m3u8?st=904ExGt3QGgvbyCLbZ6Tew&e=1798753504",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[NHL] Rangers vs Stars (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=Cw5foluXynLLQv39RhB1wRry1Z5bdQDgiZrdpA2qztg&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe%2F&expires=1798724825/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe/104.m3u8",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=lVeROnfkRsP8bJZG5JuWpFY238lcy2yOgj8RanC3t44&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe%2F&expires=1798742825/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe/104.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
-    "name": "[POR TACA PORTUGAL] Estrela vs Felgueiras 1932 | English (STRMGATE)",
-    "url": "https://edge.candyshop.st/live3/tv401931826/index.m3u8?st=aHVd7GW90XkNDlOI-GO-4Q&e=1798735503",
+    "name": "[NHL] Washington Capitals vs Columbus Blue Jackets | English (STRMGATE)",
+    "url": "https://edge.candyshop.st/live3/tv401893038/index.m3u8?st=PC0l4wZRgYrkksJsL_bHRw&e=1798753505",
     "group": "Live Events",
-    "logo": "https://files.catbox.moe/jd3pxq.png"
-  },
-  {
-    "name": "[Portugal Cup] Felgueiras vs Estrela (FAWA)",
-    "url": "http://193.47.62.41/hls/F777.m3u8",
-    "group": "Live Events",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7b/Portugal_Cup_logo.svg/revision/latest/scale-to-width-down/500"
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
   },
   {
     "name": "[Pro League] Al Ittihad vs Al Taawon | Sportv BR (TVF90)",
@@ -1260,15 +1404,21 @@
     "logo": "https://files.catbox.moe/jd3pxq.png"
   },
   {
-    "name": "[Saudi Division 1] Damac vs Al Jabalain (FAWA)",
-    "url": "http://193.47.62.41/hls/F777AAAQA.m3u8",
-    "group": "Live Events",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png"
-  },
-  {
-    "name": "[Saudi Premier League] Al Ettifaq vs Al Fayha (FAWA)",
-    "url": "http://193.47.62.41/hls/F777AAAQAQQQ.m3u8",
+    "name": "[Saudi Premier League] Al Ittihad vs Al Taawon (FAWA)",
+    "url": "http://193.47.62.59/hls/J888A.m3u8",
     "group": "Live Events",
     "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png"
+  },
+  {
+    "name": "[Tanzania Federation Cup] Mlandege vs Mashujaa (FAWA)",
+    "url": "http://193.47.62.59/hls/J888AA.m3u8",
+    "group": "Live Events",
+    "logo": "https://files.catbox.moe/jd3pxq.png"
+  },
+  {
+    "name": "[World Junior Ice Hockey Championships] Latvia U20 vs Switzerland U20 (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/63748/load-playlist",
+    "group": "Live Events",
+    "logo": "https://files.catbox.moe/jd3pxq.png"
   }
 ]
