@@ -1,385 +1,241 @@
 [
   {
-    "id": "401893035",
-    "slug": "pittsburgh-penguins-vs-ottawa-senators-401893035",
-    "legacy_slug": "pittsburgh-penguins-vs-ottawa-senators",
+    "id": "soccer_401931826",
+    "slug": "estrela-vs-felgueiras-1932-soccer-401931826",
+    "legacy_slug": "estrela-vs-felgueiras-1932",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401893035",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
+    "external_id": "401931826",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "POR_TACA_PORTUGAL",
+    "status": "finished",
+    "raw_status": "finished",
+    "start_at": "2026-12-31T11:00:00+00:00",
+    "end_at": "2026-12-31T15:00:00+00:00",
+    "broadcast": "",
+    "home": {
+      "name": "Felgueiras 1932",
+      "logo": ""
+    },
+    "away": {
+      "name": "Estrela",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png"
+    },
+    "venue": {
+      "name": "Estádio Dr. Machado de Matos",
+      "city": "Felgueiras",
+      "state": "",
+      "country": "Portugal",
+      "summary": "Felgueiras, Portugal"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-soccer_401931826.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-soccer_401931826.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931826.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-soccer_401931826.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931826.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "soccer_401942566",
+    "slug": "puebla-vs-atlante-soccer-401942566",
+    "legacy_slug": "puebla-vs-atlante",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401942566",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "CLUB_FRIENDLY",
     "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-31T19:00:00+00:00",
-    "end_at": "2026-12-31T23:00:00+00:00",
-    "broadcast": "ESPN+",
+    "start_at": "2026-12-31T15:00:00+00:00",
+    "end_at": "2026-12-31T19:00:00+00:00",
+    "broadcast": "",
     "home": {
-      "name": "Ottawa Senators",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+      "name": "Atlante",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png"
     },
     "away": {
-      "name": "Pittsburgh Penguins",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+      "name": "Puebla",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png"
     },
     "venue": {
-      "name": "Canadian Tire Centre",
-      "city": "Ottawa",
-      "state": "ON",
-      "country": "Canada",
-      "summary": "Ottawa, ON, Canada"
+      "name": "CAR Atlante Cancha 1",
+      "city": "Mexico City",
+      "state": "",
+      "country": "Mexico",
+      "summary": "Mexico City, Mexico"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401893035.php",
+        "player_url": "https://embedme.st/play/game-soccer_401942566.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401893035.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893035.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-soccer_401942566.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942566.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401893035.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893035.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-soccer_401942566.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942566.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "401893036",
-    "slug": "carolina-hurricanes-vs-detroit-red-wings-401893036",
-    "legacy_slug": "carolina-hurricanes-vs-detroit-red-wings",
+    "id": "soccer_401942559",
+    "slug": "correcaminos-uat-vs-atletico-de-san-luis-soccer-401942559",
+    "legacy_slug": "correcaminos-uat-vs-atletico-de-san-luis",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401893036",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
+    "external_id": "401942559",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "CLUB_FRIENDLY",
     "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-31T19:00:00+00:00",
-    "end_at": "2026-12-31T23:00:00+00:00",
-    "broadcast": "ESPN+ / CARNHL / DSN",
+    "start_at": "2026-12-31T15:00:00+00:00",
+    "end_at": "2026-12-31T19:00:00+00:00",
+    "broadcast": "",
     "home": {
-      "name": "Detroit Red Wings",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+      "name": "Atlético de San Luis",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png"
     },
     "away": {
-      "name": "Carolina Hurricanes",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+      "name": "Correcaminos UAT",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8931.png"
     },
     "venue": {
-      "name": "Little Caesars Arena",
-      "city": "Detroit",
-      "state": "MI",
-      "country": "USA",
-      "summary": "Detroit, MI, USA"
+      "name": "Estadio Libertad Financiera",
+      "city": "San Luis Potosi",
+      "state": "",
+      "country": "Mexico",
+      "summary": "San Luis Potosi, Mexico"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401893036.php",
+        "player_url": "https://embedme.st/play/game-soccer_401942559.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401893036.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893036.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-soccer_401942559.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942559.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401893036.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893036.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-soccer_401942559.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942559.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "401893037",
-    "slug": "montreal-canadiens-vs-tampa-bay-lightning-401893037",
-    "legacy_slug": "montreal-canadiens-vs-tampa-bay-lightning",
+    "id": "soccer_401956652",
+    "slug": "tapatio-vs-leon-soccer-401956652",
+    "legacy_slug": "tapatio-vs-leon",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401893037",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
+    "external_id": "401956652",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "CLUB_FRIENDLY",
     "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-31T19:00:00+00:00",
-    "end_at": "2026-12-31T23:00:00+00:00",
-    "broadcast": "ESPN+ / The Spot - MTN",
+    "start_at": "2026-12-31T15:00:00+00:00",
+    "end_at": "2026-12-31T19:00:00+00:00",
+    "broadcast": "",
     "home": {
-      "name": "Tampa Bay Lightning",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+      "name": "León",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/228.png"
     },
     "away": {
-      "name": "Montreal Canadiens",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+      "name": "Tapatío",
+      "logo": ""
     },
     "venue": {
-      "name": "Benchmark International Arena",
-      "city": "Tampa",
-      "state": "FL",
-      "country": "USA",
-      "summary": "Tampa, FL, USA"
+      "name": "Estadio León",
+      "city": "León de los Aldamas",
+      "state": "",
+      "country": "Mexico",
+      "summary": "León de los Aldamas, Mexico"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401893037.php",
+        "player_url": "https://embedme.st/play/game-soccer_401956652.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401893037.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893037.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-soccer_401956652.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401956652.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401893037.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893037.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-soccer_401956652.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401956652.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "401893038",
-    "slug": "washington-capitals-vs-columbus-blue-jackets-401893038",
-    "legacy_slug": "washington-capitals-vs-columbus-blue-jackets",
+    "id": "soccer_401942535",
+    "slug": "necaxa-vs-queretaro-soccer-401942535",
+    "legacy_slug": "necaxa-vs-queretaro",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401893038",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
+    "external_id": "401942535",
+    "remote_node": "soccer",
+    "sport": "soccer",
+    "sport_label": "Soccer",
+    "league": "CLUB_FRIENDLY",
     "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-31T19:00:00+00:00",
-    "end_at": "2026-12-31T23:00:00+00:00",
-    "broadcast": "ESPN+ / CBJNHL / MNMT",
+    "start_at": "2026-12-31T15:00:00+00:00",
+    "end_at": "2026-12-31T19:00:00+00:00",
+    "broadcast": "",
     "home": {
-      "name": "Columbus Blue Jackets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+      "name": "Querétaro",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/222.png"
     },
     "away": {
-      "name": "Washington Capitals",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+      "name": "Necaxa",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png"
     },
     "venue": {
-      "name": "Nationwide Arena",
-      "city": "Columbus",
-      "state": "OH",
-      "country": "USA",
-      "summary": "Columbus, OH, USA"
+      "name": "Estadio Corregidora",
+      "city": "Santiago de Querétaro",
+      "state": "",
+      "country": "Mexico",
+      "summary": "Santiago de Querétaro, Mexico"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-401893038.php",
+        "player_url": "https://embedme.st/play/game-soccer_401942535.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-401893038.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893038.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-soccer_401942535.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942535.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-401893038.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893038.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401893039",
-    "slug": "st-louis-blues-vs-vegas-golden-knights-401893039",
-    "legacy_slug": "st-louis-blues-vs-vegas-golden-knights",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401893039",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-31T20:00:00+00:00",
-    "end_at": "2027-01-01T00:00:00+00:00",
-    "broadcast": "ESPN+ / Blues App / BN+ / ABC32 / Scripps Sports",
-    "home": {
-      "name": "Vegas Golden Knights",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
-    },
-    "away": {
-      "name": "St. Louis Blues",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
-    },
-    "venue": {
-      "name": "T-Mobile Arena",
-      "city": "Las Vegas",
-      "state": "NV",
-      "country": "USA",
-      "summary": "Las Vegas, NV, USA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401893039.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401893039.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893039.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401893039.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893039.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401891812",
-    "slug": "colorado-avalanche-vs-utah-mammoth-401891812",
-    "legacy_slug": "colorado-avalanche-vs-utah-mammoth",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401891812",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "finished",
-    "raw_status": "scheduled",
-    "start_at": "2026-12-31T23:00:00+00:00",
-    "end_at": "2027-01-01T03:00:00+00:00",
-    "broadcast": "TNT / truTV / TNT/truTV",
-    "home": {
-      "name": "Utah Mammoth",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
-    },
-    "away": {
-      "name": "Colorado Avalanche",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
-    },
-    "venue": {
-      "name": "Rice-Eccles Stadium",
-      "city": "Salt Lake City",
-      "state": "UT",
-      "country": "USA",
-      "summary": "Salt Lake City, UT, USA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401891812.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401891812.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401891812.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401891812.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401891812.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401893040",
-    "slug": "winnipeg-jets-vs-calgary-flames-401893040",
-    "legacy_slug": "winnipeg-jets-vs-calgary-flames",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401893040",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2027-01-01T01:00:00+00:00",
-    "end_at": "2027-01-01T05:00:00+00:00",
-    "broadcast": "ESPN+",
-    "home": {
-      "name": "Calgary Flames",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
-    },
-    "away": {
-      "name": "Winnipeg Jets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
-    },
-    "venue": {
-      "name": "Scotiabank Saddledome",
-      "city": "Calgary",
-      "state": "AB",
-      "country": "Canada",
-      "summary": "Calgary, AB, Canada"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401893040.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401893040.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893040.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401893040.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893040.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-    },
-    "aliases": []
-  },
-  {
-    "id": "401893041",
-    "slug": "new-york-rangers-vs-dallas-stars-401893041",
-    "legacy_slug": "new-york-rangers-vs-dallas-stars",
-    "custom_title": "",
-    "favorite": false,
-    "external_id": "401893041",
-    "remote_node": "usa",
-    "sport": "nhl",
-    "sport_label": "NHL",
-    "league": "NHL",
-    "status": "live",
-    "raw_status": "scheduled",
-    "start_at": "2027-01-01T02:00:00+00:00",
-    "end_at": "2027-01-01T06:00:00+00:00",
-    "broadcast": "ESPN+ / MSGSN / KDFI / Prime Video (Local)",
-    "home": {
-      "name": "Dallas Stars",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
-    },
-    "away": {
-      "name": "New York Rangers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
-    },
-    "venue": {
-      "name": "American Airlines Center",
-      "city": "Dallas",
-      "state": "TX",
-      "country": "USA",
-      "summary": "Dallas, TX, USA"
-    },
-    "streams": [
-      {
-        "player_url": "https://embedme.st/play/game-401893041.php",
-        "language": "EN",
-        "label": "English",
-        "variant_id": 0,
-        "url": "https://embedme.st/play/game-401893041.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893041.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
-      }
-    ],
-    "embed": {
-      "available": true,
-      "url": "https://embedme.st/play/game-401893041.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893041.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-soccer_401942535.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942535.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
@@ -682,7 +538,7 @@
     "sport": "nba",
     "sport_label": "NBA",
     "league": "NBA",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2027-01-01T01:00:00+00:00",
     "end_at": "2027-01-01T05:00:00+00:00",
@@ -730,7 +586,7 @@
     "sport": "nba",
     "sport_label": "NBA",
     "league": "NBA",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2027-01-01T01:00:00+00:00",
     "end_at": "2027-01-01T05:00:00+00:00",
@@ -778,7 +634,7 @@
     "sport": "nba",
     "sport_label": "NBA",
     "league": "NBA",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2027-01-01T02:00:00+00:00",
     "end_at": "2027-01-01T06:00:00+00:00",
@@ -826,7 +682,7 @@
     "sport": "nfl",
     "sport_label": "NFL",
     "league": "NFL",
-    "status": "live",
+    "status": "finished",
     "raw_status": "scheduled",
     "start_at": "2027-01-01T01:15:00+00:00",
     "end_at": "2027-01-01T05:15:00+00:00",
@@ -864,244 +720,388 @@
     "aliases": []
   },
   {
-    "id": "soccer_401931826",
-    "slug": "estrela-vs-felgueiras-1932-soccer-401931826",
-    "legacy_slug": "estrela-vs-felgueiras-1932",
+    "id": "401893035",
+    "slug": "pittsburgh-penguins-vs-ottawa-senators-401893035",
+    "legacy_slug": "pittsburgh-penguins-vs-ottawa-senators",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401931826",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "POR_TACA_PORTUGAL",
+    "external_id": "401893035",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
     "status": "finished",
-    "raw_status": "finished",
-    "start_at": "2026-12-31T11:00:00+00:00",
-    "end_at": "2026-12-31T15:00:00+00:00",
-    "broadcast": "",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-31T19:00:00+00:00",
+    "end_at": "2026-12-31T23:00:00+00:00",
+    "broadcast": "ESPN+",
     "home": {
-      "name": "Felgueiras 1932",
-      "logo": ""
+      "name": "Ottawa Senators",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
     },
     "away": {
-      "name": "Estrela",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png"
+      "name": "Pittsburgh Penguins",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
     },
     "venue": {
-      "name": "Estádio Dr. Machado de Matos",
-      "city": "Felgueiras",
-      "state": "",
-      "country": "Portugal",
-      "summary": "Felgueiras, Portugal"
+      "name": "Canadian Tire Centre",
+      "city": "Ottawa",
+      "state": "ON",
+      "country": "Canada",
+      "summary": "Ottawa, ON, Canada"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401931826.php",
+        "player_url": "https://embedme.st/play/game-401893035.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401931826.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931826.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401893035.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893035.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401931826.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401931826.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401893035.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893035.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "soccer_401942566",
-    "slug": "puebla-vs-atlante-soccer-401942566",
-    "legacy_slug": "puebla-vs-atlante",
+    "id": "401893036",
+    "slug": "carolina-hurricanes-vs-detroit-red-wings-401893036",
+    "legacy_slug": "carolina-hurricanes-vs-detroit-red-wings",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401942566",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "CLUB_FRIENDLY",
+    "external_id": "401893036",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
     "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-31T15:00:00+00:00",
-    "end_at": "2026-12-31T19:00:00+00:00",
-    "broadcast": "",
+    "start_at": "2026-12-31T19:00:00+00:00",
+    "end_at": "2026-12-31T23:00:00+00:00",
+    "broadcast": "ESPN+ / CARNHL / DSN",
     "home": {
-      "name": "Atlante",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png"
+      "name": "Detroit Red Wings",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
     },
     "away": {
-      "name": "Puebla",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png"
+      "name": "Carolina Hurricanes",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
     },
     "venue": {
-      "name": "CAR Atlante Cancha 1",
-      "city": "Mexico City",
-      "state": "",
-      "country": "Mexico",
-      "summary": "Mexico City, Mexico"
+      "name": "Little Caesars Arena",
+      "city": "Detroit",
+      "state": "MI",
+      "country": "USA",
+      "summary": "Detroit, MI, USA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401942566.php",
+        "player_url": "https://embedme.st/play/game-401893036.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401942566.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942566.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401893036.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893036.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401942566.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942566.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401893036.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893036.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "soccer_401942559",
-    "slug": "correcaminos-uat-vs-atletico-de-san-luis-soccer-401942559",
-    "legacy_slug": "correcaminos-uat-vs-atletico-de-san-luis",
+    "id": "401893037",
+    "slug": "montreal-canadiens-vs-tampa-bay-lightning-401893037",
+    "legacy_slug": "montreal-canadiens-vs-tampa-bay-lightning",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401942559",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "CLUB_FRIENDLY",
+    "external_id": "401893037",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
     "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-31T15:00:00+00:00",
-    "end_at": "2026-12-31T19:00:00+00:00",
-    "broadcast": "",
+    "start_at": "2026-12-31T19:00:00+00:00",
+    "end_at": "2026-12-31T23:00:00+00:00",
+    "broadcast": "ESPN+ / The Spot - MTN",
     "home": {
-      "name": "Atlético de San Luis",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png"
+      "name": "Tampa Bay Lightning",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
     },
     "away": {
-      "name": "Correcaminos UAT",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8931.png"
+      "name": "Montreal Canadiens",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
     },
     "venue": {
-      "name": "Estadio Libertad Financiera",
-      "city": "San Luis Potosi",
-      "state": "",
-      "country": "Mexico",
-      "summary": "San Luis Potosi, Mexico"
+      "name": "Benchmark International Arena",
+      "city": "Tampa",
+      "state": "FL",
+      "country": "USA",
+      "summary": "Tampa, FL, USA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401942559.php",
+        "player_url": "https://embedme.st/play/game-401893037.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401942559.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942559.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401893037.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893037.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401942559.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942559.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401893037.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893037.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "soccer_401956652",
-    "slug": "tapatio-vs-leon-soccer-401956652",
-    "legacy_slug": "tapatio-vs-leon",
+    "id": "401893038",
+    "slug": "washington-capitals-vs-columbus-blue-jackets-401893038",
+    "legacy_slug": "washington-capitals-vs-columbus-blue-jackets",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401956652",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "CLUB_FRIENDLY",
+    "external_id": "401893038",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
     "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-31T15:00:00+00:00",
-    "end_at": "2026-12-31T19:00:00+00:00",
-    "broadcast": "",
+    "start_at": "2026-12-31T19:00:00+00:00",
+    "end_at": "2026-12-31T23:00:00+00:00",
+    "broadcast": "ESPN+ / CBJNHL / MNMT",
     "home": {
-      "name": "León",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/228.png"
+      "name": "Columbus Blue Jackets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
     },
     "away": {
-      "name": "Tapatío",
-      "logo": ""
+      "name": "Washington Capitals",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
     },
     "venue": {
-      "name": "Estadio León",
-      "city": "León de los Aldamas",
-      "state": "",
-      "country": "Mexico",
-      "summary": "León de los Aldamas, Mexico"
+      "name": "Nationwide Arena",
+      "city": "Columbus",
+      "state": "OH",
+      "country": "USA",
+      "summary": "Columbus, OH, USA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401956652.php",
+        "player_url": "https://embedme.st/play/game-401893038.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401956652.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401956652.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401893038.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893038.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401956652.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401956652.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401893038.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893038.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": []
   },
   {
-    "id": "soccer_401942535",
-    "slug": "necaxa-vs-queretaro-soccer-401942535",
-    "legacy_slug": "necaxa-vs-queretaro",
+    "id": "401893039",
+    "slug": "st-louis-blues-vs-vegas-golden-knights-401893039",
+    "legacy_slug": "st-louis-blues-vs-vegas-golden-knights",
     "custom_title": "",
     "favorite": false,
-    "external_id": "401942535",
-    "remote_node": "soccer",
-    "sport": "soccer",
-    "sport_label": "Soccer",
-    "league": "CLUB_FRIENDLY",
+    "external_id": "401893039",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
     "status": "finished",
     "raw_status": "scheduled",
-    "start_at": "2026-12-31T15:00:00+00:00",
-    "end_at": "2026-12-31T19:00:00+00:00",
-    "broadcast": "",
+    "start_at": "2026-12-31T20:00:00+00:00",
+    "end_at": "2027-01-01T00:00:00+00:00",
+    "broadcast": "ESPN+ / Blues App / BN+ / ABC32 / Scripps Sports",
     "home": {
-      "name": "Querétaro",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/222.png"
+      "name": "Vegas Golden Knights",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
     },
     "away": {
-      "name": "Necaxa",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png"
+      "name": "St. Louis Blues",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
     },
     "venue": {
-      "name": "Estadio Corregidora",
-      "city": "Santiago de Querétaro",
-      "state": "",
-      "country": "Mexico",
-      "summary": "Santiago de Querétaro, Mexico"
+      "name": "T-Mobile Arena",
+      "city": "Las Vegas",
+      "state": "NV",
+      "country": "USA",
+      "summary": "Las Vegas, NV, USA"
     },
     "streams": [
       {
-        "player_url": "https://embedme.st/play/game-soccer_401942535.php",
+        "player_url": "https://embedme.st/play/game-401893039.php",
         "language": "EN",
         "label": "English",
         "variant_id": 0,
-        "url": "https://embedme.st/play/game-soccer_401942535.php",
-        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942535.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+        "url": "https://embedme.st/play/game-401893039.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893039.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
       }
     ],
     "embed": {
       "available": true,
-      "url": "https://embedme.st/play/game-soccer_401942535.php",
-      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-soccer_401942535.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      "url": "https://embedme.st/play/game-401893039.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893039.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401891812",
+    "slug": "colorado-avalanche-vs-utah-mammoth-401891812",
+    "legacy_slug": "colorado-avalanche-vs-utah-mammoth",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401891812",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2026-12-31T23:00:00+00:00",
+    "end_at": "2027-01-01T03:00:00+00:00",
+    "broadcast": "TNT / truTV / TNT/truTV",
+    "home": {
+      "name": "Utah Mammoth",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+    },
+    "away": {
+      "name": "Colorado Avalanche",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+    },
+    "venue": {
+      "name": "Rice-Eccles Stadium",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "country": "USA",
+      "summary": "Salt Lake City, UT, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401891812.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401891812.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401891812.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401891812.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401891812.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401893040",
+    "slug": "winnipeg-jets-vs-calgary-flames-401893040",
+    "legacy_slug": "winnipeg-jets-vs-calgary-flames",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401893040",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2027-01-01T01:00:00+00:00",
+    "end_at": "2027-01-01T05:00:00+00:00",
+    "broadcast": "ESPN+",
+    "home": {
+      "name": "Calgary Flames",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+    },
+    "away": {
+      "name": "Winnipeg Jets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+    },
+    "venue": {
+      "name": "Scotiabank Saddledome",
+      "city": "Calgary",
+      "state": "AB",
+      "country": "Canada",
+      "summary": "Calgary, AB, Canada"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401893040.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401893040.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893040.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401893040.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893040.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+    },
+    "aliases": []
+  },
+  {
+    "id": "401893041",
+    "slug": "new-york-rangers-vs-dallas-stars-401893041",
+    "legacy_slug": "new-york-rangers-vs-dallas-stars",
+    "custom_title": "",
+    "favorite": false,
+    "external_id": "401893041",
+    "remote_node": "usa",
+    "sport": "nhl",
+    "sport_label": "NHL",
+    "league": "NHL",
+    "status": "finished",
+    "raw_status": "scheduled",
+    "start_at": "2027-01-01T02:00:00+00:00",
+    "end_at": "2027-01-01T06:00:00+00:00",
+    "broadcast": "ESPN+ / MSGSN / KDFI / Prime Video (Local)",
+    "home": {
+      "name": "Dallas Stars",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+    },
+    "away": {
+      "name": "New York Rangers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+    },
+    "venue": {
+      "name": "American Airlines Center",
+      "city": "Dallas",
+      "state": "TX",
+      "country": "USA",
+      "summary": "Dallas, TX, USA"
+    },
+    "streams": [
+      {
+        "player_url": "https://embedme.st/play/game-401893041.php",
+        "language": "EN",
+        "label": "English",
+        "variant_id": 0,
+        "url": "https://embedme.st/play/game-401893041.php",
+        "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893041.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
+      }
+    ],
+    "embed": {
+      "available": true,
+      "url": "https://embedme.st/play/game-401893041.php",
+      "html": "<iframe title=\"Live player\" src=\"https://embedme.st/play/game-401893041.php\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"
     },
     "aliases": [],
-    "timestamp": 1798775100.0
+    "timestamp": 1798811100.0
   }
 ]
