@@ -1,37 +1,86 @@
 {
-  "[Pro League] Al Ittihad vs Al Taawon | Sportv BR (TVF90)": {
-    "source": "https://5.ftlly.com:443/sportv/mono.m3u8?token=95ec790c990864a2b0231ff405983eaf1b2d42d2-2e-1798741803-1798723803",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/1.php?stream=sportv",
-    "timestamp": 1798724700.0,
-    "tvg-id": "Live.Event.us"
+  "[NHL] Dallas Stars vs New York Rangers | Disney+ (TVF90)": {
+    "source": "https://7.ftlly.com:443/disney4/mono.m3u8?token=ffdd54a673ff9359f2ca51451e9c151b9fa1b90c-cb-1798792204-1798774204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
+    "refer": "https://tvf90.com/1.php?stream=disney4",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NHL.Hockey.Dummy.us"
   },
-  "[Pro League] Al Ittihad vs Al Taawon | Sportv BR HD (TVF90)": {
-    "source": "https://3.ftlly.com:443/sportv/mono.m3u8?token=c93226221a17b1900e8ac1aed07f376c42875b46-67-1798741803-1798723803",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/hd.php?stream=sportv",
-    "timestamp": 1798724700.0,
-    "tvg-id": "Live.Event.us"
+  "[NFL] Cincinnati Bengals vs Baltimore Ravens | ESPN 5 (TVF90)": {
+    "source": "https://12.ftlly.com:443/espn5/mono.m3u8?token=e5f8e327c85d3c9adbd596148f0bd3b33982a508-3e-1798792204-1798774204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/1.php?stream=espn5",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Cincinnati Bengals vs Baltimore Ravens | Disney+ (TVF90)": {
+    "source": "https://11.ftlly.com:443/disney2/mono.m3u8?token=17e09f122fcbf112032e9a296d11b959bf227fa0-3e-1798792204-1798774204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/1.php?stream=disney2",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Cincinnati Bengals vs Baltimore Ravens | ESPN 5 | OP2 (TVF90)": {
+    "source": "https://14.ftlly.com:443/espn5/mono.m3u8?token=0b20aaf0c6b3c62d90c0cefd0c1f0bebf1d9606b-b5-1798792204-1798774204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/2.php?stream=espn5",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Cincinnati Bengals vs Baltimore Ravens | ESPN 5 | OP3 (TVF90)": {
+    "source": "https://2.ftlly.com:443/espn5/mono.m3u8?token=759a00a782f61830b7712d8553971b2b16fd2ae7-e5-1798792204-1798774204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/3.php?stream=espn5",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NFL] Cincinnati Bengals vs Baltimore Ravens | ESPN 5 | HD (TVF90)": {
+    "source": "https://7.ftlly.com:443/espn5/mono.m3u8?token=4d225fc952ff873815394307c7817a83d36efeac-25-1798792204-1798774204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png",
+    "refer": "https://tvf90.com/hd.php?stream=espn5",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NFL.Dummy.us"
+  },
+  "[NBA] Phoenix Suns vs New York Knicks | NBA (TVF90)": {
+    "source": "https://3.ftlly.com:443/nba09/mono.m3u8?token=14de17fb8b95fb13e194e645e83c710efe079be3-a1-1798792204-1798774204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba09",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NHL] Calgary Flames vs Winnipeg Jets | Disney+ (TVF90)": {
+    "source": "https://6.ftlly.com:443/disney66/mono.m3u8?token=d1846e791dbf6e885c75930699b14312efd5f7d8-e3-1798792204-1798774204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
+    "refer": "https://tvf90.com/plus1.php?stream=disney66",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NHL.Hockey.Dummy.us"
   },
   "[Australia] A-League: Auckland vs Adelaide United | TNT Sports | 2HD (TVF90)": {
     "source": null,
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "https://tv-90.com/drm/tntsports2.php",
-    "timestamp": 1798724700.0,
+    "timestamp": 1798775100.0,
     "tvg-id": "Live.Event.us"
   },
   "[Australia] A-League: Auckland vs Adelaide United | TNT Sports | hd. (TVF90)": {
     "source": null,
     "logo": "https://files.catbox.moe/jd3pxq.png",
     "refer": "https://tv-90.com/drm/tntsports1.php",
-    "timestamp": 1798724700.0,
+    "timestamp": 1798775100.0,
     "tvg-id": "Live.Event.us"
   },
-  "[Live Event] SportsCenter | Disney+ (TVF90)": {
-    "source": "https://4.ftlly.com:443/disney61/mono.m3u8?token=f05d06dc16a072f4f34138205dd6bb3b561cd0a9-43-1798741803-1798723803",
-    "logo": "https://files.catbox.moe/jd3pxq.png",
-    "refer": "https://tvf90.com/plus1.php?stream=disney61",
-    "timestamp": 1798724700.0,
-    "tvg-id": "Live.Event.us"
+  "[NBA] New Orleans Pelicans vs Los Angeles Lakers | NBA (TVF90)": {
+    "source": "https://10.ftlly.com:443/nba07/mono.m3u8?token=a8e871e027ed5ccbf91c9f4d70cb4a8c0c38755b-f5-1798792204-1798774204",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/1.php?stream=nba07",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
+  },
+  "[NBA] Oklahoma City Thunder vs Miami Heat | NBA (TVF90)": {
+    "source": "https://10.ftlly.com:443/nba08/mono.m3u8?token=f4dc4d5cf038ed32b5d3add6693a022848543217-a6-1798792205-1798774205",
+    "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "refer": "https://tvf90.com/canal.php?stream=nba08",
+    "timestamp": 1798775100.0,
+    "tvg-id": "NBA.Basketball.Dummy.us"
   }
 }
