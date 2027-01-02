@@ -1,266 +1,601 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml"
 
-#EXTINF:-1 tvg-chno="1" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[AEW Wrestling] AEW New Years Smash (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[AEW Wrestling] AEW New Years Smash (FAWA)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Australia A-League] Canberra W vs Melbourne Victory W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png" group-title="Live Events",[Australia A-League] Canberra W vs Melbourne Victory W (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/GOOO.m3u8
+http://193.47.62.55/hls/bbbb.m3u8
 
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Burnley vs Sheffield United 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live Events",[Championship] Burnley vs Sheffield United 1 (STRM85X)
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Australia A-League] Sydney FC vs Brisbane Roar (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png" group-title="Live Events",[Australia A-League] Sydney FC vs Brisbane Roar (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/bbbb.m3u8
+
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Australia A-League] Sydney W vs Brisbane Roar W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png" group-title="Live Events",[Australia A-League] Sydney W vs Brisbane Roar W (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/bbbbAA.m3u8
+
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Australia A-League] WS Wanderers W vs Adelaide W (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png" group-title="Live Events",[Australia A-League] WS Wanderers W vs Adelaide W (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/bbbbAAA.m3u8
+
+#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Australia A-League] Wellington Phoenix vs Newcastle Jets (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png" group-title="Live Events",[Australia A-League] Wellington Phoenix vs Newcastle Jets (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/bbbb.m3u8
+
+#EXTINF:-1 tvg-chno="6" tvg-id="Basketball.Dummy.us" tvg-name="[Basketball NBL] Adelaide vs South East Melbourne (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[Basketball NBL] Adelaide vs South East Melbourne (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/JGGG.m3u8
+
+#EXTINF:-1 tvg-chno="7" tvg-id="Basketball.Dummy.us" tvg-name="[Basketball NBL] Tasmania Jewels W vs Perth Lynx W (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[Basketball NBL] Tasmania Jewels W vs Perth Lynx W (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/bbbbA.m3u8
+
+#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Burnley vs Sheffield United 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live Events",[Championship] Burnley vs Sheffield United 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/disney1/mono.m3u8?token=fabd2231f8bc092088ee36501c24d286f5b1bb74-13-1798878607-1798860607
 
-#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Burnley vs Sheffield United 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live Events",[Championship] Burnley vs Sheffield United 2 (STRM85X)
+#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] Burnley vs Sheffield United 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live Events",[Championship] Burnley vs Sheffield United 2 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/espn5/mono.m3u8?token=01c52e9baecab3e09501e827a72239f1811e5ac8-6e-1798878608-1798860608
 
-#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al Nassr vs Al Hilal 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[Liga Profesional Saudí] Al Nassr vs Al Hilal 1 (STRM85X)
+#EXTINF:-1 tvg-chno="10" tvg-id="Live.Event.us" tvg-name="[Cricket BBL] Sydney Thunder vs Perth Scorchers (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Cricket BBL] Sydney Thunder vs Perth Scorchers (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/bbbbAAAA.m3u8
+
+#EXTINF:-1 tvg-chno="11" tvg-id="Live.Event.us" tvg-name="[Cross-country skiing] Alpine Skiing World Cup Slovenia (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Cross-country skiing] Alpine Skiing World Cup Slovenia (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/bbbbAA.m3u8
+
+#EXTINF:-1 tvg-chno="12" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Espanyol vs Barcelona | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Espanyol vs Barcelona | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney15/mono.m3u8?token=40f166b378ab9e2e5028b6495e51a193454576d4-a0-1798924507-1798870507%22%2C%22canal%22%3A%22disney15%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="13" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Espanyol vs Barcelona | ESPN (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Espanyol vs Barcelona | ESPN (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn/mono.m3u8?token=ea5d6698bd6f36ac5b8f241faac76093b8b552c5-48-1798924507-1798870507%22%2C%22canal%22%3A%22espn%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Espanyol vs Barcelona | ESPN AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Espanyol vs Barcelona | ESPN AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espnar/mono.m3u8?token=46defb3b7815e15e90319cddcd5745414628f4b8-bb-1798924507-1798870507%22%2C%22canal%22%3A%22espnar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="15" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Espanyol vs Barcelona | ESPN Deportes (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Espanyol vs Barcelona | ESPN Deportes (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espndeportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espndeportes/mono.m3u8?token=74aba1604e6fafa2ed7c0aa6644592edb074b4d2-7b-1798924507-1798870507%22%2C%22canal%22%3A%22espndeportes%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="16" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Espanyol vs Barcelona | Espn + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Espanyol vs Barcelona | Espn + (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnplus1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espnplus1/mono.m3u8?token=54e169dbcea2fcbcef43f1cf2040e2fdbf924c84-42-1798924507-1798870507%22%2C%22canal%22%3A%22espnplus1%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="17" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Levante vs Valencia | DSports (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Levante vs Valencia | DSports (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsports/mono.m3u8?token=54dbebf8444bf8608f4b741b38c8e6d83e2ab729-74-1798924506-1798870506%22%2C%22canal%22%3A%22dsports%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="18" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Levante vs Valencia | DSports AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Levante vs Valencia | DSports AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportsar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportsar/mono.m3u8?token=9e5dff210891375bde3cc1d4758bba46e921ee58-22-1798924506-1798870506%22%2C%22canal%22%3A%22dsportsar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="19" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Levante vs Valencia | DSports CL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Levante vs Valencia | DSports CL (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscl
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportscl/mono.m3u8?token=7437b67a074f2df4deecce25994fdb33c6525abb-1d-1798924506-1798870506%22%2C%22canal%22%3A%22dsportscl%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="20" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Levante vs Valencia | DSports COL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Levante vs Valencia | DSports COL (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscol
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportscol/mono.m3u8?token=459a331953a699d01f83aceeb688fbca0fa3c069-7e-1798924506-1798870506%22%2C%22canal%22%3A%22dsportscol%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="21" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Levante vs Valencia | DSports PE (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Levante vs Valencia | DSports PE (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportspe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportspe/mono.m3u8?token=1640c69c4d4dc767ad232a165115a86e53f90579-9e-1798924506-1798870506%22%2C%22canal%22%3A%22dsportspe%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="22" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Levante vs Valencia | ESPN Deportes (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Levante vs Valencia | ESPN Deportes (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espndeportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espndeportes/mono.m3u8?token=c1f752c0a74c19625a5f0606b3a2337c3d15e3ff-10-1798924506-1798870506%22%2C%22canal%22%3A%22espndeportes%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="23" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsports/mono.m3u8?token=8cdfd5c70f01dd57f8aa044d993aac6b8dd719d4-45-1798924506-1798870506%22%2C%22canal%22%3A%22dsports%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="24" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportsar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportsar/mono.m3u8?token=374d9616174edd511ac71819ae2bbbce291bbe65-50-1798924506-1798870506%22%2C%22canal%22%3A%22dsportsar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="25" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports CL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports CL (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscl
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportscl/mono.m3u8?token=55524e6adfb3f93cc57e2b68cddcf0428bbe0890-09-1798924506-1798870506%22%2C%22canal%22%3A%22dsportscl%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="26" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports COL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports COL (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscol
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportscol/mono.m3u8?token=1d16e15be6a2fec5a5fcaad64e9116c04211ac7b-b2-1798924506-1798870506%22%2C%22canal%22%3A%22dsportscol%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="27" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports PE (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Rayo Vallecano vs Atlético de Madrid | DSports PE (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportspe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportspe/mono.m3u8?token=9a3f28032bea0acedefdf7de5085f6a887297a9c-f4-1798924506-1798870506%22%2C%22canal%22%3A%22dsportspe%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="28" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Rayo Vallecano vs Atlético de Madrid | ESPN Deportes (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Rayo Vallecano vs Atlético de Madrid | ESPN Deportes (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espndeportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espndeportes/mono.m3u8?token=4d4bfda0c2b3b02dca25cc4b82acfed39daa39fa-17-1798924506-1798870506%22%2C%22canal%22%3A%22espndeportes%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="29" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Real Sociedad vs Osasuna | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Real Sociedad vs Osasuna | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney13/mono.m3u8?token=8bc76f2f163c326ac186e6217f0ce03a115323bc-bf-1798924506-1798870506%22%2C%22canal%22%3A%22disney13%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="30" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Real Sociedad vs Osasuna | ESPN 3 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Real Sociedad vs Osasuna | ESPN 3 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn3/mono.m3u8?token=631cf00f37fe3f276cac0d7deca02706954fc2ad-e6-1798924507-1798870507%22%2C%22canal%22%3A%22espn3%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="31" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al Nassr vs Al Hilal 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[Liga Profesional Saudí] Al Nassr vs Al Hilal 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/foxone1/mono.m3u8?token=25bbdc42a48a1823cbdb4dc8aaa8a0baf9341183-47-1798878604-1798860604
 
-#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al Nassr vs Al Hilal 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[Liga Profesional Saudí] Al Nassr vs Al Hilal 2 (STRM85X)
+#EXTINF:-1 tvg-chno="32" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al Nassr vs Al Hilal 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[Liga Profesional Saudí] Al Nassr vs Al Hilal 2 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/foxdeportes/mono.m3u8?token=2bba2584fb5622a2fde41aa820624bd4938ce9e2-3c-1798878606-1798860606
 
-#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al Nassr vs Al Hilal 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[Liga Profesional Saudí] Al Nassr vs Al Hilal 3 (STRM85X)
+#EXTINF:-1 tvg-chno="33" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Profesional Saudí] Al Nassr vs Al Hilal 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[Liga Profesional Saudí] Al Nassr vs Al Hilal 3 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=fox2usa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/fox2usa/mono.m3u8?token=6042a1553f8ed41c33261063020c6b3729c99b08-d4-1798878606-1798860606
 
-#EXTINF:-1 tvg-chno="7" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Detroit Pistons vs Orlando Magic 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Detroit Pistons vs Orlando Magic 1 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="34" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Brest vs Olympique de Marsella | Disney+ (STRMXHD)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Brest vs Olympique de Marsella | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/NOOO.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney10/mono.m3u8?token=d2afe28cdf7a376ad9589d8792179909038fffc4-51-1798924507-1798870507%22%2C%22canal%22%3A%22disney10%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="8" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Detroit Pistons vs Orlando Magic 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Detroit Pistons vs Orlando Magic 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="35" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Brest vs Olympique de Marsella | ESPN 4 (STRMXHD)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Brest vs Olympique de Marsella | ESPN 4 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/40a0b468-312c-42b7-bf90-cb465241300a/master.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn4/mono.m3u8?token=530c5e026ab8561c35f2d6e0e9630b72517fa687-87-1798924507-1798870507%22%2C%22canal%22%3A%22espn4%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="9" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Houston Rockets vs Dallas Mavericks 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Houston Rockets vs Dallas Mavericks 1 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="36" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Lorient vs Auxerre | Disney+ (STRMXHD)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Lorient vs Auxerre | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/NOOOAA.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney17/mono.m3u8?token=98263743e6e4597c17f7f92c4f4c69d2d79d7a60-dd-1798924507-1798870507%22%2C%22canal%22%3A%22disney17%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="10" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Houston Rockets vs Dallas Mavericks 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Houston Rockets vs Dallas Mavericks 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="37" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Mónaco vs Niza | Disney+ (STRMXHD)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Mónaco vs Niza | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney16
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/5ee6b4b9-a6c6-4155-a5f0-eb9ac5be7e85/master.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney16/mono.m3u8?token=b3961427526c766765dfe878ab67572f14450b84-18-1798924507-1798870507%22%2C%22canal%22%3A%22disney16%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="11" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Milwaukee Bucks vs Philadelphia 76ers 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Milwaukee Bucks vs Philadelphia 76ers 1 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="38" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Mónaco vs Niza | ESPN 3 (STRMXHD)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Mónaco vs Niza | ESPN 3 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/VIIIAA.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn3/mono.m3u8?token=00d45013d72eac90d17e215e3b871f014ecc4f2c-1d-1798924507-1798870507%22%2C%22canal%22%3A%22espn3%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="12" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Milwaukee Bucks vs Philadelphia 76ers 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Milwaukee Bucks vs Philadelphia 76ers 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="39" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Toulouse vs Angers | Disney+ (STRMXHD)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Toulouse vs Angers | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney18
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/7677099d-e76c-4fe3-8e59-ea56d07a4f66/master.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney18/mono.m3u8?token=98697dffeaf8ab744aacd4696ab7c819c4a56ef5-0c-1798924507-1798870507%22%2C%22canal%22%3A%22disney18%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="13" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Toronto Raptors vs Los Angeles Clippers 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Toronto Raptors vs Los Angeles Clippers 1 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="40" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Troyes vs Rennes | Disney+ (STRMXHD)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Troyes vs Rennes | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney19
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.59/hls/NOOOA.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney19/mono.m3u8?token=bbe01bddf66067351b101ecab00f715005d84c4b-45-1798924507-1798870507%22%2C%22canal%22%3A%22disney19%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="14" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Toronto Raptors vs Los Angeles Clippers 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Toronto Raptors vs Los Angeles Clippers 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/b76744ad-cbf1-4780-b0d8-7c7c0ec34393/master.m3u8
-
-#EXTINF:-1 tvg-chno="15" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Utah Jazz vs Boston Celtics 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Utah Jazz vs Boston Celtics 1 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/NOOOAAA.m3u8
-
-#EXTINF:-1 tvg-chno="16" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Utah Jazz vs Boston Celtics 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Utah Jazz vs Boston Celtics 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/ebca5768-6329-470e-afa8-8ebf3a1778d7/master.m3u8
-
-#EXTINF:-1 tvg-chno="17" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Washington Wizards vs San Antonio Spurs 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Washington Wizards vs San Antonio Spurs 1 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/VIIIAA.m3u8
-
-#EXTINF:-1 tvg-chno="18" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Basketball] Washington Wizards vs San Antonio Spurs 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Basketball] Washington Wizards vs San Antonio Spurs 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8
-
-#EXTINF:-1 tvg-chno="19" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] 76ers vs Bucks 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] 76ers vs Bucks 1 (STRM85X)
+#EXTINF:-1 tvg-chno="41" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] 76ers vs Bucks 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] 76ers vs Bucks 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=nba3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/nba3/mono.m3u8?token=5568d2dac805bfbdf458edadfbd57f9aa23abfa8-ea-1798878615-1798860615
 
-#EXTINF:-1 tvg-chno="20" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Boston Celtics vs Utah Jazz (STRMFREEPK)" tvg-logo="https://streamfree.top/thumbnails/basketball_boston-celtics-vs-utah-jazz_Boston_Celtics_vs_Utah_Jazz" group-title="Live Events",[NBA] Boston Celtics vs Utah Jazz (STRMFREEPK)
-#EXTVLCOPT:http-referrer=https://strmfree.pk
+#EXTINF:-1 tvg-chno="42" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Boston Celtics vs Portland Trail Blazers | NBA League Pass 10 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Boston Celtics vs Portland Trail Blazers | NBA League Pass 10 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://strmfree.pk/live-externalcdn/boston-celtics-vs-utah-jazz1080p/index.m3u8?_e=1798890303&_s=OXCf9-o6DBgfybuGOCTe3Q&_sa=-LpK7oV3XJe4pCqrqyGEoQ&_t=nwfn-Nlwd9AgYPR-oKJ4Tw&_ta=9XuUix0AEg2PKlvr-FGMTA
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba10/mono.m3u8?token=0e779d91a144e2525f88ba4d6135bc5d6e3d2440-1d-1798924504-1798870504%22%2C%22canal%22%3A%22nba10%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="21" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Boston Celtics vs Utah Jazz (STRMFREEST)" tvg-logo="https://streamfree.top/thumbnails/basketball_boston-celtics-vs-utah-jazz_Boston_Celtics_vs_Utah_Jazz" group-title="Live Events",[NBA] Boston Celtics vs Utah Jazz (STRMFREEST)
-#EXTVLCOPT:http-referrer=https://strmfree.st
+#EXTINF:-1 tvg-chno="43" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Boston Celtics vs Utah Jazz | NBA League Pass 6 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Boston Celtics vs Utah Jazz | NBA League Pass 6 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://strmfree.st/live-externalcdn/boston-celtics-vs-utah-jazz1080p/index.m3u8?_e=1798890303&_s=OXCf9-o6DBgfybuGOCTe3Q&_sa=-LpK7oV3XJe4pCqrqyGEoQ&_t=nwfn-Nlwd9AgYPR-oKJ4Tw&_ta=9XuUix0AEg2PKlvr-FGMTA
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba6/mono.m3u8?token=1d0b6fb540f8ca2b8971b6a25f673d236fdb40d9-46-1798924503-1798870503%22%2C%22canal%22%3A%22nba6%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="22" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Celtics vs Jazz 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Celtics vs Jazz 1 (STRM85X)
+#EXTINF:-1 tvg-chno="44" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Brooklyn Nets vs Golden State Warriors | NBA League Pass 8 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Brooklyn Nets vs Golden State Warriors | NBA League Pass 8 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba8/mono.m3u8?token=95100df9f2804f0c37fe14ef5a2a214fc72f5d59-b4-1798924504-1798870504%22%2C%22canal%22%3A%22nba8%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="45" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Celtics vs Jazz 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Celtics vs Jazz 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=nba5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/nba5/mono.m3u8?token=311337a91a23030fd0bb13d5b53e4ea6ff5c9a51-1d-1798878616-1798860616
 
-#EXTINF:-1 tvg-chno="23" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Clippers vs Raptors 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Clippers vs Raptors 1 (STRM85X)
+#EXTINF:-1 tvg-chno="46" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Cleveland Cavaliers vs Charlotte Hornets | NBA League Pass 1 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Cleveland Cavaliers vs Charlotte Hornets | NBA League Pass 1 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba1/mono.m3u8?token=2bcfe900b3f8d3e142062fcd8d17c3221edb7cae-de-1798924503-1798870503%22%2C%22canal%22%3A%22nba1%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="47" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Clippers vs Raptors 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Clippers vs Raptors 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=nba2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/nba2/mono.m3u8?token=4511439571f81ac0410ceb1712ff28fc0fb622be-30-1798878614-1798860614
 
-#EXTINF:-1 tvg-chno="24" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Dallas Mavericks vs Houston Rockets (STRMFREEPK)" tvg-logo="https://streamfree.top/thumbnails/basketball_dallas-mavericks-vs-houston-rockets_Dallas_Mavericks_vs_Houston_Ro" group-title="Live Events",[NBA] Dallas Mavericks vs Houston Rockets (STRMFREEPK)
-#EXTVLCOPT:http-referrer=https://strmfree.pk
+#EXTINF:-1 tvg-chno="48" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Dallas Mavericks vs Atlanta Hawks | NBA League Pass 5 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Dallas Mavericks vs Atlanta Hawks | NBA League Pass 5 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://strmfree.pk/live-externalcdn/dallas-mavericks-vs-houston-rockets1080p/index.m3u8?_e=1798890303&_s=oXS3sHIBPu7bSvXsB0OTTg&_sa=CLwM0Wim20twtzSxCX3fqw&_t=EZipRJYc44Mbqw2F_1P7ng&_ta=NTDHRkf44UeCt8LJIHIsUg
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba5/mono.m3u8?token=2f9743e3a5e51a05cf3cbaea811d9229b50c4f8e-54-1798924503-1798870503%22%2C%22canal%22%3A%22nba5%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="25" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Dallas Mavericks vs Houston Rockets (STRMFREEST)" tvg-logo="https://streamfree.top/thumbnails/basketball_dallas-mavericks-vs-houston-rockets_Dallas_Mavericks_vs_Houston_Ro" group-title="Live Events",[NBA] Dallas Mavericks vs Houston Rockets (STRMFREEST)
-#EXTVLCOPT:http-referrer=https://strmfree.st
+#EXTINF:-1 tvg-chno="49" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Dallas Mavericks vs Houston Rockets | NBA League Pass 5 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Dallas Mavericks vs Houston Rockets | NBA League Pass 5 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://strmfree.st/live-externalcdn/dallas-mavericks-vs-houston-rockets1080p/index.m3u8?_e=1798890303&_s=oXS3sHIBPu7bSvXsB0OTTg&_sa=CLwM0Wim20twtzSxCX3fqw&_t=EZipRJYc44Mbqw2F_1P7ng&_ta=NTDHRkf44UeCt8LJIHIsUg
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba5/mono.m3u8?token=1e0eeff66fdbf9fbba9860464cf039cad2a3b22d-13-1798924503-1798870503%22%2C%22canal%22%3A%22nba5%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="26" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Houston Rockets vs Dallas Mavericks (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Houston Rockets vs Dallas Mavericks (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63862?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63862/load-playlist
-
-#EXTINF:-1 tvg-chno="27" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Houston Rockets vs Dallas Mavericks | NBA (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Houston Rockets vs Dallas Mavericks | NBA (TVF90)
+#EXTINF:-1 tvg-chno="50" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Houston Rockets vs Dallas Mavericks | NBA (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Houston Rockets vs Dallas Mavericks | NBA (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=nba05
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://14.ftlly.com:443/nba05/mono.m3u8?token=0a86b6588558d0b4a1314404b38c66034b7703cf-21-1798878603-1798860603
 
-#EXTINF:-1 tvg-chno="28" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Magic vs Pistons 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Magic vs Pistons 1 (STRM85X)
+#EXTINF:-1 tvg-chno="51" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Los Angeles Clippers vs Toronto Raptors | NBA League Pass 3 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Los Angeles Clippers vs Toronto Raptors | NBA League Pass 3 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba3/mono.m3u8?token=6da15c319f529c3ce3fefb58d075883ece7cb222-fe-1798924503-1798870503%22%2C%22canal%22%3A%22nba3%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="52" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Los Angeles Lakers vs Chicago Bulls | NBA League Pass 6 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Los Angeles Lakers vs Chicago Bulls | NBA League Pass 6 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba6/mono.m3u8?token=02349dac01eb2097a1e9e6eadc3381db81c32c87-38-1798924503-1798870503%22%2C%22canal%22%3A%22nba6%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="53" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Magic vs Pistons 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Magic vs Pistons 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=ivc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/ivc/mono.m3u8?token=838c83a1f98fc078c4cd58f2e51f9f1db844ee71-27-1798878613-1798860613
 
-#EXTINF:-1 tvg-chno="29" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Mavericks vs Rockets 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Mavericks vs Rockets 1 (STRM85X)
+#EXTINF:-1 tvg-chno="54" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Mavericks vs Rockets 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Mavericks vs Rockets 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=nba4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/nba4/mono.m3u8?token=09a18a92d685b39c3cc50363a45c58738549cc66-80-1798878616-1798860616
 
-#EXTINF:-1 tvg-chno="30" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Milwaukee Bucks vs Philadelphia 76ers | NBA (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Milwaukee Bucks vs Philadelphia 76ers | NBA (TVF90)
+#EXTINF:-1 tvg-chno="55" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Miami Heat vs New Orleans Pelicans | NBA League Pass 4 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Miami Heat vs New Orleans Pelicans | NBA League Pass 4 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba4/mono.m3u8?token=4226dde0525bded5c68ab0803078d26013d960e6-21-1798924503-1798870503%22%2C%22canal%22%3A%22nba4%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="56" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Milwaukee Bucks vs Philadelphia 76ers | NBA (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Milwaukee Bucks vs Philadelphia 76ers | NBA (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=nba04
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://12.ftlly.com:443/nba04/mono.m3u8?token=ed4ba9d59cf60a8c12257c5a4a1f5542dcd3521b-bc-1798878603-1798860603
 
-#EXTINF:-1 tvg-chno="31" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Detroit Pistons | NBA League Pass 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Orlando Magic vs Detroit Pistons | NBA League Pass 2 (STRMXHD)
+#EXTINF:-1 tvg-chno="57" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Minnesota Timberwolves vs Indiana Pacers | NBA League Pass 3 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Minnesota Timberwolves vs Indiana Pacers | NBA League Pass 3 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba3/mono.m3u8?token=0029c15e4aeaabb8b433c2ab3d130852bffabc4a-79-1798924503-1798870503%22%2C%22canal%22%3A%22nba3%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="58" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] New York Knicks vs Denver Nuggets | NBA League Pass 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] New York Knicks vs Denver Nuggets | NBA League Pass 2 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba2/mono.m3u8?token=4c8a8de854928f376b456f8a53509f642c570a7e-0a-1798924503-1798870503%22%2C%22canal%22%3A%22nba2%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="59" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Detroit Pistons | NBA League Pass 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Orlando Magic vs Detroit Pistons | NBA League Pass 2 (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 {"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba2/mono.m3u8?token=2ae1452cf91dff8c668ee28fa990060d5a6f86d2-3f-1798906503-1798852503%22%2C%22canal%22%3A%22nba2%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="32" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Wizards 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Wizards 1 (STRM85X)
+#EXTINF:-1 tvg-chno="60" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Philadelphia 76ers vs Milwaukee Bucks | NBA League Pass 4 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Philadelphia 76ers vs Milwaukee Bucks | NBA League Pass 4 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba4/mono.m3u8?token=52857447617fc00688e61997af972df0e87cb152-0d-1798924503-1798870503%22%2C%22canal%22%3A%22nba4%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="61" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Sacramento Kings vs Phoenix Suns | NBA League Pass 9 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Sacramento Kings vs Phoenix Suns | NBA League Pass 9 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba9/mono.m3u8?token=9fa0b9e7317928522249e652ba33f76297e64e1b-e7-1798924504-1798870504%22%2C%22canal%22%3A%22nba9%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="62" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Wizards 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Wizards 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=nba1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/nba1/mono.m3u8?token=cd80b94f1797ba2c6f4982d3b9be7e57c887da3a-a-1798878612-1798860612
 
-#EXTINF:-1 tvg-chno="33" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Utah Jazz vs Boston Celtics (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Utah Jazz vs Boston Celtics (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63864?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63864/load-playlist
-
-#EXTINF:-1 tvg-chno="34" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Utah Jazz vs Boston Celtics | NBA (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Utah Jazz vs Boston Celtics | NBA (TVF90)
+#EXTINF:-1 tvg-chno="63" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Utah Jazz vs Boston Celtics | NBA (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Utah Jazz vs Boston Celtics | NBA (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=nba06
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://13.ftlly.com:443/nba06/mono.m3u8?token=b8ed29eb5c3cbf7f2630a9f48fc30511062fbb40-b-1798878603-1798860603
 
-#EXTINF:-1 tvg-chno="35" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA American Football] Georgia vs Brigham Young (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA American Football] Georgia vs Brigham Young (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="64" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Utah Jazz vs Oklahoma City Thunder | NBA League Pass 7 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Utah Jazz vs Oklahoma City Thunder | NBA League Pass 7 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/VIIIA.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/nba7/mono.m3u8?token=f0ba5939501d36dced8d015bd1cffc1b8b8f5b3e-9f-1798924504-1798870504%22%2C%22canal%22%3A%22nba7%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="36" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Chiefs vs Chargers (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Chiefs vs Chargers (WEBCAST)
+#EXTINF:-1 tvg-chno="65" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Chiefs vs Chargers (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Chiefs vs Chargers (WEBCAST)
 #EXTVLCOPT:http-referrer=https://nflwebcast.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://webcast-origin.b-cdn.net/bcdn_token=tmVXomcaONldx1Jhh9KNbmsjJhwH4kmWTjw6aOGVHSg&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGY11bb5i9B39X-gdLNRDAB%2F&expires=1798861624/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGY11bb5i9B39X-gdLNRDAB/58.m3u8
+https://webcast-origin.b-cdn.net/bcdn_token=5NmtZk0t8MKADSURIqrtxdzLe3bjVG6OlpRROWPwbII&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGY11bb5i9B39X-gdLNRDAB%2F&expires=1798879623/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGY11bb5i9B39X-gdLNRDAB/58.m3u8
 
-#EXTINF:-1 tvg-chno="37" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Commanders vs Jaguars (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Commanders vs Jaguars (WEBCAST)
+#EXTINF:-1 tvg-chno="66" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Commanders vs Jaguars (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Commanders vs Jaguars (WEBCAST)
 #EXTVLCOPT:http-referrer=https://nflwebcast.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://webcast-origin.b-cdn.net/bcdn_token=jpTi0YyiL4y0y9SaVuubq4OIVPXoRR_FGY49920mfe8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH78SxmvhIoNvW3tRxtKbTs%2F&expires=1798861623/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH78SxmvhIoNvW3tRxtKbTs/66.m3u8
+https://webcast-origin.b-cdn.net/bcdn_token=BXxk4qIo0x3Mw73xa4O981TUVI5vRe4OUARSmk-wiLM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH78SxmvhIoNvW3tRxtKbTs%2F&expires=1798879623/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH78SxmvhIoNvW3tRxtKbTs/66.m3u8
 
-#EXTINF:-1 tvg-chno="38" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Anaheim Ducks New vs Jersey Devils (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL Hockey] Anaheim Ducks New vs Jersey Devils (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="67" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Kansas City Chiefs vs Los Angeles Chargers | ESPN 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Kansas City Chiefs vs Los Angeles Chargers | ESPN 2 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/4111081b-e31d-4d7f-aa14-7f3a6638a52f/master.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2/mono.m3u8?token=90e7580f6c3b97d6001d0f2110f4a43b9053fd02-51-1798924508-1798870508%22%2C%22canal%22%3A%22espn2%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="39" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Chicago Blackhawks vs Boston Bruins (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL Hockey] Chicago Blackhawks vs Boston Bruins (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="68" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Kansas City Chiefs vs Los Angeles Chargers | ESPN 2 AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Kansas City Chiefs vs Los Angeles Chargers | ESPN 2 AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2ar/mono.m3u8?token=67eb0585f8b86f8e33a4699d9305c5baf8bd5b10-64-1798924508-1798870508%22%2C%22canal%22%3A%22espn2ar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="40" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Nashville Predators vs Florida Panthers (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL Hockey] Nashville Predators vs Florida Panthers (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="69" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Washington Commanders vs Jacksonville Jaguars | ESPN 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Washington Commanders vs Jacksonville Jaguars | ESPN 2 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2/mono.m3u8?token=31dd6d4e89db2e5af0607f15da9dc8e49951cace-e8-1798924508-1798870508%22%2C%22canal%22%3A%22espn2%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="41" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] Pittsburgh Penguins vs Minnesota Wild (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL Hockey] Pittsburgh Penguins vs Minnesota Wild (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="70" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Washington Commanders vs Jacksonville Jaguars | ESPN 2 AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Washington Commanders vs Jacksonville Jaguars | ESPN 2 AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2ar/mono.m3u8?token=7c81d5fe608352484511351fdc4bb711a67a613b-20-1798924508-1798870508%22%2C%22canal%22%3A%22espn2ar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="42" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL Hockey] San Jose Sharks vs Philadelphia Flyers (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL Hockey] San Jose Sharks vs Philadelphia Flyers (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="71" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Washington Commanders vs Jacksonville Jaguars | Universo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Washington Commanders vs Jacksonville Jaguars | Universo (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/universo/mono.m3u8?token=8bba762555df19d78b710be6fbddbdcefb959f9c-55-1798924508-1798870508%22%2C%22canal%22%3A%22universo%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="43" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Bruins vs Blackhawks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Bruins vs Blackhawks (WEBCAST)
+#EXTINF:-1 tvg-chno="72" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Bruins vs Blackhawks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Bruins vs Blackhawks (WEBCAST)
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://webcast-origin.b-cdn.net/bcdn_token=4cfDJSY5KmhKnDFKnxZcpWLUifSSnF9vXelMGBCcVRc&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH9C1B1LYdxZv3QPXKN9R0E%2F&expires=1798861624/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH9C1B1LYdxZv3QPXKN9R0E/85.m3u8
+https://webcast-origin.b-cdn.net/bcdn_token=wNiy_JaNEqvmeZR-_LT503zqEWynSpMATHss9vH6vjA&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH9C1B1LYdxZv3QPXKN9R0E%2F&expires=1798879624/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH9C1B1LYdxZv3QPXKN9R0E/85.m3u8
 
-#EXTINF:-1 tvg-chno="44" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Devils vs Ducks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Devils vs Ducks (WEBCAST)
+#EXTINF:-1 tvg-chno="73" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Devils vs Ducks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Devils vs Ducks (WEBCAST)
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://webcast-origin.b-cdn.net/bcdn_token=-dDuFcqSuQioFuXKCtBO9zE9xLtVZsEdmNPDwOMlck4&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH%2F&expires=1798861624/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH/90.m3u8
+https://webcast-origin.b-cdn.net/bcdn_token=LgbAHSavfjI-9FLtYgfF9qZu9kzPGINAKAnt34mnyFI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH%2F&expires=1798879624/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH/90.m3u8
 
-#EXTINF:-1 tvg-chno="45" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Flyers vs Sharks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Flyers vs Sharks (WEBCAST)
+#EXTINF:-1 tvg-chno="74" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Flyers vs Sharks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Flyers vs Sharks (WEBCAST)
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://webcast-origin.b-cdn.net/bcdn_token=0sxtRHgdF7nkRVYol9vHoAkh34XKl3FX4dgBeBMzGMM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40%2F&expires=1798861624/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40/103.m3u8
+https://webcast-origin.b-cdn.net/bcdn_token=yXqYGSl1GJ2_K_2hDp15nw58xjN3GDrxP9H0QnT4fHE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40%2F&expires=1798879624/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40/103.m3u8
 
-#EXTINF:-1 tvg-chno="46" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Panthers vs Predators (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Panthers vs Predators (WEBCAST)
+#EXTINF:-1 tvg-chno="75" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Panthers vs Predators (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Panthers vs Predators (WEBCAST)
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://webcast-origin.b-cdn.net/bcdn_token=7JPHlhjQnp8oSW-Haye0mR6VEU52hmktPC1vTvhLTZY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFtMlYpavA0muSbpgPpgk89%2F&expires=1798861624/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFtMlYpavA0muSbpgPpgk89/100.m3u8
+https://webcast-origin.b-cdn.net/bcdn_token=W9ZBHU8DG5hZFlhlQY4jTDl7dzXHY5X-KFT-oTco6YQ&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFtMlYpavA0muSbpgPpgk89%2F&expires=1798879623/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFtMlYpavA0muSbpgPpgk89/100.m3u8
 
-#EXTINF:-1 tvg-chno="47" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Wild vs Penguins (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Wild vs Penguins (WEBCAST)
+#EXTINF:-1 tvg-chno="76" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Wild vs Penguins (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Wild vs Penguins (WEBCAST)
 #EXTVLCOPT:http-referrer=https://slapstreams.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://webcast-origin.b-cdn.net/bcdn_token=dKpGgNFwAMqHzv8jRjja3Gb_WkQnvj3hX9tGpqFiovY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs%2F&expires=1798861625/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs/99.m3u8
+https://webcast-origin.b-cdn.net/bcdn_token=TlZH__Em1Q6BVDPdNtB7O97N8hR3Ptb4Qj6qytueEr4&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs%2F&expires=1798879624/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs/99.m3u8
 
-#EXTINF:-1 tvg-chno="48" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Everton 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Leeds United vs Everton 1 (STRM85X)
+#EXTINF:-1 tvg-chno="77" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Arsenal vs Ipswich Town | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Arsenal vs Ipswich Town | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney5/mono.m3u8?token=aaed6d42b523ab852ea4414ec2c9279953916098-b8-1798924505-1798870505%22%2C%22canal%22%3A%22disney5%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="78" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Arsenal vs Ipswich Town | ESPN (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Arsenal vs Ipswich Town | ESPN (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn/mono.m3u8?token=7e5039c2db9333ac83fa2296d7f501eea88397a6-3a-1798924505-1798870505%22%2C%22canal%22%3A%22espn%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="79" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Arsenal vs Ipswich Town | ESPN AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Arsenal vs Ipswich Town | ESPN AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espnar/mono.m3u8?token=f67ac757a0a459a9c05fc5231dffe04e980f7b64-8c-1798924505-1798870505%22%2C%22canal%22%3A%22espnar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="80" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Bournemouth vs Aston Villa | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Bournemouth vs Aston Villa | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney12/mono.m3u8?token=c40713103b66029aea2a5b3459a964943c7a0e2a-6c-1798924506-1798870506%22%2C%22canal%22%3A%22disney12%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="81" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Bournemouth vs Aston Villa | ESPN (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Bournemouth vs Aston Villa | ESPN (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn/mono.m3u8?token=f5b2b9aea2d51912ce9a69bf065ae5d54549b14c-c7-1798924506-1798870506%22%2C%22canal%22%3A%22espn%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="82" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Bournemouth vs Aston Villa | ESPN AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Bournemouth vs Aston Villa | ESPN AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espnar/mono.m3u8?token=33c0e1b95bba7c39959cbe3cc6477127a2cabb0f-a8-1798924506-1798870506%22%2C%22canal%22%3A%22espnar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="83" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Bournemouth vs Aston Villa | Universo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Bournemouth vs Aston Villa | Universo (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/universo/mono.m3u8?token=fc165c988e7a68d56f2397514f08b4f1bb31954c-fb-1798924506-1798870506%22%2C%22canal%22%3A%22universo%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="84" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Brentford vs Crystal Palace | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Brentford vs Crystal Palace | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney7/mono.m3u8?token=fa76f9147a12b3fe6de626032204321476552e2d-b4-1798924505-1798870505%22%2C%22canal%22%3A%22disney7%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="85" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Brighton vs Manchester United | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Brighton vs Manchester United | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney2/mono.m3u8?token=a3fc7ed6166c9d030e80fd9e8baaa7766d67d64d-e1-1798924505-1798870505%22%2C%22canal%22%3A%22disney2%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="86" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Brighton vs Manchester United | ESPN (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Brighton vs Manchester United | ESPN (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn/mono.m3u8?token=0f378072e6a7a6cc30e9df598d6de030f77052af-6f-1798924505-1798870505%22%2C%22canal%22%3A%22espn%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="87" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Brighton vs Manchester United | ESPN AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Brighton vs Manchester United | ESPN AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espnar/mono.m3u8?token=a4f7dd38c8a1156aef0f1a607b92a2433400389b-60-1798924505-1798870505%22%2C%22canal%22%3A%22espnar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="88" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Brighton vs Manchester United | Telemundo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Brighton vs Manchester United | Telemundo (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=telemundo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/telemundo/mono.m3u8?token=211d5bbc1e14cd6e7d4bb6005eb1d47b75f46dcd-3d-1798924505-1798870505%22%2C%22canal%22%3A%22telemundo%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="89" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Everton 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Leeds United vs Everton 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/disney2/mono.m3u8?token=72bf1447758ed2d4489ac2f7f0600b1ab7268596-dd-1798878609-1798860609
 
-#EXTINF:-1 tvg-chno="49" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Everton 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Leeds United vs Everton 2 (STRM85X)
+#EXTINF:-1 tvg-chno="90" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Everton 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Leeds United vs Everton 2 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espnar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/espnar/mono.m3u8?token=5806b72ee115ea5c81854295aea37001a972e889-96-1798878610-1798860610
 
-#EXTINF:-1 tvg-chno="50" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Everton 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Leeds United vs Everton 3 (STRM85X)
+#EXTINF:-1 tvg-chno="91" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Everton 3 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Leeds United vs Everton 3 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/espn/mono.m3u8?token=d5210814f8c070a1544defb7389903ef364a6a48-a-1798878610-1798860610
 
-#EXTINF:-1 tvg-chno="51" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Everton 4 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Leeds United vs Everton 4 (STRM85X)
+#EXTINF:-1 tvg-chno="92" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Everton 4 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Leeds United vs Everton 4 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=universo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://99.envivos85x.beer/universo/mono.m3u8?token=54a16a5d8e15ad837b7f44915983a810a2d46c0f-e2-1798878611-1798860611
 
-#EXTINF:-1 tvg-chno="52" tvg-id="Tennis.Dummy.us" tvg-name="[Tennis] Tennis United Cup (FAWA)" tvg-logo="https://files.catbox.moe/q8ljra.png" group-title="Live Events",[Tennis] Tennis United Cup (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-chno="93" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Liverpool vs Coventry City | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Liverpool vs Coventry City | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/BUUUAAAAFF.m3u8
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney6/mono.m3u8?token=0b33965a0d056e3017b4c58752cee0fd2cfafdae-f1-1798924505-1798870505%22%2C%22canal%22%3A%22disney6%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
 
-#EXTINF:-1 tvg-chno="53" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[WWE] Friday Night SmackDown (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[WWE] Friday Night SmackDown (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61171?ad=111
+#EXTINF:-1 tvg-chno="94" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Liverpool vs Coventry City | Telemundo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Liverpool vs Coventry City | Telemundo (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=telemundo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61171/load-playlist
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/telemundo/mono.m3u8?token=152dc52b742a01437677157a4875d0a3a9d4046d-4c-1798924505-1798870505%22%2C%22canal%22%3A%22telemundo%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="95" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Nottingham Forest vs Fulham | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Nottingham Forest vs Fulham | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney9/mono.m3u8?token=cef38bf42efd0b6ac0e08a0bb532c2944fc26a2a-63-1798924505-1798870505%22%2C%22canal%22%3A%22disney9%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="96" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Sunderland vs Hull City | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Sunderland vs Hull City | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney8/mono.m3u8?token=2429d3c40203ecc6b640145d281b71450613a9a1-a6-1798924505-1798870505%22%2C%22canal%22%3A%22disney8%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="97" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Santa Clara | DSports (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Sporting CP vs Santa Clara | DSports (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsports/mono.m3u8?token=630a598ba2bb89e29793008b62652f58f3f5ddaf-85-1798924507-1798870507%22%2C%22canal%22%3A%22dsports%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="98" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Santa Clara | DSports AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Sporting CP vs Santa Clara | DSports AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportsar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportsar/mono.m3u8?token=0611f9622033d36912653a685c05282dd3d4a27f-9e-1798924508-1798870508%22%2C%22canal%22%3A%22dsportsar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="99" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Santa Clara | DSports CL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Sporting CP vs Santa Clara | DSports CL (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscl
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportscl/mono.m3u8?token=991bf62ec47a8f4aeabd2449a52551522fc8cb0d-ce-1798924508-1798870508%22%2C%22canal%22%3A%22dsportscl%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="100" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Santa Clara | DSports COL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Sporting CP vs Santa Clara | DSports COL (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscol
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportscol/mono.m3u8?token=5b7212a70b267c69c0035f7f0a5ce4b29479963a-d7-1798924508-1798870508%22%2C%22canal%22%3A%22dsportscol%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="101" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Santa Clara | DSports PE (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Sporting CP vs Santa Clara | DSports PE (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportspe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/dsportspe/mono.m3u8?token=45e46ff110b6235e1d14c9181cb612e67231f5ff-d5-1798924507-1798870507%22%2C%22canal%22%3A%22dsportspe%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="102" tvg-id="Live.Event.us" tvg-name="[Rose Bowl] Texas Longhorns vs Wake Forest | ESPN 4 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Rose Bowl] Texas Longhorns vs Wake Forest | ESPN 4 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn4/mono.m3u8?token=7d638357e32b3efe94154cf7401f61bd2b0031be-1e-1798924504-1798870504%22%2C%22canal%22%3A%22espn4%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="103" tvg-id="Soccer.Dummy.us" tvg-name="[Saudi Pro League] Al Qadisiya vs Al Khaleej | FOX Deportes USA (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[Saudi Pro League] Al Qadisiya vs Al Khaleej | FOX Deportes USA (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox_deportes_usa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/fox_deportes_usa/mono.m3u8?token=c29a79f35730b81603dcc9f09a760f97ad8b4b2b-9b-1798924507-1798870507%22%2C%22canal%22%3A%22fox_deportes_usa%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="104" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Cagliari vs Genoa | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Cagliari vs Genoa | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney1/mono.m3u8?token=d6ff482a99b6f3b8fecdf381ea5a7f1fda15826c-ec-1798924504-1798870504%22%2C%22canal%22%3A%22disney1%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="105" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Cagliari vs Genoa | ESPN 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Cagliari vs Genoa | ESPN 2 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2/mono.m3u8?token=00201ad1f9e7b2b0a621b34a378157cd0d43841f-96-1798924504-1798870504%22%2C%22canal%22%3A%22espn2%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="106" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Cagliari vs Genoa | ESPN 2 AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Cagliari vs Genoa | ESPN 2 AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2ar/mono.m3u8?token=12344b9ec0aa1c4c830263e2349f4ee3676b7a5b-98-1798924504-1798870504%22%2C%22canal%22%3A%22espn2ar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="107" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Cagliari vs Genoa | Universo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Cagliari vs Genoa | Universo (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/universo/mono.m3u8?token=fe651dd41d4b711708a4c586b2758bd123042f45-40-1798924504-1798870504%22%2C%22canal%22%3A%22universo%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="108" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Fiorentina vs Lazio | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Fiorentina vs Lazio | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney3/mono.m3u8?token=098a2cb32e2fc28fe9543c32147bfc47e1478afb-bf-1798924504-1798870504%22%2C%22canal%22%3A%22disney3%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="109" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Fiorentina vs Lazio | ESPN 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Fiorentina vs Lazio | ESPN 2 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2/mono.m3u8?token=1d2d75ca530c6480c208aeeeb5cbc4be83e5d99b-84-1798924504-1798870504%22%2C%22canal%22%3A%22espn2%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="110" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Fiorentina vs Lazio | ESPN 2 AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Fiorentina vs Lazio | ESPN 2 AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2ar/mono.m3u8?token=62b3acb7751bfcde2f02baf56f85d8f291bc76f5-ba-1798924504-1798870504%22%2C%22canal%22%3A%22espn2ar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="111" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Fiorentina vs Lazio | Universo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Fiorentina vs Lazio | Universo (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/universo/mono.m3u8?token=10840ae5b1102d2db8030f0e3baab1997aed27df-b0-1798924504-1798870504%22%2C%22canal%22%3A%22universo%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="112" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Monza vs AC Milan | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Monza vs AC Milan | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney14
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney14/mono.m3u8?token=036ca099fcda87ee515698c7bff8389955e0b1da-f2-1798924505-1798870505%22%2C%22canal%22%3A%22disney14%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="113" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Monza vs AC Milan | ESPN 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Monza vs AC Milan | ESPN 2 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2/mono.m3u8?token=142ee444e1cf3352dbed45542a875328c57ed802-81-1798924505-1798870505%22%2C%22canal%22%3A%22espn2%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="114" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Monza vs AC Milan | ESPN 2 AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Monza vs AC Milan | ESPN 2 AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2ar/mono.m3u8?token=ba1d6d2bafd0fc99723cfe9155c599df3bd4e56d-98-1798924505-1798870505%22%2C%22canal%22%3A%22espn2ar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="115" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Monza vs AC Milan | Telemundo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Monza vs AC Milan | Telemundo (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=telemundo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/telemundo/mono.m3u8?token=17ecf97cc62234510d92ae7fc5ab623566baa2df-53-1798924505-1798870505%22%2C%22canal%22%3A%22telemundo%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="116" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Roma vs Frosinone | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Roma vs Frosinone | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney11/mono.m3u8?token=1069321c0b1a686d5213b14acab7bc82688dac5a-4c-1798924504-1798870504%22%2C%22canal%22%3A%22disney11%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="117" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Roma vs Frosinone | ESPN 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Roma vs Frosinone | ESPN 2 (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2/mono.m3u8?token=6f8a696921373cd74ef069953f10b60ff49ade19-80-1798924504-1798870504%22%2C%22canal%22%3A%22espn2%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="118" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Roma vs Frosinone | ESPN 2 AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Roma vs Frosinone | ESPN 2 AR (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2ar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/espn2ar/mono.m3u8?token=fa6d88092c844ea6566b60f522920b70b4e029e7-0d-1798924504-1798870504%22%2C%22canal%22%3A%22espn2ar%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="119" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Roma vs Frosinone | Telemundo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Roma vs Frosinone | Telemundo (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=telemundo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/telemundo/mono.m3u8?token=400643cc63073e14abfbddc5cca486e35cfe9a47-ea-1798924505-1798870505%22%2C%22canal%22%3A%22telemundo%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
+
+#EXTINF:-1 tvg-chno="120" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Torino vs Venezia | Disney+ (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Torino vs Venezia | Disney+ (STRMXHD)
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+{"id":"b9rw5jiq","src":"https://khala.futvivosk.com/global/disney4/mono.m3u8?token=5bc79273cd99ced9e119d8527fe4575117fdd7c8-1a-1798924504-1798870504%22%2C%22canal%22%3A%22disney4%22%2C%22parentId%22%3A%22#player","autoPlay":false,"mute":false,"volume":100,"mediacontrol":{"seekbar":"#00cfff","buttons":"#ffffff"}}
